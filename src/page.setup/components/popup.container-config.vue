@@ -10,7 +10,7 @@
   SelectField.-no-separator(
     label="container.icon_label"
     :value="props.conf.icon"
-    :opts="CONTAINER_ICON_OPTS"
+    :opts="Containers.iconOptions"
     :containerColor="props.conf.color"
     @update:value="updateIcon")
 
@@ -90,7 +90,7 @@
 <script lang="ts" setup>
 import { ref, computed, onMounted, nextTick } from 'vue'
 import type { Container, TextInputComponent } from 'src/types'
-import { CONTAINER_ICON_OPTS, COLOR_OPTS, PROXY_OPTS } from 'src/defaults'
+import { PROXY_OPTS } from 'src/defaults'
 import { translate } from 'src/dict'
 import * as Utils from 'src/utils'
 import * as Popups from 'src/services/popups.fg'

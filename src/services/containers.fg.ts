@@ -10,11 +10,15 @@ import * as Sidebar from 'src/services/sidebar.fg'
 import * as IPC from 'src/services/ipc'
 
 import * as Containers from './containers'
+import { CONTAINER_ICON_OPTS } from 'src/defaults'
 export * from 'src/services/containers'
 
 let colors: browser.contextualIdentities.ColorInfo[] = []
 export let colorsByName: Record<string, string> = {}
 export const colorOptions: { value: string; containerColor: string }[] = []
+
+let icons: browser.contextualIdentities.IconInfo[] = []
+export const iconOptions: { value: string; icon: string }[] = []
 
 export async function load(): Promise<void> {
   Logs.info('Containers.load')
@@ -22,12 +26,14 @@ export async function load(): Promise<void> {
   setupListeners()
 
   try {
-    const [containersByIdFromBg, supportedColors] = await Promise.all([
+    const [containersByIdFromBg, supportedColors, supportedIcons] = await Promise.all([
       IPC.bg('getContainers'),
       browser.contextualIdentities.getSupportedColors(),
+      browser.contextualIdentities.getSupportedIcons(),
     ])
     Containers.reactive.byId = containersByIdFromBg
     colors = supportedColors
+    icons = supportedIcons
   } catch (err) {
     Logs.err('Containers.load: Cannot load containers:', err)
     Containers.reactive.byId = {}
@@ -38,6 +44,8 @@ export async function load(): Promise<void> {
 
   setColorOptionsForSelect()
   setContainerColorsCSSVars()
+
+  setIconOptionsForSelect()
 
   Logs.info('Containers.load: Done:', performance.now() - ts)
 }
@@ -59,6 +67,15 @@ export function setColorOptionsForSelect() {
   for (const colorInfo of colors) {
     colorOptions.push({ value: colorInfo.color, containerColor: colorInfo.color })
     colorsByName[colorInfo.color] = colorInfo.colorCode
+  }
+}
+
+export function setIconOptionsForSelect() {
+  iconOptions.length = 0
+  for (const opt of CONTAINER_ICON_OPTS) {
+    if (icons.some(ii => ii.icon === opt.value)) {
+      iconOptions.push(opt)
+    }
   }
 }
 

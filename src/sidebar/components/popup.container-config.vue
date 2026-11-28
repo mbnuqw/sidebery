@@ -16,7 +16,7 @@
       .field-label {{translate('popup.common.icon_label')}}
       SelectInput.input(
         v-model:value="Popups.reactive.containerConfigPopup.icon"
-        :opts="CONTAINER_ICON_OPTS"
+        :opts="Containers.iconOptions"
         :containerColor="Popups.reactive.containerConfigPopup.color"
       )
 
@@ -39,7 +39,6 @@
 <script lang="ts" setup>
 import { ref, computed, onMounted } from 'vue'
 import type { TextInputComponent, Container } from 'src/types'
-import { CONTAINER_ICON_OPTS, COLOR_OPTS } from 'src/defaults'
 import { translate } from 'src/dict'
 import * as SetupPage from 'src/services/setup-page.fg'
 import * as Containers from 'src/services/containers.fg'
