@@ -249,6 +249,7 @@ export const PANEL_ICON_OPTS = [
   { value: 'tree', icon: '#tree' },
   { value: 'chill', icon: '#chill' },
   { value: 'fence', icon: '#fence' },
+  { value: 'robot', icon: '#robot' },
 ]
 
 export const PANEL_COLOR_OPTS = [
