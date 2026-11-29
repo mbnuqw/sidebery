@@ -396,7 +396,7 @@ export async function load(): Promise<void> {
   }
 
   const activePanel = Sidebar.panelsById[Sidebar.activePanelId]
-  if (DnD.reactive.isStarted && Utils.isBookmarksPanel(activePanel)) {
+  if (DnD.isStarted && Utils.isBookmarksPanel(activePanel)) {
     Sidebar.updateBounds()
   }
 

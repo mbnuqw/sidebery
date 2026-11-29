@@ -15,6 +15,7 @@ import * as IPC from 'src/services/ipc'
 import * as TabsSync from 'src/services/tabs.fg.sync'
 import * as Permissions from 'src/services/permissions.fg'
 import * as Search from 'src/services/search.fg'
+import * as Mouse from 'src/services/mouse.fg'
 
 import * as DnD from 'src/services/drag-and-drop.fg'
 
@@ -65,6 +66,7 @@ export let reactive: DragAndDropState = {
   dragTooltipInfo: '',
 }
 
+export let isStarted = false
 export let dropMode: 'auto' | 'copy' = 'auto'
 export let items: T.DragItem[] = []
 export let isExternal = false
@@ -130,7 +132,7 @@ export function start(info: T.DragInfo, dstType?: E.DropType, dstPanelId?: ID): 
   if (dstType) DnD.reactive.dstType = dstType
   updateTooltip(info)
 
-  DnD.reactive.isStarted = true
+  DnD.reactive.isStarted = isStarted = true
 
   currentSearchQuery = Search.query
   if (Search.active) {
@@ -209,7 +211,8 @@ export function reset(): void {
   reactive.dstPin = false
   reactive.dstParentId = D.NOID
 
-  reactive.isStarted = false
+  reactive.isStarted = isStarted = false
+  if (!Mouse.mouseIn && Tabs.tabsWithLockedHeight.size) Tabs.unlockTabsHeight()
 
   resetExpandTimeout()
   resetTabActivateTimeout()
@@ -472,7 +475,7 @@ export function onDragEnter(e: DragEvent): void {
   if (!(e.target as HTMLElement).getAttribute) return
 
   // Handle drag and drop from outside
-  if (!DnD.reactive.isStarted && !e?.relatedTarget) {
+  if (!isStarted && !e?.relatedTarget) {
     let dragInfo = DnD.dragInfo
 
     // Maybe there is data from another profile, try to get it
@@ -778,7 +781,7 @@ let inPointerArea = false
 const prevEventKeys = { alt: false, ctrl: false, shift: false }
 const path: T.ItemBounds[] = []
 export function onDragMove(e: DragEvent): void {
-  if (!DnD.reactive.isStarted) return
+  if (!isStarted) return
   if (!pointerEl) return
   if (Sidebar.reactive.hiddenPanelsPopup) return
 
@@ -1452,7 +1455,7 @@ export async function onDragEnd(e: DragEvent): Promise<void> {
   resetDragPointer()
   DnD.resetOther()
   let mode = DnD.dropMode
-  if (DnD.reactive.isStarted) DnD.reset()
+  if (isStarted) DnD.reset()
   Selection.resetSelection()
 
   if (e.ctrlKey) mode = 'copy'

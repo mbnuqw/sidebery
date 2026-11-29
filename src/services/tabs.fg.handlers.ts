@@ -1352,6 +1352,11 @@ function onTabRemoved(tabId: ID, info: browser.tabs.RemoveInfo, detached?: boole
   // Update url counter
   Links.rmTab(tab)
 
+  // Remove tab from locked height map
+  if (Tabs.tabsWithLockedHeight.size) {
+    Tabs.tabsWithLockedHeight.delete(tab)
+  }
+
   // Get panel of removed tab
   const panel = Sidebar.panelsById[tab.panelId]
   if (!Utils.isTabsPanel(panel)) {
@@ -1696,7 +1701,7 @@ function onTabActivated(info: browser.tabs.ActiveInfo): void {
   // Logs.info('Tabs.onTabActivated', info.tabId)
 
   // Reset selection
-  if (!DnD.reactive.isStarted) Selection.resetSelection()
+  if (!DnD.isStarted) Selection.resetSelection()
 
   // Get new active tab
   const tab = Tabs.byId[info.tabId]
@@ -1797,7 +1802,7 @@ function onTabActivated(info: browser.tabs.ActiveInfo): void {
   }
 
   // Auto expand tabs group
-  if (Settings.state.autoExpandTabs && tab.isParent && tab.folded && !DnD.reactive.isStarted) {
+  if (Settings.state.autoExpandTabs && tab.isParent && tab.folded && !DnD.isStarted) {
     let prevActiveChild
     for (let i = tab.index + 1; i < Tabs.list.length; i++) {
       if (Tabs.list[i].lvl <= tab.lvl) break

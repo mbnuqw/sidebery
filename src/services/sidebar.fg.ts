@@ -1243,7 +1243,7 @@ export function activatePanel(panelId: ID, loadPanels = true, keepSearching?: bo
   else if (Utils.isHistoryPanel(prevPanel)) History.unloadAfter(30_000)
   else if (Utils.isSyncPanel(prevPanel)) Sync.unloadAfter(5_000)
 
-  if (DnD.reactive.isStarted) DnD.reactive.dstPanelId = panelId
+  if (DnD.isStarted) DnD.reactive.dstPanelId = panelId
 
   if (Settings.state.updateSidebarTitle) updateSidebarTitle(0)
 
@@ -1294,7 +1294,7 @@ export function switchToPanel(
   withoutTabCreation?: boolean
 ): void {
   Menu.close()
-  if (!DnD.reactive.isStarted) Selection.resetSelection()
+  if (!DnD.isStarted) Selection.resetSelection()
   activatePanel(id)
 
   const panel = panelsById[id]
@@ -1321,7 +1321,7 @@ export function switchToPanel(
     }
   }
 
-  if (DnD.reactive.isStarted) updatePanelBoundsDebounced()
+  if (DnD.isStarted) updatePanelBoundsDebounced()
 }
 
 /**

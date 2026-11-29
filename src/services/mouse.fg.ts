@@ -17,7 +17,10 @@ export let multiSelectionMode = false
 export let resizing = null as ResizingMode
 export let longClickApplied = false
 export let mouseIn = false
-export const setMouseInState = (s: boolean) => (mouseIn = s)
+export const setMouseInState = (s: boolean) => {
+  mouseIn = s
+  if (!mouseIn && !DnD.isStarted && Tabs.tabsWithLockedHeight.size) Tabs.unlockTabsHeight()
+}
 
 export let x = 0
 export let y = 0
@@ -201,7 +204,7 @@ export function startLongClick(e: MouseEvent, cb: (e: MouseEvent) => boolean): v
     // Close tab preview
     if (Settings.state.previewTabs) Preview.closePreview()
 
-    if (DnD.reactive.isStarted) return
+    if (DnD.isStarted) return
 
     longClickApplied = true
     longClickTimeout = undefined

@@ -18,6 +18,8 @@ import * as Selection from 'src/services/selection.fg'
 import * as Favicons from 'src/services/favicons.fg'
 import * as Links from 'src/services/links'
 import * as Preview from 'src/services/tabs.fg.preview'
+import * as Mouse from 'src/services/mouse.fg'
+import * as DnD from 'src/services/drag-and-drop.fg'
 
 import * as Tabs from 'src/services/tabs.fg'
 
@@ -2922,11 +2924,24 @@ function updateSuccession(exclude?: readonly ID[]) {
   return firstSuccessor
 }
 
+export const tabsWithLockedHeight = new Set<T.Tab>()
+
 export function renderTitle(tab: T.Tab, forcedTitle?: string) {
   if (tab.isGroup && tab.title === D.GROUP_INITIAL_TITLE) {
     tab.title = Utils.getGroupName(tab.url) ?? tab.title
   }
   if (tab.titleEl) {
+    if (Settings.tabsMultiLineTitle) {
+      if (Mouse.mouseIn || DnD.isStarted) {
+        const height = `${tab.titleEl.offsetHeight}px`
+        tab.titleEl.style.maxHeight = height
+        tab.titleEl.style.minHeight = height
+        tabsWithLockedHeight.add(tab)
+      } else if (tabsWithLockedHeight.delete(tab)) {
+        tab.titleEl.style.maxHeight = ''
+        tab.titleEl.style.minHeight = ''
+      }
+    }
     tab.titleEl.innerText = forcedTitle ?? tab.customTitle ?? tab.title
   }
   if (tab.stickyTitleEl) {
@@ -2935,6 +2950,15 @@ export function renderTitle(tab: T.Tab, forcedTitle?: string) {
   if (Settings.state.forceUpdTooltip) {
     updateTooltip(tab.id)
   }
+}
+
+export function unlockTabsHeight() {
+  for (const tab of tabsWithLockedHeight) {
+    if (!tab.titleEl) continue
+    tab.titleEl.style.maxHeight = ''
+    tab.titleEl.style.minHeight = ''
+  }
+  tabsWithLockedHeight.clear()
 }
 
 export function renderFavicon(tab: T.Tab) {
