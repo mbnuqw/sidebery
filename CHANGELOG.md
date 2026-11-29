@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+
+
+## v5.7.0 - 2026.11.29
+
 ### Added
 
 - Tabs: multiline titles  
