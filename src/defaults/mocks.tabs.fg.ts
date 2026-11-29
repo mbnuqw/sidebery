@@ -30,7 +30,7 @@ export class MTab implements Tab {
   reopened?: boolean | undefined
   internal?: boolean | undefined
   isGroup: boolean = false
-  reopening?: { id: ID } | undefined
+  reopening?: { newId: ID } | undefined
   reopenOnFirstRequestInContainer?: string | undefined
   customTitle?: string | undefined
   customColor?: string | undefined
