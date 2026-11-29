@@ -6,6 +6,7 @@ export const sidebarTranslations: Translations = {
   // -
   'bar.search.placeholder': {
     en: 'Search...',
+    es: 'Buscar...',
     de: 'Suche...',
     fr: 'Rechercher…',
     hu: 'Keresés…',
@@ -21,6 +22,7 @@ export const sidebarTranslations: Translations = {
   // -
   'confirm.warn_title': {
     en: 'Warning',
+    es: 'Advertencia',
     de: 'Warnung',
     fr: 'Attention',
     hu: 'Figyelmeztetés',
@@ -31,6 +33,10 @@ export const sidebarTranslations: Translations = {
   },
   'confirm.tabs_close': {
     en: n => `Are you sure you want to close ${n} tabs?`,
+    es: n =>
+      n === 1
+        ? '¿Seguro que quieres cerrar 1 pestaña?'
+        : `¿Seguro que quieres cerrar ${n} pestañas?`,
     de: n => `Möchten Sie diese ${n} Tabs wirklich schließen?`,
     fr: n =>
       n === 1
@@ -51,6 +57,7 @@ export const sidebarTranslations: Translations = {
   },
   'confirm.bookmarks_delete': {
     en: 'Are you sure you want to delete selected bookmarks?',
+    es: '¿Seguro que quieres eliminar los marcadores seleccionados?',
     de: 'Möchten Sie die gewählten Lesezeichen wirklich löschen?',
     fr: 'Voulez-vous vraiment supprimer les marques-pages sélectionnés?',
     hu: 'Biztosan törölhetők a kijelölt könyvjelzők?',
@@ -66,6 +73,7 @@ export const sidebarTranslations: Translations = {
   // -
   'panel.nothing_found': {
     en: 'Nothing found',
+    es: 'Nada encontrado',
     de: 'Nichts gefunden',
     fr: 'Aucun résultat',
     hu: 'Nincs találat',
@@ -76,6 +84,7 @@ export const sidebarTranslations: Translations = {
   },
   'panel.nothing': {
     en: 'Nothing...',
+    es: 'Nada...',
     de: 'Nichts...',
     fr: 'Rien…',
     hu: 'Nincs…',
@@ -91,6 +100,7 @@ export const sidebarTranslations: Translations = {
   // -
   'panel.history.fav_tooltip': {
     en: 'Show history of this site',
+    es: 'Mostrar historial de este sitio',
     de: 'Chronik dieser Seite anzeigen',
     fr: 'Voir l’historique pour ce site',
     hu: 'Ennek az oldalnak az előzményei',
@@ -102,6 +112,7 @@ export const sidebarTranslations: Translations = {
   },
   'panel.history.show_more': {
     en: '...hidden visits:',
+    es: '...visitas ocultas:',
     de: '...ausgeblendete Besuche:',
     fr: '…visites cachées:',
     hu: '…rejtett látogatások:',
@@ -117,6 +128,7 @@ export const sidebarTranslations: Translations = {
   // -
   'newTabBar.new_tab': {
     en: 'Open a new tab',
+    es: 'Abrir una nueva pestaña',
     de: 'Neuen Tab öffnen',
     fr: 'Ouvrir un nouvel onglet',
     hu: 'Új lap',
@@ -128,6 +140,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.new_tab_in_default_container_with_url': {
     en: url => `Open "${url}" in a new tab`,
+    es: url => `Abrir "${url}" en una nueva pestaña`,
     de: url => `"${url}" in einem neuen Tab öffnen`,
     fr: url => `Ouvrir “${url}” dans un nouvel onglet`,
     ru: url => `Открыть "${url}" в новой вкладке`,
@@ -137,6 +150,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.default_container_name': {
     en: 'Default',
+    es: 'Predeterminado',
     de: 'Standard',
     fr: 'Défaut',
     hu: 'Alapértelmezett',
@@ -148,6 +162,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.new_tab_in_container': {
     en: name => `Open a new tab in "${name}" container`,
+    es: name => `Abrir una nueva pestaña en el contenedor "${name}"`,
     de: name => `Neuen Tab in der Umgebung "${name}" öffnen`,
     fr: name => `Ouvrir un nouvel onglet dans le conteneur “${name}”`,
     hu: name => `Új lap ebben a konténerben: „${name}”`,
@@ -159,6 +174,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.new_tab_in_container_with_url': {
     en: (url, name) => `Open "${url}" in a new tab in "${name}" container`,
+    es: (url, name) => `Abrir "${url}" en una nueva pestaña en el contenedor "${name}"`,
     de: (url, name) => `"${url}" in einem neuen Tab in der Umgebung "${name}" öffnen`,
     fr: (url, name) => `Ouvrir “${url}” dans un nouvel onglet dans le conteneur “${name}”`,
     ru: (url, name) => `Открыть "${url}" в новой вкладке в контейнере "${name}"`,
@@ -168,6 +184,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.open_child_tab': {
     en: 'Middle click: Open a child tab',
+    es: 'Clic medio: Abrir una pestaña secundaria',
     de: 'Mittelklick: Untergeordneten Tab öffnen',
     fr: 'Clic milieu: Ouvrir un onglet enfant',
     hu: 'Középső kattintás: új utódlap',
@@ -179,6 +196,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.open_child_tab_with_url': {
     en: url => `Middle click: Open "${url}" in a child tab`,
+    es: url => `Clic medio: Abrir "${url}" en una pestaña secundaria`,
     de: url => `Mittelklick: "${url}" in einem untergeordneten Tab öffnen`,
     fr: url => `Clic milieu: Ouvrir “${url}” dans un onglet enfant`,
     ru: url => `Средняя кнопка мыши: Открыть "${url}" в дочерней вкладке`,
@@ -188,6 +206,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.open_child_tab_in_container': {
     en: name => `Middle click: Open a child tab in "${name}" container`,
+    es: name => `Clic medio: Abrir una pestaña secundaria en el contenedor "${name}"`,
     de: name => `Mittelklick: Untergeordneten Tab in der Umgebung "${name}" öffnen`,
     fr: name => `Clic milieu: Ouvrir un onglet enfant dans le conteneur “${name}”`,
     ru: name => `Средняя кнопка мыши: Открыть дочернюю вкладку в контейнере "${name}"`,
@@ -197,6 +216,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.open_child_tab_in_container_with_url': {
     en: (url, name) => `Middle click: Open "${url}" in a child tab in "${name}" container`,
+    es: (url, name) => `Clic medio: Abrir "${url}" en una pestaña secundaria en el contenedor "${name}"`,
     de: (url, name) =>
       `Mittelklick: "${url}" in einem untergeordneten Tab in der Umgebung "${name}" öffnen`,
     fr: (url, name) =>
@@ -209,6 +229,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.middle_click_reopen_active_tab_in_default_container': {
     en: 'Middle click: Reopen active tab in default container',
+    es: 'Clic medio: Reabrir pestaña activa en contenedor predeterminado',
     de: 'Mittelklick: Aktiven Tab in der Standardumgebung erneut öffnen',
     fr: "Clic milieu: rouvrir l'onglet actif dans le conteneur par défaut",
     hu: 'Középső kattintás: az aktív lap újranyitása az alapértelmezett konténerben',
@@ -220,6 +241,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.middle_click_reload_active_tab_with_url': {
     en: url => `Middle click: Load "${url}" in active tab`,
+    es: url => `Clic medio: Cargar "${url}" en la pestaña activa`,
     de: url => `Mittelklick: "${url}" im aktiven Tab laden`,
     fr: url => `Clic milieu: Charger “${url}” dans l’onglet actif`,
     ru: url => `Средняя кнопка мыши: Загрузить "${url}" в активной вкладке`,
@@ -229,6 +251,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.middle_click_reopen_active_tab_in_container': {
     en: name => `Middle click: Reopen active tab in "${name}" container`,
+    es: name => `Clic medio: Reabrir la pestaña activa en el contenedor "${name}"`,
     de: name => `Mittelklick: Aktiven Tab in der Umgebung "${name}" erneut öffnen`,
     fr: name => `Clic milieu: Rouvrir l’onglet actif dans le conteneur “${name}”`,
     ru: name => `Средняя кнопка мыши: Переоткрыть активную вкладку в контейнере "${name}"`,
@@ -238,6 +261,7 @@ export const sidebarTranslations: Translations = {
   },
   'newTabBar.middle_click_reopen_active_tab_in_container_with_url': {
     en: (url, name) => `Middle click: Load "${url}" in active tab in "${name}" container`,
+    es: (url, name) => `Clic medio: Cargar "${url}" en la pestaña activa en el contenedor "${name}"`,
     de: (url, name) => `Mittelklick: "${url}" im aktiven Tab in der Umgebung "${name}" laden`,
     fr: (url, name) =>
       `Clic milieu: Charger “${url}” dans l’onglet actif dans le conteneur “${name}”`,
@@ -254,6 +278,7 @@ export const sidebarTranslations: Translations = {
   // - Tabs panel removing
   'popup.tabs_panel_removing.title': {
     en: 'Removing panel',
+    es: 'Eliminando panel',
     de: 'Panel entfernen',
     fr: 'Supprimer le panneau',
     hu: 'Panel törlése',
@@ -264,6 +289,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.tabs_panel_removing.attach': {
     en: 'Attach tabs to neighbour panel',
+    es: 'Adjuntar pestañas al panel vecino',
     de: 'Tabs dem benachbarten Panel zuordnen',
     fr: 'Attacher les onglets au panneau voisin',
     hu: 'Lapok hozzáfűzése a szomszédos panelhoz',
@@ -275,6 +301,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.tabs_panel_removing.leave': {
     en: 'Leave tabs untouched',
+    es: 'Dejar las pestañas sin cambios',
     de: 'Tabs behalten',
     fr: 'Ne pas toucher les onglets',
     hu: 'A lapok ne változzanak',
@@ -286,6 +313,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.tabs_panel_removing.save': {
     en: 'Save panel to bookmarks and close tabs',
+    es: 'Guardar el panel en marcadores y cerrar las pestañas',
     de: 'Panel in Lesezeichen speichern und Tabs schließen',
     fr: 'Sauvegarder le panneau dans les marque-pages et fermer les onglets',
     hu: 'A panel könyvjelzőzése és a lapok bezárása',
@@ -297,6 +325,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.tabs_panel_removing.close': {
     en: 'Close tabs',
+    es: 'Cerrar pestañas',
     de: 'Tabs schließen',
     fr: 'Fermer les onglets',
     hu: 'Lapok bezárása',
@@ -308,6 +337,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.tabs_panel_removing.other_win_note': {
     en: 'Note: Tabs of this panel in other windows will be moved to the neighbour panel',
+    es: 'Nota: Las pestañas de este panel en otras ventanas se moverán al panel vecino',
     de: 'Hinweis: Tabs dieses Panels in anderen Fenstern werden in das benachbarte Panel verschoben',
     fr: 'Note: Les onglets de ce panneau dans d’autres fenêtres seront déplacés dans le panneau voisin',
     hu: 'Megjegyzés: A panel más ablakban lévő lapjai át lesznek helyezve a szomszédos panelra',
@@ -320,6 +350,7 @@ export const sidebarTranslations: Translations = {
   // - What to do with old unused bookmarks on saving tabs panel
   'popup.wtdwOldBookmarks.title': {
     en: folderName => `Tabs have been saved in "${folderName}" folder`,
+    es: folderName => `Las pestañas se han guardado en la carpeta "${folderName}"`,
     de: folderName => `Tabs wurden im Ordner "${folderName}" gespeichert`,
     fr: folderName => `Les onglets ont été sauvegardés dans le dossier “${folderName}”`,
     hu: folderName => `A lapok ebbe a mappába lesznek mentve: „${folderName}”`,
@@ -331,6 +362,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.wtdwOldBookmarks.note': {
     en: 'Delete old bookmarks in that folder?',
+    es: '¿Eliminar los marcadores antiguos en esa carpeta?',
     de: 'Alte Lesezeichen in diesem Ordner löschen?',
     fr: 'Voulez-vous supprimer les anciens marque-pages de ce dossier?',
     hu: 'Törölhetők a régi könyvjelzők ebből a mappából?',
@@ -342,6 +374,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.wtdwOldBookmarks.checkbox_label': {
     en: "Remember and don't ask again",
+    es: 'Recordar y no preguntar de nuevo',
     de: 'Merken und nicht erneut fragen',
     fr: 'Mémoriser et ne plus demander',
     hu: 'A válasz megjegyzése, ne kérdezze többször',
@@ -353,6 +386,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.wtdwOldBookmarks.delete': {
     en: 'Delete',
+    es: 'Eliminar',
     de: 'Löschen',
     fr: 'Supprimer',
     hu: 'Törlés',
@@ -364,6 +398,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.wtdwOldBookmarks.keep': {
     en: 'Keep',
+    es: 'Mantener',
     de: 'Behalten',
     fr: 'Garder',
     hu: 'Megtartás',
@@ -375,6 +410,7 @@ export const sidebarTranslations: Translations = {
   // - Container config popup
   'popup.container.title': {
     en: 'Container',
+    es: 'Contenedor',
     de: 'Umgebung',
     fr: 'Conteneur',
     hu: 'Konténer',
@@ -385,6 +421,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.container.name_placeholder': {
     en: 'Container name',
+    es: 'Nombre del contenedor',
     de: 'Umgebungsname',
     fr: 'Nom du conteneur',
     hu: 'Konténernév',
@@ -397,6 +434,7 @@ export const sidebarTranslations: Translations = {
   // - Panel config popup
   'popup.tabs_panel.title': {
     en: 'Tabs panel',
+    es: 'Panel de pestañas',
     de: 'Tab-Panel',
     fr: 'Panneau d’onglets',
     hu: 'Lappanel',
@@ -408,6 +446,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.bookmarks_panel.title': {
     en: 'Bookmarks panel',
+    es: 'Panel de marcadores',
     de: 'Lesezeichen-Panel',
     fr: 'Panneau de marque-pages',
     hu: 'Könyvjelzőpanel',
@@ -419,6 +458,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.common.name_label': {
     en: 'Name',
+    es: 'Nombre',
     de: 'Name',
     fr: 'Nom',
     hu: 'Név',
@@ -430,6 +470,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.common.icon_label': {
     en: 'Icon',
+    es: 'Icono',
     de: 'Symbol',
     fr: 'Icone',
     hu: 'Ikon',
@@ -441,6 +482,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.common.color_label': {
     en: 'Color',
+    es: 'Color',
     de: 'Farbe',
     fr: 'Couleur',
     hu: 'Szín',
@@ -452,6 +494,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.common.btn_more': {
     en: 'More options...',
+    es: 'Más opciones...',
     de: 'Weitere Optionen...',
     fr: 'Plus d’options…',
     hu: 'További beállítások…',
@@ -464,6 +507,7 @@ export const sidebarTranslations: Translations = {
   // - Group config popup
   'popup.group_config.popup_title': {
     en: 'Group',
+    es: 'Grupo',
     de: 'Gruppe',
     fr: 'Groupe',
     hu: 'Csoportosítás',
@@ -475,6 +519,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.group_config.title': {
     en: 'Title',
+    es: 'Título',
     de: 'Name',
     fr: 'Titre',
     hu: 'Név',
@@ -486,6 +531,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.group_config.title_placeholder': {
     en: 'Group title',
+    es: 'Título del grupo',
     de: 'Gruppenname',
     fr: 'Titre du groupe',
     hu: 'Csoportnév',
@@ -497,6 +543,7 @@ export const sidebarTranslations: Translations = {
   },
   'popup.group_config.do_not_show_again': {
     en: "Don't show again",
+    es: 'No mostrar de nuevo',
     de: 'Nicht mehr anzeigen',
     fr: 'Ne plus me demander',
     hu: 'Ne mutassa újra',
@@ -509,6 +556,7 @@ export const sidebarTranslations: Translations = {
   // - Processing tabs
   'popup.proc_tabs.title': {
     en: 'Processing tabs...',
+    es: 'Procesando pestañas...',
     de: 'Tabs werden verarbeitet...',
     fr: 'Traitement des onglets...',
     hu: 'Feldolgozás lapok...',
@@ -524,6 +572,7 @@ export const sidebarTranslations: Translations = {
   // -
   'sub_panel.bookmarks_panel.title': {
     en: 'Bookmarks',
+    es: 'Marcadores',
     de: 'Lesezeichen',
     fr: 'Marque-pages',
     hu: 'Könyvjelzők',
@@ -535,6 +584,7 @@ export const sidebarTranslations: Translations = {
   },
   'sub_panel.bookmarks_panel.root_title': {
     en: 'All Bookmarks',
+    es: 'Todos los marcadores',
     de: 'Alle Lesezeichen',
     fr: 'Tous les marque-pages',
     hu: 'Minden könyvjelző',
@@ -546,6 +596,7 @@ export const sidebarTranslations: Translations = {
   },
   'sub_panel.rct_panel.title': {
     en: 'Recently closed tabs',
+    es: 'Pestañas recientemente cerradas',
     de: 'Zuletzt geschlossene Tabs',
     fr: 'Onglets récemment fermés',
     hu: 'Legutóbb bezárt lapok',
@@ -557,6 +608,7 @@ export const sidebarTranslations: Translations = {
   },
   'sub_panel.history_panel.title': {
     en: 'History',
+    es: 'Historial',
     de: 'Chronik',
     fr: 'Historique',
     hu: 'Előzmények',
@@ -572,6 +624,7 @@ export const sidebarTranslations: Translations = {
   // -
   'dnd.tooltip.bookmarks_panel': {
     en: 'Bookmarks panel',
+    es: 'Panel de marcadores',
     de: 'Lesezeichen-Panel',
     fr: 'Panneau des marque-pages',
     hu: 'Könyvjelzőpanel',
@@ -583,6 +636,7 @@ export const sidebarTranslations: Translations = {
   },
   'dnd.tooltip.tabs_panel': {
     en: 'panel',
+    es: 'panel',
     de: 'Panel',
     fr: 'Panneau',
     ru: 'панель',
@@ -591,6 +645,7 @@ export const sidebarTranslations: Translations = {
   },
   'dnd.tooltip.tabs': {
     en: 'tabs',
+    es: 'pestañas',
     de: 'Tabs',
     fr: 'onglets',
     hu: 'lap',
@@ -610,6 +665,7 @@ export const sidebarTranslations: Translations = {
   },
   'dnd.tooltip.bookmarks': {
     en: 'bookmarks',
+    es: 'marcadores',
     de: 'Lesezeichen',
     fr: 'marque-pages',
     hu: 'könyvjelző',
@@ -629,6 +685,7 @@ export const sidebarTranslations: Translations = {
   },
   'dnd.tooltip.nav_item': {
     en: 'Navigation element',
+    es: 'Elemento de navegación',
     de: 'Navigationselement',
     fr: 'Élément de navigation',
     hu: 'Vezérlőelem',
@@ -640,6 +697,7 @@ export const sidebarTranslations: Translations = {
   },
   'dnd.tooltip.new_tab': {
     en: 'New tab',
+    es: 'Nueva pestaña',
     de: 'Neuer Tab',
     fr: 'Nouvel onglet',
     hu: 'Új lap',
@@ -655,6 +713,7 @@ export const sidebarTranslations: Translations = {
   // -
   'nav.show_hidden_tooltip': {
     en: 'Show hidden panels',
+    es: 'Mostrar paneles ocultos',
     de: 'Versteckte Panels anzeigen',
     fr: 'Montrer les panneaux cachés',
     hu: 'Rejtett panelok megjelenítése',
@@ -666,6 +725,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.btn_settings': {
     en: 'Settings',
+    es: 'Configuraciones',
     de: 'Einstellungen',
     fr: 'Paramètres',
     hu: 'Beállítások',
@@ -677,6 +737,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.btn_add_tp': {
     en: 'Create tabs panel',
+    es: 'Crear panel de pestañas',
     de: 'Tab-Panel erstellen',
     fr: 'Créer un panneau d’onglets',
     hu: 'Új lappanel',
@@ -688,6 +749,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.btn_search': {
     en: 'Search',
+    es: 'Buscar',
     de: 'Suchen',
     fr: 'Rechercher',
     hu: 'Keresés',
@@ -699,6 +761,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.btn_create_snapshot': {
     en: 'Create snapshot',
+    es: 'Crear instantánea',
     de: 'Schnappschuss erstellen',
     fr: 'Créer un instantané',
     hu: 'Pillanatkép készítése',
@@ -710,6 +773,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.btn_remute_audio_tabs': {
     en: 'Mute/Unmute audible tabs',
+    es: 'Silenciar/Desilenciar pestañas con sonido',
     de: 'Stummschalten hörbarer Tabs an/aus',
     fr: 'Couper/réactiver le son de l’onglet',
     hu: 'Lapok némítása/visszahangosítása',
@@ -721,6 +785,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.btn_collapse': {
     en: 'Collapse all',
+    es: 'Colapsar todo',
     de: 'Alle einklappen',
     fr: 'Replier tout',
     hu: 'Minden ág becsukása',
@@ -732,6 +797,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.btn_expand': {
     en: 'Expand all',
+    es: 'Expandir todo',
     de: 'Alle ausklappen',
     fr: 'Déplier tout',
     hu: 'Minden ág megnyitása',
@@ -743,6 +809,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_rm_all': {
     en: 'Middle click: Close tabs',
+    es: 'Clic medio: Cerrar pestañas',
     de: 'Mittelklick: Tabs schließen',
     fr: 'Clic milieu: Fermer les onglets',
     hu: 'Középső kattintás: lapok bezárása',
@@ -754,6 +821,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_rm_rmp': {
     en: 'Middle click: Close tabs and remove panel',
+    es: 'Clic medio: Cerrar pestañas y eliminar panel',
     de: 'Mittelklick: Tabs schließen und Panel entfernen',
     fr: 'Clic milieu: Fermer les onglets et supprimer le panneau',
     hu: 'Középső kattintás: lapok bezárása és a panel törlése',
@@ -765,6 +833,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_rm_act_tab': {
     en: 'Middle click: Close active tab',
+    es: 'Clic medio: Cerrar pestaña activa',
     de: 'Mittelklick: Aktiven Tab schließen',
     fr: 'Clic milieu: Fermer l’onglet actif',
     hu: 'Középső kattintás: az aktív lap bezárása',
@@ -776,6 +845,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_discard': {
     en: 'Middle click: Unload tabs',
+    es: 'Clic medio: Descargar pestañas',
     de: 'Mittelklick: Tabs entladen',
     fr: 'Clic milieu: décharger les onglets',
     hu: 'Középső kattintás: lapok kisöprése',
@@ -787,6 +857,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_hide': {
     en: 'Middle click: Hide panel',
+    es: 'Clic medio: Ocultar panel',
     de: 'Mittelklick: Panel ausblenden',
     fr: 'Clic milieu: Cacher le panneau',
     hu: 'Középső kattintás: panel elrejtése',
@@ -798,6 +869,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_bookmark': {
     en: 'Middle click: Save to bookmarks',
+    es: 'Clic medio: Guardar en marcadores',
     de: 'Mittelklick: Als Lesezeichen speichern',
     fr: 'Clic milieu: Sauvegarder dans les marque-pages',
     hu: 'Középső kattintás: könyvjelzőzés',
@@ -809,6 +881,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_bkm_rmp': {
     en: 'Middle click: Save to bookmarks and remove panel',
+    es: 'Clic medio: Guardar en marcadores y eliminar panel',
     de: 'Mittelklick: Als Lesezeichen speichern und Panel entfernen',
     fr: 'Clic milieu: Sauvegarder dans les marque-pages et supprimer le panneau',
     hu: 'Középső kattintás: könyvjelzőzés és a panel törlése',
@@ -820,6 +893,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_convert': {
     en: 'Middle click: Convert to bookmarks panel',
+    es: 'Clic medio: Convertir a panel de marcadores',
     de: 'Mittelklick: In Lesezeichen-Panel umwandeln',
     fr: 'Clic milieu: Convertir en panneau de marque pages',
     hu: 'Középső kattintás: átalakítás könyvjelzőpanellá',
@@ -831,6 +905,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.tabs_panel_tooltip_mid_conv_hide': {
     en: 'Middle click: Convert to bookmarks and hide panel',
+    es: 'Clic medio: Convertir a panel de marcadores y ocultar panel',
     de: 'Mittelklick: In Lesezeichen umwandeln und Panel ausblenden',
     fr: 'Clic milieu: Convertir en marque-pages et cacher le panneau',
     hu: 'Középső kattintás: könyvjelzőzés és a panel elrejtése',
@@ -842,6 +917,7 @@ export const sidebarTranslations: Translations = {
   },
   'nav.bookmarks_panel_tooltip_mid_convert': {
     en: 'Middle click: Convert to tabs panel',
+    es: 'Clic medio: Convertir a panel de pestañas',
     de: 'Mittelklick: In Tab-Panel umwandeln',
     fr: 'Clic milieu: Convertir en panneau d’onglets',
     hu: 'Középső kattintás: átalakítás lappanellá',
@@ -857,6 +933,7 @@ export const sidebarTranslations: Translations = {
   // -
   'notif.hide_tooltip': {
     en: 'Hide notification',
+    es: 'Ocultar notificación',
     de: 'Benachrichtigung verbergen',
     fr: 'Cacher la notification',
     hu: 'Értesítés elrejtése',
@@ -868,6 +945,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.undo_ctrl': {
     en: 'Undo',
+    es: 'Deshacer',
     de: 'Rückgängig',
     fr: 'Annuler',
     hu: 'Visszavonás',
@@ -879,6 +957,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_rm_post': {
     en: ' tabs closed',
+    es: ' pestañas cerradas',
     de: ' Tabs geschlossen',
     fr: n => (n === 1 ? ' onglet fermé' : ' onglets fermés'),
     hu: ' lap be lett zárva',
@@ -898,6 +977,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.bookmarks_create_err': {
     en: 'Cannot create bookmark',
+    es: 'No se puede crear marcador',
     de: 'Lesezeichen konnte nicht erstellt werden',
     fr: 'Impossible de créer le marque-page',
     hu: 'Nem sikerült könyvjelzőzni',
@@ -909,6 +989,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.bookmarks_rm_post': {
     en: n => (n === 1 ? ' bookmark removed' : ' bookmarks removed'),
+    es: n => (n === 1 ? ' marcador eliminado' : ' marcadores eliminados'),
     de: ' Lesezeichen entfernt',
     fr: n => (n === 1 ? ' marque-page supprimé' : ' marque-pages supprimés'),
     hu: ' könyvjelző törölve lett',
@@ -928,6 +1009,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.bookmarks_sort': {
     en: 'Sorting bookmarks...',
+    es: 'Ordenando marcadores...',
     de: 'Lesezeichen werden sortiert...',
     fr: 'Trier les marque-pages…',
     hu: 'Könyvjelzők rendezése…',
@@ -939,6 +1021,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_sort': {
     en: 'Sorting tabs...',
+    es: 'Ordenando pestañas...',
     de: 'Tabs werden sortiert...',
     fr: 'Trier les onglets…',
     hu: 'Lapok rendezése…',
@@ -950,6 +1033,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.snapshot_created': {
     en: 'Snapshot created',
+    es: 'Instantánea creada',
     de: 'Schnappschuss erstellt',
     fr: 'Instantané créé',
     hu: 'Pillanatkép készült',
@@ -961,6 +1045,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.view_snapshot': {
     en: 'View',
+    es: 'Ver',
     de: 'Ansehen',
     fr: 'Voir',
     hu: 'Megtekintés',
@@ -972,6 +1057,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_err': {
     en: 'Wrong tabs position detected',
+    es: 'Posición incorrecta de pestañas detectada',
     de: 'Falsche Tab-Position erkannt',
     fr: 'Mauvaise position des onglets détectée',
     hu: 'A program a lapok helytelen állapotát észlelte',
@@ -983,6 +1069,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_err_fix': {
     en: 'Update tabs',
+    es: 'Actualizar pestañas',
     de: 'Tabs aktualisieren',
     fr: 'Mettre à jour les onglets',
     hu: 'Lapok frissítése',
@@ -994,6 +1081,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_reloading': {
     en: 'Reloading tabs',
+    es: 'Recargando pestañas',
     de: 'Tabs werden neu geladen',
     fr: 'Actualiser les onglets',
     hu: 'Lapok újratöltése',
@@ -1005,6 +1093,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_reloading_stop': {
     en: 'Stop',
+    es: 'Detener',
     de: 'Stopp',
     fr: 'Arrêter',
     hu: 'Állj',
@@ -1015,6 +1104,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_panel_saving_bookmarks': {
     en: 'Saving to bookmarks...',
+    es: 'Guardando en marcadores...',
     de: 'Wird in Lesezeichen gespeichert...',
     fr: 'Sauvegarder les marque-pages…',
     hu: 'Mentés könyvjelzőbe…',
@@ -1026,6 +1116,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_panel_saved_bookmarks': {
     en: 'Panel saved',
+    es: 'Panel guardado',
     de: 'Panel gespeichert',
     fr: 'Panneau sauvegardé',
     hu: 'A panel mentése kész',
@@ -1037,6 +1128,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_panel_updated_bookmarks': {
     en: 'Bookmarks updated',
+    es: 'Marcadores actualizados',
     de: 'Lesezeichen aktualisiert',
     fr: 'Marque-pages mis à jour',
     hu: 'A könyvjelzők frissítése kész',
@@ -1048,6 +1140,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.converting': {
     en: 'Converting...',
+    es: 'Convirtiendo...',
     de: 'Wird umgewandelt...',
     fr: 'Conversion en cours…',
     hu: 'Átalakítás…',
@@ -1059,6 +1152,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_panel_to_bookmarks_err': {
     en: 'Cannot save tabs panel to bookmarks',
+    es: 'No se puede guardar el panel de pestañas en marcadores',
     de: 'Tab-Panel konnte nicht in Lesezeichen gespeichert werden',
     fr: 'Impossible de sauvegarder le panneau d’onglets dans les marque-pages',
     hu: 'Nem sikerült könyvjelzőzni a lappanelt',
@@ -1070,6 +1164,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_panel_to_bookmarks_err.folder': {
     en: 'Cannot create destination folder',
+    es: 'No se puede crear la carpeta de destino',
     de: 'Zielordner konnte nicht erstellt werden',
     fr: 'Impossible de créer le dossier de destination',
     hu: 'Nem sikerült létrehozni a célmappát',
@@ -1081,6 +1176,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_panel_to_bookmarks_err.folder_upd': {
     en: 'Cannot update destination folder',
+    es: 'No se puede actualizar la carpeta de destino',
     de: 'Zielordner konnte nicht aktualisiert werden',
     fr: 'Impossible de mettre à jour le dossier de destination',
     hu: 'Nem sikerült frissíteni a célmappát',
@@ -1092,6 +1188,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.tabs_panel_to_bookmarks_err.bookmarks': {
     en: 'Cannot create bookmarks',
+    es: 'No se pueden crear marcadores',
     de: 'Lesezeichen konnten nicht erstellt werden',
     fr: 'Impossible de créer les marque-pages',
     hu: 'Nem sikerült létrehozni a könyvjelzőket',
@@ -1103,6 +1200,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.restore_from_bookmarks_err': {
     en: 'Cannot restore panel from bookmarks',
+    es: 'No se puede restaurar el panel desde marcadores',
     de: 'Panel konnte nicht aus Lesezeichen wiederhergestellt werden',
     fr: 'Impossible de restaurer le panneau depuis les marque-pages',
     hu: 'Nem sikerült a könyvjelzőkből helyreállítani a lapokat',
@@ -1114,6 +1212,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.restore_from_bookmarks_err.root': {
     en: 'Root folder not found',
+    es: 'Carpeta raíz no encontrada',
     de: 'Stammordner nicht gefunden',
     fr: 'Dossier racine non trouvé',
     hu: 'A kezdőmappa nem található',
@@ -1125,6 +1224,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.restore_from_bookmarks_ok': {
     en: 'The tab panel has been successfully restored',
+    es: 'El panel de pestañas se ha restaurado correctamente',
     de: 'Tab-Panel erfolgreich wiederhergestellt',
     fr: 'Le panneau d’onglets a été restauré avec succès',
     hu: 'A lappanel helyreállítása kész',
@@ -1136,6 +1236,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.panel_conv': {
     en: 'The panel has been successfully converted',
+    es: 'El panel se ha convertido correctamente',
     de: 'Panel erfolgreich umgewandelt',
     fr: 'Le panneau a été converti avec succès',
     hu: 'A panel átalakítása kész',
@@ -1146,6 +1247,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.panel_bkmrkd': {
     en: 'The panel has been successfully bookmarked',
+    es: 'El panel se ha marcado correctamente',
     de: 'Panel erfolgreich als Lesezeichen gespeichert',
     fr: 'Le panneau a été enregistré dans les marque-pages avec succès',
     hu: 'A panel könyvjelzőzése kész',
@@ -1156,6 +1258,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.new_bookmark': {
     en: 'New bookmark added',
+    es: 'Nuevo marcador agregado',
     de: 'Neues Lesezeichen hinzugefügt',
     fr: 'Nouveau marque-page ajouté',
     hu: 'Új könyvjelző készült',
@@ -1167,6 +1270,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.bookmarks_sub_panel.no_root.title': {
     en: 'Cannot find root folder',
+    es: 'No se puede encontrar la carpeta raíz',
     de: 'Stammordner konnte nicht gefunden werden',
     fr: 'Impossible de trouver le dossier racine',
     hu: 'A kezdőmappa nem található',
@@ -1178,6 +1282,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.bookmarks_sub_panel.no_root.details': {
     en: 'Try to re-save tabs panel',
+    es: 'Intente guardar nuevamente el panel de pestañas',
     de: 'Versuchen Sie, das Tab-Panel erneut zu speichern',
     fr: 'Essayez de réenregistrer le panneau d’onglets',
     hu: 'Meg kell próbálni újramenteni a lappanelt',
@@ -1189,6 +1294,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.bookmarks_sub_panel.no_root.save': {
     en: 'Save',
+    es: 'Guardar',
     de: 'Speichern',
     fr: 'Enregistrer',
     hu: 'Mentés',
@@ -1200,6 +1306,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.proxy_auth_err': {
     en: 'Proxy authentication error',
+    es: 'Error de autenticación del proxy',
     de: 'Proxy-Authentifizierungsfehler',
     fr: 'Erreur d’authentification du proxy',
     hu: 'Proxy-hitelesítési hiba',
@@ -1211,6 +1318,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.proxy_auth_err_details': {
     en: 'Check the proxy settings to make sure that they are correct.',
+    es: 'Verifique la configuración del proxy para asegurarse de que esté correcta.',
     de: 'Überprüfen Sie die Proxy-Einstellungen, um sicherzustellen, dass sie korrekt sind.',
     fr: 'Vérifiez que les paramètres du proxy sont corrects',
     hu: 'Ellenőrizni kell, hogy a proxy beállításai biztosan helyesek-e.',
@@ -1222,6 +1330,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.proxy_auth_err_ctrl': {
     en: 'Open settings',
+    es: 'Abrir configuraciones',
     de: 'Einstellungen öffnen',
     fr: 'Ouvrir les paramètres',
     hu: 'Beállítások',
@@ -1233,6 +1342,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.history_del_sites': {
     en: 'Clearing history',
+    es: 'Limpiando historial',
     de: 'Chronik wird gelöscht',
     fr: 'Effacer l’historique',
     hu: 'Az előzmények törlése',
@@ -1244,6 +1354,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.history_del_sites_nothing': {
     en: 'Nothing to clear',
+    es: 'Nada que limpiar',
     de: 'Nichts zu löschen',
     fr: 'Rien à effacer',
     hu: 'Semmi nem lett törölve',
@@ -1255,6 +1366,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.cc.err': {
     en: 'Unable to clear cookies',
+    es: 'No se pueden borrar las cookies',
     de: 'Cookies konnten nicht gelöscht werden',
     fr: 'Impossible d’effacer les cookies',
     hu: 'A sütik nem törölhetők',
@@ -1266,6 +1378,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.cc.err_url': {
     en: 'Incorrect URL: ',
+    es: 'URL incorrecta: ',
     de: 'Falsche URL: ',
     fr: 'URL incorrecte: ',
     hu: 'Hibás URL: ',
@@ -1277,6 +1390,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.cc.ok': {
     en: 'Cookies were cleared',
+    es: 'Las cookies fueron eliminadas',
     de: 'Cookies wurden gelöscht',
     fr: 'Les cookies ont été effacés',
     hu: 'A sütik törlése kész',
@@ -1287,6 +1401,7 @@ export const sidebarTranslations: Translations = {
   },
   'notif.switch_to_tab': {
     en: 'Switch to tab',
+    es: 'Cambiar a la pestaña',
     de: 'Zu Tab wechseln',
     fr: `Passer à l'onglet`,
     hu: 'Váltás a lapra',
@@ -1302,6 +1417,7 @@ export const sidebarTranslations: Translations = {
   // -
   'colors.toolbar': {
     en: 'Default',
+    es: 'Por defecto',
     de: 'Standard',
     fr: 'Par défaut',
     hu: 'alapértelmezett',
@@ -1313,6 +1429,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.gray': {
     en: 'Default',
+    es: 'Gris',
     de: 'Standard',
     fr: 'Par défaut',
     hu: 'alapértelmezett',
@@ -1324,6 +1441,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.blue': {
     en: 'Blue',
+    es: 'Azul',
     de: 'Blau',
     fr: 'Bleu',
     hu: 'kék',
@@ -1335,6 +1453,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.turquoise': {
     en: 'Turquoise',
+    es: 'Turquesa',
     de: 'Türkis',
     fr: 'Turquoise',
     hu: 'türkiz',
@@ -1346,6 +1465,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.cyan': {
     en: 'Cyan',
+    es: 'Cian',
     de: 'Cyan',
     fr: 'Cyan',
     hu: 'cián',
@@ -1357,6 +1477,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.green': {
     en: 'Green',
+    es: 'Verde',
     de: 'Grün',
     fr: 'Vert',
     hu: 'zöld',
@@ -1368,6 +1489,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.yellow': {
     en: 'Yellow',
+    es: 'Amarillo',
     de: 'Gelb',
     fr: 'Jaune',
     hu: 'sárga',
@@ -1379,6 +1501,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.orange': {
     en: 'Orange',
+    es: 'Naranja',
     de: 'Orange',
     hu: 'narancssárga',
     fr: 'Orange',
@@ -1389,6 +1512,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.red': {
     en: 'Red',
+    es: 'Rojo',
     de: 'Rot',
     fr: 'Rouge',
     hu: 'vörös',
@@ -1400,6 +1524,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.pink': {
     en: 'Pink',
+    es: 'Rosa',
     de: 'Rosa',
     fr: 'Rose',
     hu: 'rózsaszín',
@@ -1410,6 +1535,7 @@ export const sidebarTranslations: Translations = {
   },
   'colors.purple': {
     en: 'Purple',
+    es: 'Púrpura',
     de: 'Lila',
     fr: 'Violet',
     hu: 'lila',

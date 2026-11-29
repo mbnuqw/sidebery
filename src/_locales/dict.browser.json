@@ -1,10 +1,12 @@
 {
   "ExtName": {
     "en": "Sidebery",
+    "es": "Sidebery",
     "ru": "Sidebery"
   },
   "ExtDesc": {
     "en": "Tabs tree, bookmarks and history in a highly configurable sidebar.",
+    "es": "Árbol de pestañas, marcadores y historial en una barra lateral altamente configurable.",
     "de": "Baumstruktur der Tabs, Lesezeichen und Verlauf in einer hochgradig konfigurierbaren Seitenleiste.",
     "fr": "Arborescence d’onglets, marque-pages et historique dans une barre latérale hautement configurable.",
     "hu": "Böngészőlapok fanézetben, könyvjelzők és előzmények egy nagymértékben személyre szabható oldalsávon.",
@@ -16,6 +18,7 @@
   },
   "ActionTitle": {
     "en": "Toggle Sidebery sidebar\nMiddle click: Open settings",
+    "es": "Alternar la barra lateral de Sidebery\nClic medio: Abrir configuraciones",
     "de": "Sidebery Seitenleiste umschalten\nMittelklick: Einstellungen öffnen",
     "fr": "Ouvrir/fermer le panneau Sidebery\nClic-milieu: Ouvrir les paramètres",
     "hu": "A Sidebery oldalsáv ki-/bekapcsolása\nKözépső gomb: Beállítások",
@@ -28,6 +31,7 @@
 
   "KbOpenSidebarPanel": {
     "en": "Open/Close sidebar panel",
+    "es": "Abrir/Cerrar panel de la barra lateral",
     "de": "Seitenleiste öffnen/schließen",
     "fr": "Ouvrir/fermer la barre latérale",
     "hu": "Az oldalsáv megnyitása/bezárása",
@@ -39,6 +43,7 @@
   },
   "KbActivate": {
     "en": "Activate/Apply",
+    "es": "Activar/Aplicar",
     "de": "Aktivieren/Anwenden",
     "fr": "Activer/Appliquer",
     "hu": "Aktiválás/Alkalmazás",
@@ -50,6 +55,7 @@
   },
   "KbResetSelection": {
     "en": "Cancel/Reset",
+    "es": "Cancelar/Restablecer",
     "de": "Abbrechen/Zurücksetzen",
     "fr": "Annuler/Réinitialiser",
     "hu": "Mégse/Visszaállítás",
@@ -61,6 +67,7 @@
   },
   "KbSearch": {
     "en": "Search",
+    "es": "Buscar",
     "de": "Suche",
     "fr": "Recherche",
     "hu": "Keresés",
@@ -72,6 +79,7 @@
   },
   "KbHideActPanel": {
     "en": "Hide selected (or active) panel",
+    "es": "Ocultar el panel seleccionado (o activo)",
     "de": "Ausgewähltes (oder aktives) Panel ausblenden",
     "fr": "Cacher le panneau sélectionné (ou actif)",
     "hu": "A kijelölt (vagy aktív) panel elrejtése",
@@ -83,6 +91,7 @@
   },
   "KbCreateSnapshot": {
     "en": "Create snapshot",
+    "es": "Crear instantánea",
     "de": "Schnappschuss erstellen",
     "fr": "Créer un instantané",
     "hu": "Pillanatkép készítése",
@@ -94,6 +103,7 @@
   },
   "KbOpenSnapViewer": {
     "en": "Open snapshots viewer",
+    "es": "Abrir visor de instantáneas",
     "de": "Schnappschuss-Betrachter öffnen",
     "fr": "Ouvrir la visionneuse d’instantané",
     "hu": "A pillanatképek megtekintése",
@@ -105,6 +115,7 @@
   },
   "KbMenu": {
     "en": "Open menu for selected (or active) tab, bookmark or panel",
+    "es": "Abrir menú para la pestaña, marcador o panel seleccionados (o activos)",
     "de": "Menü für ausgewählten (oder aktiven) Tab, Lesezeichen oder Panel öffnen",
     "fr": "Ouvrir le menu pour l’onglet, le marque-page ou le panneau sélectionné (ou actif)",
     "hu": "A kijelölt (vagy aktív) lap, könyvjelző vagy panel menüjének megnyitása",
@@ -116,6 +127,7 @@
   },
   "KbOpenPanelConfig": {
     "en": "Open panel config",
+    "es": "Abrir configuración del panel",
     "de": "Panel-Einstellungen öffnen",
     "fr": "Ouvrir la configuration du panneau",
     "zh_CN": "打开面板配置",
@@ -124,6 +136,7 @@
   },
   "KbCopyTitle": {
     "en": "Copy titles of selected tabs/bookmarks or active tab",
+    "es": "Copiar títulos de las pestañas/marcadores seleccionados o la pestaña activa",
     "de": "Titel der ausgewählten Tabs/Lesezeichen oder des aktiven Tabs kopieren",
     "fr": "Copier le titre des onglets/marque-pages sélectionnés ou de l’onglet actif",
     "zh_CN": "复制选定标签页/书签或活动标签页的标题",
@@ -132,6 +145,7 @@
   },
   "KbCopyUrl": {
     "en": "Copy URLs of selected tabs/bookmarks or active tab",
+    "es": "Copiar URLs de las pestañas/marcadores seleccionados o la pestaña activa",
     "de": "URL(s) der ausgewählten Tabs/Lesezeichen oder des aktiven Tabs kopieren",
     "fr": "Copier l’URL des onglets/marque-pages sélectionnés ou de l’onglet actif",
     "zh_CN": "复制选定标签页/书签或活动标签页的网址",
@@ -140,6 +154,7 @@
   },
   "KbCopyByTmplt0": {
     "en": "Copy selected tabs/bookmarks or active tab by first template",
+    "es": "Copiar pestañas/marcadores seleccionados o la pestaña activa según el primer plantilla",
     "de": "Ausgewählte Tabs/Lesezeichen oder aktiven Tab mit der ersten Vorlage kopieren",
     "fr": "Copier les onglets/marque-pages sélectionnés ou l’onglet actif avec le premier modèle",
     "zh_CN": "通过第一个模板复制选定标签页/书签或活动标签页",
@@ -148,6 +163,7 @@
   },
   "KbCopyByTmplt1": {
     "en": "Copy selected tabs/bookmarks or active tab by second template",
+    "es": "Copiar pestañas/marcadores seleccionados o la pestaña activa según el segundo plantilla",
     "de": "Ausgewählte Tabs/Lesezeichen oder aktiven Tab mit der zweiten Vorlage kopieren",
     "fr": "Copier les onglets/marque-pages sélectionnés ou l’onglet actif avec le deuxième modèle",
     "zh_CN": "通过第二个模板复制选定标签页/书签或活动标签页",
@@ -156,6 +172,7 @@
   },
   "KbCopyByTmplt2": {
     "en": "Copy selected tabs/bookmarks or active tab by third template",
+    "es": "Copiar pestañas/marcadores seleccionados o la pestaña activa según el tercer plantilla",
     "de": "Ausgewählte Tabs/Lesezeichen oder aktiven Tab mit der dritten Vorlage kopieren",
     "fr": "Copier les onglets/marque-pages sélectionnés ou l’onglet actif avec le troisième modèle",
     "zh_CN": "通过第三个模板复制选定标签页/书签或活动标签页",
@@ -164,6 +181,7 @@
   },
   "KbCopyByTmplt3": {
     "en": "Copy selected tabs/bookmarks or active tab by fourth template",
+    "es": "Copiar pestañas/marcadores seleccionados o la pestaña activa según el cuarto plantilla",
     "de": "Ausgewählte Tabs/Lesezeichen oder aktiven Tab mit der vierten Vorlage kopieren",
     "fr": "Copier les onglets/marque-pages sélectionnés ou l’onglet actif avec le quatrième modèle",
     "zh_CN": "通过第四个模板复制选定标签页/书签或活动标签页",
@@ -172,6 +190,7 @@
   },
   "KbCopyByTmplt4": {
     "en": "Copy selected tabs/bookmarks or active tab by fifth template",
+    "es": "Copiar pestañas/marcadores seleccionados o la pestaña activa según el quinto plantilla",
     "de": "Ausgewählte Tabs/Lesezeichen oder aktiven Tab mit der fünften Vorlage kopieren",
     "fr": "Copier les onglets/marque-pages sélectionnés ou l’onglet actif avec le cinquième modèle",
     "zh_CN": "通过第五个模板复制选定标签页/书签或活动标签页",
@@ -180,6 +199,7 @@
   },
   "KbOpenBookmarksSubPanel": {
     "en": "Open bookmarks sub-panel",
+    "es": "Abrir subpanel de marcadores",
     "de": "Lesezeichen-Unter-Panel öffnen",
     "fr": "Ouvrir le sous-panneau des marque-pages",
     "zh_CN": "打开书签子面板",
@@ -188,6 +208,7 @@
   },
   "KbOpenSyncPopup": {
     "en": "Open sync popup",
+    "es": "Abrir ventana emergente de sincronización",
     "de": "Synchronisationsdialog öffnen",
     "fr": "Ouvrir la popup de synchronisation",
     "zh_CN": "打开同步弹出窗口",
@@ -196,6 +217,7 @@
   },
   "KbNextPanel": {
     "en": "Switch to next panel",
+    "es": "Cambiar al siguiente panel",
     "de": "Zum nächsten Panel wechseln",
     "fr": "Basculer sur le panneau suivant",
     "hu": "Váltás a következő panelra",
@@ -207,6 +229,7 @@
   },
   "KbLoopPanelsForwards": {
     "en": "Loop through panels (Forwards)",
+    "es": "Recorrer paneles (hacia adelante)",
     "de": "Durch die Panels schalten (vorwärts)",
     "fr": "Boucle à travers les panneaux (vers l'avant)",
     "hu": "Panelek áttekintése (előre)",
@@ -218,6 +241,7 @@
   },
   "KbLoopPanelsBackwards": {
     "en": "Loop through panels (Backwards)",
+    "es": "Recorrer paneles (hacia atrás)",
     "de": "Durch die Panels schalten (rückwärts)",
     "fr": "Boucle à travers les panneaux (à rebours)",
     "hu": "Panelek áttekintése (visszafelé)",
@@ -229,6 +253,7 @@
   },
   "KbPrevPanel": {
     "en": "Switch to previous panel",
+    "es": "Cambiar al panel anterior",
     "de": "Zum vorherigen Panel wechseln",
     "fr": "Basculer sur le panneau précédent",
     "hu": "Váltás az előző panelra",
@@ -240,6 +265,7 @@
   },
   "KbSwitchToPanel0": {
     "en": "Switch to first panel",
+    "es": "Cambiar al primer panel",
     "de": "Zum ersten Panel wechseln",
     "fr": "Basculer sur le premier panneau",
     "hu": "Váltás az első panelra",
@@ -251,6 +277,7 @@
   },
   "KbSwitchToPanel1": {
     "en": "Switch to second panel",
+    "es": "Cambiar al segundo panel",
     "de": "Zum zweiten Panel wechseln",
     "fr": "Basculer sur le second panneau",
     "hu": "Váltás a második panelra",
@@ -262,6 +289,7 @@
   },
   "KbSwitchToPanel2": {
     "en": "Switch to third panel",
+    "es": "Cambiar al tercer panel",
     "de": "Zum dritten Panel wechseln",
     "fr": "Basculer sur le troisième panneau",
     "hu": "Váltás a harmadik panelra",
@@ -273,6 +301,7 @@
   },
   "KbSwitchToPanel3": {
     "en": "Switch to fourth panel",
+    "es": "Cambiar al cuarto panel",
     "de": "Zum vierten Panel wechseln",
     "fr": "Basculer sur le quatrième panneau",
     "hu": "Váltás a negyedik panelra",
@@ -284,6 +313,7 @@
   },
   "KbSwitchToPanel4": {
     "en": "Switch to fifth panel",
+    "es": "Cambiar al quinto panel",
     "de": "Zum fünften Panel wechseln",
     "fr": "Basculer sur le cinquième panneau",
     "hu": "Váltás az ötödik panelra",
@@ -295,6 +325,7 @@
   },
   "KbSwitchToPanel5": {
     "en": "Switch to sixth panel",
+    "es": "Cambiar al sexto panel",
     "de": "Zum sechsten Panel wechseln",
     "fr": "Basculer sur le sixième panneau",
     "hu": "Váltás a hatodik panelra",
@@ -306,6 +337,7 @@
   },
   "KbSwitchToPanel6": {
     "en": "Switch to seventh panel",
+    "es": "Cambiar al séptimo panel",
     "de": "Zum siebten Panel wechseln",
     "fr": "Basculer sur le septième panneau",
     "hu": "Váltás a hetedik panelra",
@@ -317,6 +349,7 @@
   },
   "KbSwitchToPanel7": {
     "en": "Switch to eighth panel",
+    "es": "Cambiar al octavo panel",
     "de": "Zum achten Panel wechseln",
     "fr": "Basculer sur le huitième panneau",
     "hu": "Váltás a nyolcadik panelra",
@@ -328,6 +361,7 @@
   },
   "KbSwitchToPanel8": {
     "en": "Switch to ninth panel",
+    "es": "Cambiar al noveno panel",
     "de": "Zum neunten Panel wechseln",
     "fr": "Basculer sur le neuvième panneau",
     "hu": "Váltás a kilencedik panelra",
@@ -339,6 +373,7 @@
   },
   "KbSwitchToPanel9": {
     "en": "Switch to tenth panel",
+    "es": "Cambiar al décimo panel",
     "de": "Zum zehnten Panel wechseln",
     "fr": "Basculer sur le dixième panneau",
     "hu": "Váltás a tizedik panelra",
@@ -350,6 +385,7 @@
   },
   "KbSwitchToPrevPanel": {
     "en": "Switch to previously active panel",
+    "es": "Cambiar al panel activo anterior",
     "de": "Zum zuletzt aktiven Panel wechseln",
     "fr": "Basculer sur le panneau précédemment actif",
     "zh_CN": "切换到之前活动的面板",
@@ -358,6 +394,7 @@
   },
   "KbScrollToActivePanelTop": {
     "en": "Scroll to the top of the active panel",
+    "es": "Desplazarse hasta la parte superior del panel activo",
     "de": "Zum Anfang des aktiven Panels scrollen",
     "fr": "Scroller tout en haut du panneau actif",
     "hu": "Ugrás az aktív panel tetejére",
@@ -369,6 +406,7 @@
   },
   "KbScrollToActivePanelBottom": {
     "en": "Scroll to the bottom of the active panel",
+    "es": "Desplazarse hasta la parte inferior del panel activo",
     "de": "Zum Ende des aktiven Panels scrollen",
     "fr": "Scroller tout en bas du panneau actif",
     "hu": "Ugrás az aktív panel aljára",
@@ -380,6 +418,7 @@
   },
   "KbDuplicateTabs": {
     "en": "Duplicate selected (or active) tabs",
+    "es": "Duplicar pestañas seleccionadas (o activas)",
     "de": "Ausgewählte (oder aktiven) Tab(s) duplizieren",
     "fr": "Dupliquer les onglets sélectionnés (ou actifs)",
     "hu": "A kijelölt (vagy aktív) panel megkettőzése",
@@ -391,6 +430,7 @@
   },
   "KbPinTabs": {
     "en": "Pin/Unpin selected (or active) tabs",
+    "es": "Fijar/Desfijar pestañas seleccionadas (o activas)",
     "de": "Ausgewählte (oder aktiven) Tab(s) anheften/lösen",
     "fr": "Épingler/Désépingler les onglets sélectionnés (ou actifs)",
     "hu": "A kijelölt (vagy aktív) lapok rögzítése/feloldása",
@@ -402,6 +442,7 @@
   },
   "KbGroupTabs": {
     "en": "Group selected (or active) tabs",
+    "es": "Agrupar pestañas seleccionadas (o activas)",
     "de": "Ausgewählte (oder aktiven) Tab(s) gruppieren",
     "fr": "Grouper les onglets sélectionnés (ou actifs)",
     "hu": "A kijelölt (vagy aktív) lapok csoportosítása",
@@ -413,6 +454,7 @@
   },
   "KbGroupTabsAct": {
     "en": "Group selected (or active) tabs and switch to group page",
+    "es": "Agrupar pestañas seleccionadas (o activas) y cambiar a la página del grupo",
     "de": "Ausgewählte (oder aktiven) Tab(s) gruppieren und zur Gruppenseite wechseln",
     "fr": "Grouper les onglets sélectionnés (ou actifs) et basculer à la page du groupe",
     "hu": "A kijelölt (vagy aktív) lapok csoportosítása és ugrás a csoportoldalra",
@@ -424,6 +466,7 @@
   },
   "KbFlattenTabs": {
     "en": "Flatten selected tabs",
+    "es": "Aplanar pestañas seleccionadas",
     "de": "Ausgewählte Tabs abflachen",
     "fr": "Aplatir les onglets sélectionnés",
     "hu": "A kijelölt lapok szintcsökkentése",
@@ -435,6 +478,7 @@
   },
   "KbEditTitle": {
     "en": "Edit title",
+    "es": "Editar título",
     "de": "Titel bearbeiten",
     "fr": "Modifier le titre",
     "zh_CN": "编辑标题",
@@ -443,6 +487,7 @@
   },
   "KbOpenNewTabInCurrPanel": {
     "en": "Open a new tab in the active panel",
+    "es": "Abrir una nueva pestaña en el panel activo",
     "de": "Neuen Tab im aktiven Panel öffnen",
     "fr": "Ouvrir un nouvel onglet dans le panneau actif",
     "hu": "Új lap az aktív panelon",
@@ -454,6 +499,7 @@
   },
   "KbOpenNewTabAfter": {
     "en": "Open a new tab after the active tab",
+    "es": "Abrir una nueva pestaña después de la pestaña activa",
     "de": "Neuen Tab nach dem aktiven Tab öffnen",
     "fr": "Ouvrir un nouvel onglet après l’onglet actif",
     "hu": "Új lap az aktív lap után",
@@ -465,6 +511,7 @@
   },
   "KbOpenNewTabAsFirstChild": {
     "en": "Open a new tab as the first child of the active tab",
+    "es": "Abrir una nueva pestaña como primer hijo de la pestaña activa",
     "de": "Neuen Tab als erstes Unterelement des aktiven Tabs öffnen",
     "fr": "Ouvrir un nouvel onglet comme premier enfant de l’onglet actif",
     "hu": "Új lap az aktív lap első utódlapjaként",
@@ -476,6 +523,7 @@
   },
   "KbOpenNewTabAsLastChild": {
     "en": "Open a new tab as the last child of the active tab",
+    "es": "Abrir una nueva pestaña como último hijo de la pestaña activa",
     "de": "Neuen Tab als letztes Unterelement des aktiven Tabs öffnen",
     "fr": "Ouvrir un nouvel onglet comme dernier enfant de l’onglet actif",
     "hu": "Új lap az aktív lap utolsó utódlapjaként",
@@ -487,6 +535,7 @@
   },
   "KbRm": {
     "en": "Close selected or active tab / Delete selected bookmarks",
+    "es": "Cerrar la pestaña seleccionada o activa / Eliminar los marcadores seleccionados",
     "de": "Ausgewählte Elemente oder aktiven Tab entfernen",
     "fr": "Fermer l’onglet sélectionné ou actif / Supprimer les marque-pages sélectionnés",
     "hu": "A kijelölt (vagy aktív) lap bezárása / A kijelölt könyvjelző törlése",
@@ -498,6 +547,7 @@
   },
   "KbRmTAIP": {
     "en": "Close tabs above (in current panel)",
+    "es": "Cerrar pestañas superiores (en el panel actual)",
     "de": "Tabs darüber schließen (im aktiven Panel)",
     "fr": "Fermer les onglets au-dessus (dans le panneau courant)",
     "hu": "Az aktív lap feletti lapok bezárása",
@@ -509,6 +559,7 @@
   },
   "KbRmTBIP": {
     "en": "Close tabs below (in current panel)",
+    "es": "Cerrar pestañas inferiores (en el panel actual)",
     "de": "Tabs darunter schließen (im aktiven Panel)",
     "fr": "Fermer les onglets en dessous (dans le panneau courant)",
     "hu": "Az aktív lap alatti lapok bezárása",
@@ -520,6 +571,7 @@
   },
   "KbRmTOIP": {
     "en": "Close other tabs (in current panel)",
+    "es": "Cerrar otras pestañas (en el panel actual)",
     "de": "Andere Tabs schließen (im aktiven Panel)",
     "fr": "Fermer les autres onglets (dans le panneau courant)",
     "hu": "A többi lap bezárása (az aktív panelon)",
@@ -531,6 +583,7 @@
   },
   "KbSelNextPanel": {
     "en": "Select next panel",
+    "es": "Seleccionar el siguiente panel",
     "de": "Nächstes Panel auswählen",
     "fr": "Sélectionner le panneau suivant",
     "hu": "A következő panel kijelölése",
@@ -542,6 +595,7 @@
   },
   "KbSelPrevPanel": {
     "en": "Select previous panel",
+    "es": "Seleccionar el panel anterior",
     "de": "Vorheriges Panel auswählen",
     "fr": "Sélectionner le panneau précédent",
     "hu": "Az előző panel kijelölése",
@@ -553,6 +607,7 @@
   },
   "KbSelectAll": {
     "en": "Select all",
+    "es": "Seleccionar todo",
     "de": "Alle auswählen",
     "fr": "Sélectionner tout",
     "hu": "Az összes kijelölése",
@@ -564,6 +619,7 @@
   },
   "KbUp": {
     "en": "Select up",
+    "es": "Seleccionar arriba",
     "de": "Darüber auswählen",
     "fr": "Sélectionner au-dessus",
     "hu": "Kijelölés felfelé",
@@ -575,6 +631,7 @@
   },
   "KbDown": {
     "en": "Select down",
+    "es": "Seleccionar abajo",
     "de": "Darunter auswählen",
     "fr": "Sélectionner en dessous",
     "hu": "Kijelölés lefelé",
@@ -586,6 +643,7 @@
   },
   "KbUpShift": {
     "en": "Select range up",
+    "es": "Seleccionar rango hacia arriba",
     "de": "Bereich darüber auswählen",
     "fr": "Étendre la sélection vers le haut",
     "hu": "Tartománykijelölés felfelé",
@@ -597,6 +655,7 @@
   },
   "KbDownShift": {
     "en": "Select range down",
+    "es": "Seleccionar rango hacia abajo",
     "de": "Bereich darunter auswählen",
     "fr": "Étendre la sélection vers le bas",
     "hu": "Tartománykijelölés lefelé",
@@ -608,6 +667,7 @@
   },
   "KbSelBranch": {
     "en": "Select the whole branch of tabs",
+    "es": "Selecciona la rama entera de pestañas",
     "de": "Gesamten Tab-Zweig auswählen",
     "fr": "Sélectionnez toute la branche d'onglets",
     "hu": "Válassza ki a lapok teljes ágát",
@@ -619,6 +679,7 @@
   },
   "KbSelChildTabs": {
     "en": "Select child tabs",
+    "es": "Selecciona las pestañas hijas",
     "de": "Untergeordnete Tabs auswählen",
     "fr": "Sélectionner les onglets enfants",
     "hu": "Az utódlapok kijelölése",
@@ -630,6 +691,7 @@
   },
   "KbLockSel": {
     "en": "Lock/Unlock selection",
+    "es": "Bloquear/Desbloquear selección",
     "de": "Auswahl sperren/entsperren",
     "fr": "Vérouiller/Dévérouiller la selection",
     "hu": "Kijelölés zárolása/feloldása",
@@ -641,6 +703,7 @@
   },
   "KbUnloadTabs": {
     "en": "Unload selected/active tabs",
+    "es": "Descargar pestañas seleccionadas/activas",
     "de": "Ausgewählte/aktive Tabs entladen",
     "fr": "Décharger les onglets sélectionnées/actifs",
     "hu": "A kijelölt/aktív lap kisöprése",
@@ -652,6 +715,7 @@
   },
   "KbUnloadATIP": {
     "en": "Unload all tabs in panel",
+    "es": "Descargar todas las pestañas en el panel",
     "de": "Alle Tabs im Panel entladen",
     "fr": "Décharger tous les onglets du panneau",
     "hu": "A panel összes lapjának kisöprése",
@@ -663,6 +727,7 @@
   },
   "KbUnloadOTIP": {
     "en": "Unload other tabs in panel",
+    "es": "Descargar otras pestañas en el panel",
     "de": "Andere Tabs im Panel entladen",
     "fr": "Décharger les autres onglets du panneau",
     "hu": "A panel többi lapjának kisöprése",
@@ -674,6 +739,7 @@
   },
   "KbUnloadFTIP": {
     "en": "Unload folded tabs in panel",
+    "es": "Descargar pestañas plegadas en el panel",
     "de": "Eingeklappte Tabs im Panel entladen",
     "fr": "Décharger les onglets repliés du panneau",
     "hu": "A panel becsukott lapjainak kisöprése",
@@ -685,6 +751,7 @@
   },
   "KbUnloadATIIP": {
     "en": "Unload all tabs in inactive panels",
+    "es": "Descargar todas las pestañas en paneles inactivos",
     "de": "Alle Tabs in inaktiven Panels entladen",
     "fr": "Décharger tous les onglets des panneaux inactifs",
     "hu": "Az inaktív panelok lapjainak kisöprése",
@@ -696,6 +763,7 @@
   },
   "KbFoldBranch": {
     "en": "Fold selected branch",
+    "es": "Plegar rama seleccionada",
     "de": "Ausgewählten Zweig einklappen",
     "fr": "Replier la branche sélectionnée",
     "hu": "A kijelölt ág becsukása",
@@ -707,6 +775,7 @@
   },
   "KbExpandBranch": {
     "en": "Expand selected branch",
+    "es": "Desplegar rama seleccionada",
     "de": "Ausgewählten Zweig ausklappen",
     "fr": "Déplier la branche sélectionnée",
     "hu": "A kijelölt ág lenyitása",
@@ -718,6 +787,7 @@
   },
   "KbToggleBranch": {
     "en": "Toggle selected branch",
+    "es": "Alternar rama seleccionada",
     "de": "Ausgewählten Zweig umschalten",
     "fr": "Déplier/Replier la branche sélectionnée",
     "hu": "A kijelölt ág nyitása/csukása",
@@ -729,6 +799,7 @@
   },
   "KbFoldInactBranches": {
     "en": "Fold inactive branches",
+    "es": "Plegar ramas inactivas",
     "de": "Inaktive Zweige einklappen",
     "fr": "Replier les branches inactives",
     "hu": "Az inaktív ágak becsukása",
@@ -740,6 +811,7 @@
   },
   "KbActPrevActTabC": {
     "en": "Activate previously active tab (Tab flip)",
+    "es": "Activar la pestaña anteriormente activa (Volteo de pestañas)",
     "de": "Zuvor aktiven Tab aktivieren (Tabwechsel)",
     "fr": "Activer l'onglet précédemment actif (Onglet revers)",
     "hu": "Korábban aktív lap aktiválása (lapváltogatás)",
@@ -751,6 +823,7 @@
   },
   "KbActPrevActTab": {
     "en": "Active tabs history: Back",
+    "es": "Historial de pestañas activas: Atrás",
     "de": "Tab-Aktivierungschronik: Zurück",
     "fr": "Historique des onglets actifs: Reculer",
     "hu": "Aktív lapok előzménye: vissza",
@@ -762,6 +835,7 @@
   },
   "KbActNextActTab": {
     "en": "Active tabs history: Forward",
+    "es": "Historial de pestañas activas: Adelante",
     "de": "Tab-Aktivierungschronik: Vor",
     "fr": "Historique des onglets actifs: Avancer",
     "hu": "Aktív lapok előzménye: előre",
@@ -773,6 +847,7 @@
   },
   "KbActPanelPrevActTab": {
     "en": "Active tabs history of panel: Back",
+    "es": "Historial de pestañas activas del panel: Atrás",
     "de": "Tab-Aktivierungschronik des aktiven Panels: Zurück",
     "fr": "Historique des onglets actifs du panneau: Reculer",
     "hu": "A panel aktív lapjainak előzménye: vissza",
@@ -784,6 +859,7 @@
   },
   "KbActPanelNextActTab": {
     "en": "Active tabs history of panel: Forward",
+    "es": "Historial de pestañas activas del panel: Adelante",
     "de": "Tab-Aktivierungschronik des aktiven Panels: Vor",
     "fr": "Historique des onglets actifs du panneau: Avancer",
     "hu": "A panel aktív lapjainak előzménye: előre",
@@ -795,6 +871,7 @@
   },
   "KbSwitchToNextTab": {
     "en": "Switch to the next tab",
+    "es": "Cambiar a la siguiente pestaña",
     "de": "Zum nächsten Tab wechseln",
     "fr": "Basculer sur l’onglet suivant",
     "hu": "Váltás a következő lapra",
@@ -806,6 +883,7 @@
   },
   "KbSwitchToPrevTab": {
     "en": "Switch to the prev tab",
+    "es": "Cambiar a la pestaña anterior",
     "de": "Zum vorherigen Tab wechseln",
     "fr": "Basculer sur l’onglet précédent",
     "hu": "Váltás az előző lapra",
@@ -817,6 +895,7 @@
   },
   "KbSwitchToParentTab": {
     "en": "Switch to parent tab",
+    "es": "Cambiar a la pestaña padre",
     "de": "Zum übergeordneten Tab wechseln",
     "fr": "Basculer sur l’onglet parent",
     "hu": "Váltás a szülőlapra",
@@ -828,6 +907,7 @@
   },
   "KbSwitchToUnpinnedTab0": {
     "en": "Switch to first unpinned tab of active panel",
+    "es": "Cambiar a la primera pestaña no fijada del panel activo",
     "de": "Zum ersten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le premier onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel első feloldott lapjára",
@@ -839,6 +919,7 @@
   },
   "KbSwitchToUnpinnedTab1": {
     "en": "Switch to second unpinned tab of active panel",
+    "es": "Cambiar a la segunda pestaña no fijada del panel activo",
     "de": "Zum zweiten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le second onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel második feloldott lapjára",
@@ -850,6 +931,7 @@
   },
   "KbSwitchToUnpinnedTab2": {
     "en": "Switch to third unpinned tab of active panel",
+    "es": "Cambiar a la tercera pestaña no fijada del panel activo",
     "de": "Zum dritten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le troisième onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel harmadik feloldott lapjára",
@@ -861,6 +943,7 @@
   },
   "KbSwitchToUnpinnedTab3": {
     "en": "Switch to fourth unpinned tab of active panel",
+    "es": "Cambiar a la cuarta pestaña no fijada del panel activo",
     "de": "Zum vierten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le quatrième onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel negyedik feloldott lapjára",
@@ -872,6 +955,7 @@
   },
   "KbSwitchToUnpinnedTab4": {
     "en": "Switch to fifth unpinned tab of active panel",
+    "es": "Cambiar a la quinta pestaña no fijada del panel activo",
     "de": "Zum fünften unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le cinquième onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel ötödik feloldott lapjára",
@@ -883,6 +967,7 @@
   },
   "KbSwitchToUnpinnedTab5": {
     "en": "Switch to sixth unpinned tab of active panel",
+    "es": "Cambiar a la sexta pestaña no fijada del panel activo",
     "de": "Zum sechsten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le sixième onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel hatodik feloldott lapjára",
@@ -894,6 +979,7 @@
   },
   "KbSwitchToUnpinnedTab6": {
     "en": "Switch to seventh unpinned tab of active panel",
+    "es": "Cambiar a la séptima pestaña no fijada del panel activo",
     "de": "Zum siebten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le septième onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel hetedik feloldott lapjára",
@@ -905,6 +991,7 @@
   },
   "KbSwitchToUnpinnedTab7": {
     "en": "Switch to eighth unpinned tab of active panel",
+    "es": "Cambiar a la octava pestaña no fijada del panel activo",
     "de": "Zum achten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le huitième onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel nyolcadik feloldott lapjára",
@@ -916,6 +1003,7 @@
   },
   "KbSwitchToUnpinnedTab8": {
     "en": "Switch to ninth unpinned tab of active panel",
+    "es": "Cambiar a la novena pestaña no fijada del panel activo",
     "de": "Zum neunten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le neuvième onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel kilencedik feloldott lapjára",
@@ -927,6 +1015,7 @@
   },
   "KbSwitchToUnpinnedTab9": {
     "en": "Switch to tenth unpinned tab of active panel",
+    "es": "Cambiar a la décima pestaña no fijada del panel activo",
     "de": "Zum zehnten unangehefteten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le dixième onglet non-épinglé du panneau actif",
     "hu": "Váltás az aktív panel tizedik feloldott lapjára",
@@ -938,6 +1027,7 @@
   },
   "KbSwitchToTab0": {
     "en": "Switch to first tab of active panel",
+    "es": "Ir a la primera pestaña del panel activo",
     "de": "Zum ersten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le premier onglet du panneau actif",
     "hu": "Váltás az aktív panel első lapjára",
@@ -949,6 +1039,7 @@
   },
   "KbSwitchToTab1": {
     "en": "Switch to second tab of active panel",
+    "es": "Ir a la segunda pestaña del panel activo",
     "de": "Zum zweiten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le second onglet du panneau actif",
     "hu": "Váltás az aktív panel második lapjára",
@@ -960,6 +1051,7 @@
   },
   "KbSwitchToTab2": {
     "en": "Switch to third tab of active panel",
+    "es": "Ir a la tercera pestaña del panel activo",
     "de": "Zum dritten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le troisième onglet du panneau actif",
     "hu": "Váltás az aktív panel harmadik lapjára",
@@ -971,6 +1063,7 @@
   },
   "KbSwitchToTab3": {
     "en": "Switch to fourth tab of active panel",
+    "es": "Ir a la cuarta pestaña del panel activo",
     "de": "Zum vierten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le quatrième onglet du panneau actif",
     "hu": "Váltás az aktív panel negyedik lapjára",
@@ -982,6 +1075,7 @@
   },
   "KbSwitchToTab4": {
     "en": "Switch to fifth tab of active panel",
+    "es": "Ir a la quinta pestaña del panel activo",
     "de": "Zum fünften Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le cinquième onglet du panneau actif",
     "hu": "Váltás az aktív panel ötödik lapjára",
@@ -993,6 +1087,7 @@
   },
   "KbSwitchToTab5": {
     "en": "Switch to sixth tab of active panel",
+    "es": "Ir a la sexta pestaña del panel activo",
     "de": "Zum sechsten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le sixième onglet du panneau actif",
     "hu": "Váltás az aktív panel hatodik lapjára",
@@ -1004,6 +1099,7 @@
   },
   "KbSwitchToTab6": {
     "en": "Switch to seventh tab of active panel",
+    "es": "Ir a la séptima pestaña del panel activo",
     "de": "Zum siebten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le septième onglet du panneau actif",
     "hu": "Váltás az aktív panel hetedik lapjára",
@@ -1015,6 +1111,7 @@
   },
   "KbSwitchToTab7": {
     "en": "Switch to eighth tab of active panel",
+    "es": "Ir a la octava pestaña del panel activo",
     "de": "Zum achten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le huitième onglet du panneau actif",
     "hu": "Váltás az aktív panel nyolcadik lapjára",
@@ -1026,6 +1123,7 @@
   },
   "KbSwitchToTab8": {
     "en": "Switch to ninth tab of active panel",
+    "es": "Ir a la novena pestaña del panel activo",
     "de": "Zum neunten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le neuvième onglet du panneau actif",
     "hu": "Váltás az aktív panel kilencedik lapjára",
@@ -1037,6 +1135,7 @@
   },
   "KbSwitchToTab9": {
     "en": "Switch to tenth tab of active panel",
+    "es": "Ir a la décima pestaña del panel activo",
     "de": "Zum zehnten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le dixième onglet du panneau actif",
     "hu": "Váltás az aktív panel tizedik lapjára",
@@ -1048,6 +1147,7 @@
   },
   "KbSwitchToLastTab": {
     "en": "Switch to the last tab of active panel",
+    "es": "Ir a la última pestaña del panel activo",
     "de": "Zum letzten Tab des aktiven Panels wechseln",
     "fr": "Basculer sur le dernier onglet du panneau actif",
     "hu": "Váltás az aktív panel utolsó lapjára",
@@ -1059,6 +1159,7 @@
   },
   "KbMoveTabToAct": {
     "en": "Move selected tabs to the active tab",
+    "es": "Mover las pestañas seleccionadas a la pestaña activa",
     "de": "Ausgewählte Tabs zum aktiven Tab verschieben",
     "fr": "Déplacer les onglets sélectionnés sur l’onglet actif",
     "hu": "A kijelölt lapok áthelyezése az aktív laphoz",
@@ -1070,6 +1171,7 @@
   },
   "KbMoveTabsUp": {
     "en": "Move tabs up",
+    "es": "Mover las pestañas hacia arriba",
     "de": "Tabs nach oben verschieben",
     "fr": "Déplacer les onglets vers le haut",
     "hu": "A lapok mozgatása felfelé",
@@ -1081,6 +1183,7 @@
   },
   "KbMoveTabsDown": {
     "en": "Move tabs down",
+    "es": "Mover las pestañas hacia abajo",
     "de": "Tabs nach unten verschieben",
     "fr": "Déplacer les onglets vers le bas",
     "hu": "A lapok mozgatása lefelé",
@@ -1092,6 +1195,7 @@
   },
   "KbMoveTabsToPanelStart": {
     "en": "Move selected (or active) tabs to panel start",
+    "es": "Mover las pestañas seleccionadas (o activas) al inicio del panel",
     "de": "Ausgewählte (oder aktive) Tabs an den Anfang des Panels verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) au début du panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a panel elejére",
@@ -1103,6 +1207,7 @@
   },
   "KbMoveTabsToPanelEnd": {
     "en": "Move selected (or active) tabs to panel end",
+    "es": "Mover pestañas seleccionadas (o activas) al final del panel",
     "de": "Ausgewählte (oder aktive) Tabs an das Ende des Panels verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) à la fin du panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a panel végére",
@@ -1114,6 +1219,7 @@
   },
   "KbTabsIndent": {
     "en": "Increase tab's tree level (indent)",
+    "es": "Aumentar el nivel de árbol de la pestaña (indentar)",
     "de": "Tab-Ebene erhöhen (einrücken)",
     "fr": "Augmenter le niveau de l’arborescence (indenter)",
     "hu": "A lapok szintjének (behúzásának) növelése",
@@ -1125,6 +1231,7 @@
   },
   "KbTabsOutdent": {
     "en": "Decrease tab's tree level (outdent)",
+    "es": "Disminuir el nivel de árbol de la pestaña (desindentar)",
     "de": "Tab-Ebene reduzieren (ausrücken)",
     "fr": "Diminuer le niveau de l’arborescence (désindenter)",
     "hu": "A lapok szintjének (behúzásának) csökkentése",
@@ -1136,6 +1243,7 @@
   },
   "KbMoveTabsToPanel0": {
     "en": "Move selected (or active) tabs to first panel",
+    "es": "Mover pestañas seleccionadas (o activas) al primer panel",
     "de": "Ausgewählte (oder aktive) Tabs in das erste Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le premier panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása az első panelra",
@@ -1147,6 +1255,7 @@
   },
   "KbMoveTabsToPanel1": {
     "en": "Move selected (or active) tabs to second panel",
+    "es": "Mover pestañas seleccionadas (o activas) al segundo panel",
     "de": "Ausgewählte (oder aktive) Tabs in das zweite Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le second panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a második panelra",
@@ -1158,6 +1267,7 @@
   },
   "KbMoveTabsToPanel2": {
     "en": "Move selected (or active) tabs to third panel",
+    "es": "Mover pestañas seleccionadas (o activas) al tercer panel",
     "de": "Ausgewählte (oder aktive) Tabs in das dritte Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le troisième panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a harmadik panelra",
@@ -1169,6 +1279,7 @@
   },
   "KbMoveTabsToPanel3": {
     "en": "Move selected (or active) tabs to fourth panel",
+    "es": "Mover pestañas seleccionadas (o activas) al cuarto panel",
     "de": "Ausgewählte (oder aktive) Tabs in das vierte Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le quatrième panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a negyedik panelra",
@@ -1180,6 +1291,7 @@
   },
   "KbMoveTabsToPanel4": {
     "en": "Move selected (or active) tabs to fifth panel",
+    "es": "Mover pestañas seleccionadas (o activas) al quinto panel",
     "de": "Ausgewählte (oder aktive) Tabs in das fünfte Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le cinquième panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása az ötödik panelra",
@@ -1191,6 +1303,7 @@
   },
   "KbMoveTabsToPanel5": {
     "en": "Move selected (or active) tabs to sixth panel",
+    "es": "Mover pestañas seleccionadas (o activas) al sexto panel",
     "de": "Ausgewählte (oder aktive) Tabs in das sechste Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le sixième panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a hatodik panelra",
@@ -1202,6 +1315,7 @@
   },
   "KbMoveTabsToPanel6": {
     "en": "Move selected (or active) tabs to seventh panel",
+    "es": "Mover pestañas seleccionadas (o activas) al séptimo panel",
     "de": "Ausgewählte (oder aktive) Tabs in das siebte Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le septième panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a hetedik panelra",
@@ -1213,6 +1327,7 @@
   },
   "KbMoveTabsToPanel7": {
     "en": "Move selected (or active) tabs to eighth panel",
+    "es": "Mover pestañas seleccionadas (o activas) al octavo panel",
     "de": "Ausgewählte (oder aktive) Tabs in das achte Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le huitième panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a nyolcadik panelra",
@@ -1224,6 +1339,7 @@
   },
   "KbMoveTabsToPanel8": {
     "en": "Move selected (or active) tabs to ninth panel",
+    "es": "Mover pestañas seleccionadas (o activas) al noveno panel",
     "de": "Ausgewählte (oder aktive) Tabs in das neunte Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le neuvième panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a kilencedik panelra",
@@ -1235,6 +1351,7 @@
   },
   "KbMoveTabsToPanel9": {
     "en": "Move selected (or active) tabs to tenth panel",
+    "es": "Mover pestañas seleccionadas (o activas) al décimo panel",
     "de": "Ausgewählte (oder aktive) Tabs in das zehnte Panel verschieben",
     "fr": "Déplacer les onglets sélectionnés (ou l’onglet actif) vers le dixième panneau",
     "hu": "A kijelölt (vagy aktív) lapok mozgatása a tizedik panelra",
@@ -1246,6 +1363,7 @@
   },
   "KbSortTabsByTitleAsc": {
     "en": "Sort selected tabs or siblings of the active tab by title (A-z)",
+    "es": "Ordenar pestañas seleccionadas o hermanas de la pestaña activa por título (A-z)",
     "de": "Ausgewählte Tabs oder Tabs auf gleicher Ebene des aktiven Tabs nach Titel sortieren (A-z)",
     "fr": "Trier les onglets sélectionnés ou les voisins de l’onglet actif par titre (A-z)",
     "hu": "A kijelölt lapok vagy aktív lap testvérlapjainak rendezése cím szerint (A–z)",
@@ -1256,6 +1374,7 @@
   },
   "KbSortTabsByTitleDes": {
     "en": "Sort selected tabs or siblings of the active tab by title (z-A)",
+    "es": "Ordenar pestañas seleccionadas o hermanas de la pestaña activa por título (z-A)",
     "de": "Ausgewählte Tabs oder Tabs auf gleicher Ebene des aktiven Tabs nach Titel sortieren (z-A)",
     "fr": "Trier les onglets sélectionnés ou les voisins de l’onglet actif par titre (z-A)",
     "hu": "A kijelölt lapok vagy aktív lap testvérlapjainak rendezése cím szerint (z–A)",
@@ -1266,6 +1385,7 @@
   },
   "KbSortTabsByTrlAsc": {
     "en": "Sort selected tabs or siblings of the active tab by URL (A-z)",
+    "es": "Ordena las pestañas seleccionadas o hermanas de la pestaña activa por URL (A-z)",
     "de": "Ausgewählte Tabs oder Tabs auf gleicher Ebene des aktiven Tabs nach URL sortieren (A-z)",
     "fr": "Trier les onglets sélectionnés ou les voisins de l’onglet actif par URL (A-z)",
     "hu": "A kijelölt lapok vagy aktív lap testvérlapjainak rendezése URL szerint (A–z)",
@@ -1276,6 +1396,7 @@
   },
   "KbSortTabsByTrlDes": {
     "en": "Sort selected tabs or siblings of the active tab by URL (z-A)",
+    "es": "Ordena las pestañas seleccionadas o hermanas de la pestaña activa por URL (z-A)",
     "de": "Ausgewählte Tabs oder Tabs auf gleicher Ebene des aktiven Tabs nach URL sortieren (z-A)",
     "fr": "Trier les onglets sélectionnés ou les voisins de l’onglet actif par URL (z-A)",
     "hu": "A kijelölt lapok vagy aktív lap testvérlapjainak rendezése URL szerint (z–A)",
@@ -1286,6 +1407,7 @@
   },
   "KbSortTabsByTimeAsc": {
     "en": "Sort selected tabs or siblings of the active tab by access time (Old-Recent)",
+    "es": "Ordena las pestañas seleccionadas o hermanas de la pestaña activa por tiempo de acceso (Antiguos-Recientes)",
     "de": "Ausgewählte Tabs oder Tabs auf gleicher Ebene des aktiven Tabs nach Zugriffszeit sortieren (Alt-Neu)",
     "fr": "Trier les onglets sélectionnés ou les voisins de l’onglet actif par date d’accès (ancien-récent)",
     "hu": "A kijelölt lapok vagy aktív lap testvérlapjainak rendezése idő szerint (régi–új)",
@@ -1296,6 +1418,7 @@
   },
   "KbSortTabsByTimeDes": {
     "en": "Sort selected tabs or siblings of the active tab by access time (Recent-Old)",
+    "es": "Ordena las pestañas seleccionadas o hermanas de la pestaña activa por tiempo de acceso (Recientes-Antiguos)",
     "de": "Ausgewählte Tabs oder Tabs auf gleicher Ebene des aktiven Tabs nach Zugriffszeit sortieren (Neu-Alt)",
     "fr": "Trier les onglets sélectionnés ou les voisins de l’onglet actif par date d’accès (récent-ancien)",
     "hu": "A kijelölt lapok vagy aktív lap testvérlapjainak rendezése idő szerint (új–régi)",
@@ -1306,6 +1429,7 @@
   },
   "KbSortPanelTabsByTitleAsc": {
     "en": "Sort tabs of the active panel by title (A-z)",
+    "es": "Ordena las pestañas del panel activo por título (A-z)",
     "de": "Tabs des aktiven Panels nach Titel sortieren (A-z)",
     "fr": "Trier les onglets du panneau actif par titre (A-z)",
     "hu": "Az aktív panel lapjainak rendezése cím szerint (A–z)",
@@ -1316,6 +1440,7 @@
   },
   "KbSortPanelTabsByTitleDes": {
     "en": "Sort tabs of the active panel by title (z-A)",
+    "es": "Ordena las pestañas del panel activo por título (z-A)",
     "de": "Tabs des aktiven Panels nach Titel sortieren (z-A)",
     "fr": "Trier les onglets du panneau actif par titre (z-A)",
     "hu": "Az aktív panel lapjainak rendezése cím szerint (z–A)",
@@ -1326,6 +1451,7 @@
   },
   "KbSortPanelTabsByTrlAsc": {
     "en": "Sort tabs of the active panel by URL (A-z)",
+    "es": "Ordena las pestañas del panel activo por URL (A-z)",
     "de": "Tabs des aktiven Panels nach URL sortieren (A-z)",
     "fr": "Trier les onglets du panneau actif par URL (A-z)",
     "hu": "Az aktív panel lapjainak rendezése URL szerint (A–z)",
@@ -1336,6 +1462,7 @@
   },
   "KbSortPanelTabsByTrlDes": {
     "en": "Sort tabs of the active panel by URL (z-A)",
+    "es": "Ordena las pestañas del panel activo por URL (z-A)",
     "de": "Tabs des aktiven Panels nach URL sortieren (z-A)",
     "fr": "Trier les onglets du panneau actif par URL (z-A)",
     "hu": "Az aktív panel lapjainak rendezése URL szerint (z–A)",
@@ -1346,6 +1473,7 @@
   },
   "KbSortPanelTabsByTimeAsc": {
     "en": "Sort tabs of the active panel by access time (Old-Recent)",
+    "es": "Ordena las pestañas del panel activo por tiempo de acceso (Antiguos-Recientes)",
     "de": "Tabs des aktiven Panels nach Zugriffszeit sortieren (Alt-Neu)",
     "fr": "Trier les onglets du panneau actif par date d’accès (ancien-récent)",
     "hu": "Az aktív panel lapjainak rendezése idő szerint (régi–új)",
@@ -1356,6 +1484,7 @@
   },
   "KbSortPanelTabsByTimeDes": {
     "en": "Sort tabs of the active panel by access time (Recent-Old)",
+    "es": "Ordena las pestañas del panel activo por tiempo de acceso (Recientes-Antiguos)",
     "de": "Tabs des aktiven Panels nach Zugriffszeit sortieren (Neu-Alt)",
     "fr": "Trier les onglets du panneau actif par date d’accès (récent-ancien)",
     "hu": "Az aktív panel lapjainak rendezése idő szerint (új–régi)",
@@ -1367,6 +1496,7 @@
 
   "proxy_popup_title_prefix": {
     "en": "Proxy for \"",
+    "es": "Proxy para \"",
     "de": "Proxy für \"",
     "fr": "Proxy pour le conteneur “",
     "hu": "Proxy a konténerhez: „",
@@ -1378,6 +1508,7 @@
   },
   "proxy_popup_title_postfix": {
     "en": "\" container",
+    "es": "\" contenedor",
     "de": "\" Umgebung",
     "fr": "”",
     "hu": "”",
@@ -1390,6 +1521,7 @@
 
   "unavailable_url": {
     "en": "Unavailable URL",
+    "es": "URL no disponible",
     "de": "Nicht verfügbare URL",
     "fr": "URL indisponible",
     "hu": "Nem elérhető URL",
@@ -1401,6 +1533,7 @@
   },
   "page_title": {
     "en": "Page title",
+    "es": "Título de la página",
     "de": "Seitentitel",
     "fr": "Titre de la page",
     "hu": "Oldalcím",
@@ -1412,6 +1545,7 @@
   },
   "original_url": {
     "en": "Original URL",
+    "es": "URL original",
     "de": "Original-URL",
     "fr": "URL originale",
     "hu": "Eredeti URL",
@@ -1423,6 +1557,7 @@
   },
   "copy": {
     "en": "Copy",
+    "es": "Copiar",
     "de": "Kopieren",
     "fr": "Copier",
     "hu": "Másolás",
@@ -1434,6 +1569,7 @@
   },
   "copy_url": {
     "en": "Copy URL",
+    "es": "Copiar URL",
     "de": "URL kopieren",
     "fr": "Copier l’URL",
     "hu": "Hivatkozás másolása",
@@ -1445,6 +1581,7 @@
   },
   "api_limit_info": {
     "en": "Sidebery is unable to open this link due to security-related restrictions of Firefox.",
+    "es": "Sidebery no puede abrir este enlace debido a las restricciones de seguridad de Firefox.",
     "de": "Aufgrund sicherheitsrelevanter Einschränkungen von Firefox kann Sidebery diesen Link nicht öffnen.",
     "fr": "Sidebery ne peux pas ouvrir ce lien à cause des restrictions de sécurité de Firefox",
     "hu": "A Firefox biztonsági beállításai miatt ezt a hivatkozást nem lehet megnyitni.",
@@ -1457,6 +1594,7 @@
 
   "group_disconnected_warn": {
     "en": "Cannot connect to the sidebar...",
+    "es": "No se puede conectar con la barra lateral...",
     "de": "Keine Verbindung zur Seitenleiste möglich...",
     "fr": "Impossible de se connecter à la barre latérale…",
     "hu": "Nem sikerült kapcsolódni az oldalsávhoz…",
@@ -1468,6 +1606,7 @@
   },
   "group_tab_discard_tooltip": {
     "en": "Unload",
+    "es": "Suspender",
     "de": "Entladen",
     "fr": "Décharger",
     "hu": "Kisöprés",
@@ -1479,6 +1618,7 @@
   },
   "group_tab_reload_tooltip": {
     "en": "Reload",
+    "es": "Recargar",
     "de": "Neu laden",
     "fr": "Actualiser",
     "hu": "Újratöltés",
@@ -1490,6 +1630,7 @@
   },
   "group_tab_close_tooltip": {
     "en": "Close",
+    "es": "Cerrar",
     "de": "Schließen",
     "fr": "Fermer",
     "hu": "Bezárás",
@@ -1501,6 +1642,7 @@
   },
   "group_new_tab_tooltip": {
     "en": "Open a new tab",
+    "es": "Abrir una nueva pestaña",
     "de": "Neuen Tab öffnen",
     "fr": "Ouvrir un nouvel onglet",
     "hu": "Új lap",
