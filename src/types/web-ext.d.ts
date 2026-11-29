@@ -991,6 +991,9 @@ declare namespace browser {
    */
   namespace extension {
     const inIncognitoContext: boolean
+
+    function isAllowedFileSchemeAccess(): Promise<boolean>
+    function isAllowedIncognitoAccess(): Promise<boolean>
   }
 
   /**
