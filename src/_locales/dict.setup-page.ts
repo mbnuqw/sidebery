@@ -7,6 +7,7 @@ export const setupPageTranslations: Translations = {
   // - Container config popup
   'container.name_placeholder': {
     en: 'Name...',
+    es: 'Nombre...',
     de: 'Name der Umgebung...',
     fr: 'Nom…',
     hu: 'Név…',
@@ -18,6 +19,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.icon_label': {
     en: 'Icon',
+    es: 'Icono',
     de: 'Symbol',
     fr: 'Icone',
     hu: 'Ikon',
@@ -29,6 +31,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.color_label': {
     en: 'Color',
+    es: 'Color',
     de: 'Farbe',
     fr: 'Couleur',
     hu: 'Szín',
@@ -40,6 +43,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.reopen_rules_label': {
     en: 'Include / Exclude tab by URL',
+    es: 'Incluir / Excluir pestaña por URL',
     de: 'Tabs nach URL ein- oder ausschließen',
     fr: 'Inclure / Exclure des onglets par URL',
     hu: 'Lapok hozzáadása / kizárása URL alapján',
@@ -51,6 +55,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.manage_reopen_rules_label': {
     en: 'Manage rules',
+    es: 'Administrar reglas',
     de: 'Regeln verwalten',
     fr: 'Gérer les règles',
     hu: 'Szabályok kezelése',
@@ -62,6 +67,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.proxy_label': {
     en: 'Proxy',
+    es: 'Proxy',
     de: 'Proxy',
     fr: 'Proxy',
     ru: 'Прокси',
@@ -70,22 +76,27 @@ export const setupPageTranslations: Translations = {
   },
   'container.proxy_host_placeholder': {
     en: '---',
+    es: '---',
     ru: 'хост',
   },
   'container.proxy_port_placeholder': {
     en: '---',
+    es: '---',
     ru: 'порт',
   },
   'container.proxy_username_placeholder': {
     en: '---',
+    es: '---',
     ru: 'пользователь',
   },
   'container.proxy_password_placeholder': {
     en: '---',
+    es: '---',
     ru: 'пароль',
   },
   'container.proxy_dns_label': {
     en: 'proxy DNS',
+    es: 'proxy DNS',
     de: 'Proxy-DNS',
     fr: 'Proxy DNS',
     hu: 'Proxy DNS',
@@ -97,22 +108,27 @@ export const setupPageTranslations: Translations = {
   },
   'container.proxy_http': {
     en: 'HTTP',
+    es: 'HTTP',
     ru: 'HTTP',
   },
   'container.proxy_https': {
     en: 'TLS',
+    es: 'TLS',
     ru: 'TLS',
   },
   'container.proxy_socks4': {
     en: 'SOCKS4',
+    es: 'SOCKS4',
     ru: 'SOCKS4',
   },
   'container.proxy_socks': {
     en: 'SOCKS5',
+    es: 'SOCKS5',
     ru: 'SOCKS5',
   },
   'container.proxy_direct': {
     en: 'none',
+    es: 'ninguno',
     de: 'Keiner',
     fr: 'aucun',
     hu: 'nincs',
@@ -124,6 +140,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.rules_include': {
     en: 'Include URLs',
+    es: 'Incluir URLs',
     de: 'URLs einschließen',
     fr: 'Inclure les URLs',
     hu: 'Hozzáadandó URL-ek',
@@ -135,6 +152,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.rules_include_tooltip': {
     en: 'Reopen tabs with matched URLs in this container.\nNewline separated list of "substrings" or "/regex/":\n    example.com\n    /^(some)?regex$/\n    ...',
+    es: '`Reabrir pestañas con URLs coincidentes en este contenedor.\nLista separada por saltos de línea de "subcadenas" o "/regex/":\n    example.com\n    /^(some)?regex$/\n    ...`',
     de: 'Tabs mit passender URL in dieser Umgebung neu öffnen.\nMit Zeilenumbrüchen getrennte Liste von "Zeichenketten" oder "/RegEx/":\n    example.com\n    /^(some)?regex$/\n    ...',
     fr: 'Rouvrir les onglets dont l’URL correspond dans ce conteneur.\nListe de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:\n    example.com\n    /^(une)?regex$/\n    …',
     hu: 'Az illeszkedő URL-ek újranyitása ebben a konténerben.\nSoronként egy-egy "szövegrészlet" vagy /RegExp/:\n    pelda.hu\n    /^(szabályos)?kifejezés$/\n    …',
@@ -148,6 +166,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.rules_exclude': {
     en: 'Exclude URLs',
+    es: 'Excluir URLs',
     de: 'URLs ausschließen',
     fr: 'Exclure les URLs',
     hu: 'Kizárandó URL-ek',
@@ -159,6 +178,7 @@ export const setupPageTranslations: Translations = {
   },
   'container.rules_exclude_tooltip': {
     en: 'Reopen tabs with matched URL in default container.\nNewline separated list of "substrings" or "/regex/":\n    example.com\n    /^(some)?regex$/\n    ...',
+    es: '`Reabrir pestañas con URLs coincidentes en el contenedor predeterminado.\nLista separada por saltos de línea de "subcadenas" o "/regex/":\n    example.com\n    /^(some)?regex$/\n    ...`',
     de: 'Tabs mit passender URL in Standardumgebung neu öffnen.\nMit Zeilenumbrüchen getrennte Liste von "Zeichenketten" oder "/RegEx/":\n    example.com\n    /^(some)?regex$/\n    ...',
     fr: `Rouvrir les onglets dont l’URL correspond dans le conteneur par défaut.
 Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
@@ -176,6 +196,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'container.user_agent': {
     en: 'User Agent',
+    es: 'Agente de usuario',
     de: 'User-Agent',
     fr: 'Agent utilisateur',
     ru: 'User Agent',
@@ -185,6 +206,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   // - Panel config popup
   'panel.name_placeholder': {
     en: 'Name...',
+    es: 'Nombre...',
     de: 'Name des Panels...',
     fr: 'Nom…',
     hu: 'Név…',
@@ -196,6 +218,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.icon_label': {
     en: 'Icon',
+    es: 'Icono',
     de: 'Symbol',
     fr: 'Icone',
     hu: 'Ikon',
@@ -207,6 +230,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.color_label': {
     en: 'Color',
+    es: 'Color',
     de: 'Farbe',
     fr: 'Couleur',
     hu: 'Szín',
@@ -218,6 +242,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.custom_icon': {
     en: 'Custom icon',
+    es: 'Icono personalizado',
     de: 'Benutzerdefiniertes Symbol',
     fr: 'Icone personnalisée',
     hu: 'Egyéni ikon',
@@ -229,6 +254,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.custom_icon_text_btn': {
     en: 'Text',
+    es: 'Texto',
     de: 'Text',
     fr: 'Texte',
     hu: 'Szöveg',
@@ -240,6 +266,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.custom_icon_text_placeholder': {
     en: 'e.g. A::#000000ff::700 32px Roboto',
+    es: 'p. ej. A::#000000ff::700 32px Roboto',
     de: 'z. B. A::#000000ff::700 32px Roboto',
     fr: 'ex. A::#000000ff::700 32px Roboto',
     hu: 'pl. A::#000000ff::700 32px Roboto',
@@ -250,6 +277,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.custom_icon_note': {
     en: 'Text value syntax: "text::color::CSS-font-value"',
+    es: 'Sintaxis de valor de texto: "texto::color::valor-de-fuente-CSS"',
     de: 'Textwerte-Syntax: "Text::Farbe::CSS-Schriftart-Wert"',
     fr: 'Syntaxe du champ de texte: “text::couleur::valeur-CSS-de-font”',
     hu: 'A szöveg szintaxisa: szöveg::szín::CSS-betűkészlet-leírás',
@@ -261,11 +289,13 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.custom_icon_url_btn': {
     en: 'URL',
+    es: 'URL',
     ru: 'URL',
     zh_TW: '網址',
   },
   'panel.custom_icon_url_placeholder': {
     en: 'Custom icon URL...',
+    es: 'URL de icono personalizado...',
     de: 'URL des benutzerdefinierten Symbols',
     fr: 'URL de l’icone personalisée…',
     hu: 'Saját ikon URL-je…',
@@ -277,6 +307,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.custom_icon_load': {
     en: 'Load',
+    es: 'Cargar',
     de: 'Laden',
     fr: 'Charger',
     hu: 'Megnyitás',
@@ -288,6 +319,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.custom_icon_file_btn': {
     en: 'File',
+    es: 'Archivo',
     de: 'Datei',
     fr: 'Fichier',
     hu: 'Fájl',
@@ -299,6 +331,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.custom_icon_colorize': {
     en: 'Colorize custom icon with selected color',
+    es: 'Colorizar el icono personalizado con el color seleccionado',
     de: 'Benutzerdefiniertes Symbol mit gewählter Farbe einfärben',
     fr: 'Coloriser l’icone personalisée avec la couleur sélectionnée',
     hu: 'A saját ikon színezése a kiválasztott színnel',
@@ -310,6 +343,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.lock_panel_label': {
     en: 'Prevent auto-switching from this panel',
+    es: 'Prevenir el cambio automático a este panel',
     de: 'Automatisches Wechseln aus diesem Panel verhindern',
     fr: 'Éviter le basculement automatique depuis ce panneau',
     hu: 'A panel automatikus elhagyásának megelőzése',
@@ -321,6 +355,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.temp_mode_label': {
     en: 'Switch back to previously active tabs panel after mouse leave',
+    es: 'Volver al panel de pestañas activas anterior después de que el mouse salga',
     de: 'Zum zuvor aktiven Tab-Panel zurückwechseln, sobald der Mauszeiger die Seitenleiste verlässt',
     fr: 'Basculer sur le panneau d’onglets précédemment actif à la sortie de la souris',
     hu: 'Visszalépés az előzőleg aktív lappanelra, ha az egérmutató elhagyja',
@@ -332,6 +367,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.skip_on_switching': {
     en: 'Skip this panel when switching panels',
+    es: 'Omitir este panel al cambiar de paneles',
     de: 'Beim Wechseln der Panels dieses Panel überspringen',
     fr: 'Ignorer ce panneau lors du basculement de panneaux',
     hu: 'Kihagyás a panelok közötti lépegetésből',
@@ -343,6 +379,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.no_empty_label': {
     en: 'Create new tab after the last one is closed',
+    es: 'Crear una nueva pestaña después de cerrar la última',
     de: 'Neuen Tab erstellen, nachdem der letzte geschlossen wurde',
     fr: 'Créer un nouvel onglet lorsque le dernier onglet est fermé',
     hu: 'Az utolsó lap bezárásakor egy új lap létrehozása',
@@ -354,6 +391,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.new_tab_ctx': {
     en: 'Container of new tab',
+    es: 'Contenedor de la nueva pestaña',
     de: 'Umgebung neuer Tabs',
     fr: 'Conteneur des nouveaux onglets',
     hu: 'Az új lap konténere',
@@ -365,6 +403,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.panel_tooltip_none': {
     en: 'Not set',
+    es: 'No establecido',
     de: 'Nicht festgelegt',
     fr: 'Non défini',
     hu: 'Nincs megadva',
@@ -376,6 +415,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.new_tab_ctx_reopen': {
     en: 'Detect externally opened tab and reopen it in the target container on the first web request (global setting)',
+    es: 'Detectar pestañas abiertas externamente y volver a abrirlas en el contenedor de destino en la primera solicitud web (configuración global)',
     de: 'Extern geöffnete Tabs erkennen und bei der ersten Anfrage in der Zielumgebung neu öffnen (globale Einstellung)',
     fr: 'Détecter les onglets ouverts de l’extérieur et les rouvrir dans le conteneur cible à la première requête Web (paramètre global)',
     hu: 'A kívülről megnyitott lapok érzékelése és újranyitása a célkonténerben az első lekéréskor (globális beállítás)',
@@ -387,6 +427,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.drop_tab_ctx': {
     en: 'Reopen tab that was dropped to this panel in container:',
+    es: 'Volver a abrir la pestaña que se soltó en este panel en el contenedor:',
     de: 'Tabs, welche in dieses Panel verschoben wurden, in folgender Umgebung neu öffnen:',
     fr: 'Rouvrir les onglets déplacés dans ce panneau dans le conteneur:',
     hu: 'A panelba dobott lap újranyitása ebben a konténerben:',
@@ -398,6 +439,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.ctr_tooltip_none': {
     en: 'Not set',
+    es: 'No establecido',
     de: 'Nicht festgelegt',
     fr: 'Non défini',
     hu: 'Nincs megadva',
@@ -409,6 +451,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.ctr_tooltip_default': {
     en: 'No container',
+    es: 'Sin contenedor',
     de: 'Keine Umgebung',
     fr: 'Aucun conteneur',
     hu: 'Nincs konténer',
@@ -420,6 +463,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.tab_move_rules': {
     en: 'Move tabs to this panel',
+    es: 'Mover pestañas a este panel',
     de: 'Tabs in dieses Panel verschieben',
     fr: 'Déplacer les onglets dans ce panneau',
     hu: 'Lapok áthelyezése erre a panelra',
@@ -431,6 +475,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.tab_move_rules_manage_btn': {
     en: 'Manage rules',
+    es: 'Administrar reglas',
     de: 'Regeln verwalten',
     fr: 'Gérer les règles',
     hu: 'Szabályok kezelése',
@@ -442,6 +487,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.tab_move_rules_manage_badge': {
     en: 'Manage moving rules',
+    es: 'Administrar reglas de movimiento',
     de: 'Verschiebungsregeln verwalten',
     fr: 'Gérer les règles de déplacemement',
     hu: 'Áthelyezési szabályok kezelése',
@@ -453,6 +499,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.move_excluded_to': {
     en: 'Move unmatched (excluded) tabs to panel',
+    es: 'Mover pestañas no coincidentes (excluidas) al panel',
     de: 'Nicht passende (ausgeschlossene) Tabs in Panel verschieben',
     fr: 'Déplacer les onglets sans correspondance (exclus) dans le panneau',
     hu: 'A nem illeszkedő (kizárt) lapok áthelyezése a panelra',
@@ -464,6 +511,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.new_tab_shortcuts': {
     en: 'Additional "New tab" shortcuts',
+    es: 'Atajos adicionales para "Nueva pestaña"',
     de: 'Zusätzliche "Neuer Tab"-Schaltflächen',
     fr: 'Raccourcis de “Nouvel onglet” supplémentaires',
     hu: 'További „Új lap” parancsikonok',
@@ -475,6 +523,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.new_tab_shortcuts_manage_btn': {
     en: 'Manage shortcuts',
+    es: 'Administrar atajos',
     de: 'Verknüpfungen verwalten',
     fr: 'Gérer les raccourcis',
     hu: 'Parancsikonok kezelése',
@@ -486,6 +535,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.bookmarks_view_mode': {
     en: 'View mode',
+    es: 'Modo de vista',
     de: 'Anzeigemodus',
     fr: 'Mode d’affichage',
     hu: 'Nézetmód',
@@ -497,6 +547,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.bookmarks_view_mode_tree': {
     en: 'tree',
+    es: 'árbol',
     de: 'Baumstruktur',
     fr: 'arborescence',
     hu: 'fanézet',
@@ -508,6 +559,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.bookmarks_view_mode_history': {
     en: 'history',
+    es: 'historial',
     de: 'Chronik',
     fr: 'historique',
     hu: 'előzménynézet',
@@ -519,6 +571,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.auto_convert': {
     en: 'Convert to source tabs panel on opening bookmark',
+    es: 'Convertir a panel de pestañas fuente al abrir marcador',
     de: 'Beim Öffnen eines Lesezeichens in das ursprüngliche Tab-Panel umwandeln',
     fr: 'Reconvertir en panneau d’onglets à l’ouverture d’un marque-pages',
     hu: 'Könyvjelző megnyitásakor átalakítás az eredeti lappanellá',
@@ -530,6 +583,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.root_id_label': {
     en: 'Root folder',
+    es: 'Carpeta raíz',
     de: 'Stammordner',
     fr: 'Dossier racine',
     hu: 'Kiinduló mappa',
@@ -541,6 +595,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.root_id.choose': {
     en: 'Choose folder',
+    es: 'Elegir carpeta',
     de: 'Ordner auswählen',
     fr: 'Choisir un dossier',
     hu: 'Mappa kiválasztása',
@@ -552,6 +607,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.root_id.reset': {
     en: 'Reset',
+    es: 'Restablecer',
     de: 'Zurücksetzen',
     fr: 'Réinitialiser',
     hu: 'Alaphelyzet',
@@ -563,6 +619,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'panel.root_id_wrong': {
     en: 'Cannot find such folder, please choose the new one',
+    es: 'No se puede encontrar esa carpeta, por favor elija una nueva',
     de: 'Kann diesen Ordner nicht finden, bitte neuen wählen',
     fr: 'Impossible de trouver le dossier, veuillez en choisir un autre',
     hu: 'Nincs ilyen mappa. Egy másik mappát kell választani',
@@ -578,6 +635,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   // -
   'settings.nav_settings': {
     en: 'Settings',
+    es: 'Configuración',
     de: 'Einstellungen',
     fr: 'Paramètres',
     hu: 'Beállítások',
@@ -589,6 +647,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_general': {
     en: 'General',
+    es: 'General',
     de: 'Allgemein',
     fr: 'Général',
     hu: 'Általános',
@@ -600,6 +659,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_storage': {
     en: 'Storage',
+    es: 'Almacenamiento',
     de: 'Speicher',
     fr: 'Stockage',
     hu: 'Tárhely',
@@ -611,6 +671,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_permissions': {
     en: 'Permissions',
+    es: 'Permisos',
     de: 'Berechtigungen',
     fr: 'Permissions',
     hu: 'Engedélyek',
@@ -622,6 +683,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_menu': {
     en: 'Menu',
+    es: 'Menú',
     de: 'Menü',
     fr: 'Menu',
     hu: 'Menü',
@@ -632,12 +694,14 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_omnibox': {
     en: 'Address bar',
+    es: 'Barra de direcciones',
     de: 'Adressleiste',
     fr: 'Barre d’adresse',
     ru: 'Адресная строка',
   },
   'settings.nav_settings_nav': {
     en: 'Navigation bar',
+    es: 'Barra de navegación',
     de: 'Navigationsleiste',
     fr: 'Barre de navigation',
     hu: 'Vezérlősáv',
@@ -649,6 +713,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_group': {
     en: 'Group page',
+    es: 'Página de grupo',
     de: 'Gruppenseite',
     fr: 'Page de groupe',
     hu: 'Csoportoldal',
@@ -660,6 +725,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_containers': {
     en: 'Containers',
+    es: 'Contenedores',
     de: 'Umgebungen',
     fr: 'Conteneur',
     hu: 'Konténerek',
@@ -670,6 +736,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_dnd': {
     en: 'Drag and Drop',
+    es: 'Arrastrar y soltar',
     de: 'Ziehen und Ablegen',
     fr: 'Glisser-déposer',
     hu: 'Húzd és ejtsd',
@@ -680,6 +747,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_search': {
     en: 'Search',
+    es: 'Búsqueda',
     de: 'Suche',
     fr: 'Recherche',
     hu: 'Keresés',
@@ -691,6 +759,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_tabs': {
     en: 'Tabs',
+    es: 'Pestañas',
     de: 'Tabs',
     fr: 'Onglets',
     hu: 'Lapok',
@@ -702,6 +771,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_new_tab_position': {
     en: 'Position of new tab',
+    es: 'Posición de la nueva pestaña',
     de: 'Position neuer Tabs',
     fr: 'Position du nouvel onglet',
     hu: 'Új lap elhelyezése',
@@ -713,6 +783,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_pinned_tabs': {
     en: 'Pinned tabs',
+    es: 'Pestañas fijadas',
     de: 'Angeheftete Tabs',
     fr: 'Onglets épinglés',
     hu: 'Rögzített lapok',
@@ -724,6 +795,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_tabs_tree': {
     en: 'Tabs tree',
+    es: 'Árbol de pestañas',
     de: 'Tab-Baum',
     fr: 'Arborescence',
     hu: 'Fanézet',
@@ -735,6 +807,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_tabs_colorization': {
     en: 'Tabs colorization',
+    es: 'Coloración de pestañas',
     de: 'Tab-Einfärbung',
     fr: 'Colorisation des onglets',
     hu: 'Színezés',
@@ -746,6 +819,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_tabs_preview': {
     en: 'Tabs preview',
+    es: 'Vista previa de pestañas',
     de: 'Tab-Vorschau',
     fr: 'Aperçu des onglets',
     hu: 'Előnézet',
@@ -757,6 +831,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_tabs_native': {
     en: 'Native tabs',
+    es: 'Pestañas nativas',
     de: 'Native Tabs',
     fr: 'Onglets natifs',
     hu: 'Natív lapok',
@@ -769,6 +844,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
 
   'settings.nav_settings_bookmarks': {
     en: 'Bookmarks',
+    es: 'Marcadores',
     de: 'Lesezeichen',
     fr: 'Marque-pages',
     hu: 'Könyvjelzők',
@@ -780,6 +856,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_history': {
     en: 'History',
+    es: 'Historial',
     de: 'Chronik',
     fr: 'Historique',
     hu: 'Előzmények',
@@ -791,6 +868,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_appearance': {
     en: 'Appearance',
+    es: 'Apariencia',
     de: 'Erscheinungsbild',
     fr: 'Apparence',
     hu: 'Megjelenés',
@@ -802,6 +880,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_mouse': {
     en: 'Mouse',
+    es: 'Ratón',
     de: 'Maus',
     fr: 'Souris',
     hu: 'Egér',
@@ -813,6 +892,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_mouse_nav': {
     en: 'Navigation bar actions',
+    es: 'Acciones de la barra de navegación',
     de: 'Aktionen mit Navigationsleiste',
     fr: 'Actions de la barre de navigation',
     hu: 'A vezérlősáv műveletei',
@@ -824,6 +904,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_mouse_tabs': {
     en: 'Tab actions',
+    es: 'Acciones de pestañas',
     de: 'Aktionen mit Tabs',
     fr: 'Actions des onglets',
     hu: 'Lapműveletek',
@@ -835,6 +916,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_mouse_tabs_panel': {
     en: 'Tab panel actions',
+    es: 'Acciones del panel de pestañas',
     de: 'Aktionen mit Tab-Panels',
     fr: 'Actions des panneaux',
     hu: 'A lappanel műveletei',
@@ -846,6 +928,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_mouse_new_tab_button': {
     en: 'New Tab button actions',
+    es: 'Acciones del botón Nueva Pestaña',
     de: 'Aktionen mit "Neuer Tab"-Schaltflächen',
     fr: 'Action du bouton “Nouvel\u00A0onglet”',
     hu: 'Az „Új lap” gomb műveletei',
@@ -857,6 +940,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_mouse_bookmarks': {
     en: 'Bookmark actions',
+    es: 'Acciones de marcadores',
     de: 'Aktionen mit Lesezeichen',
     fr: 'Action des marque-pages',
     hu: 'Könyvjelzőműveletek',
@@ -868,6 +952,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_mouse_history': {
     en: 'History item actions',
+    es: 'Acciones de elementos del historial',
     de: 'Aktionen mit Chronik-Einträgen',
     fr: 'Actions des entrées de l’historique',
     hu: 'Előzményműveletek',
@@ -880,6 +965,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
 
   'settings.nav_settings_snapshots': {
     en: 'Snapshots',
+    es: 'Instantáneas',
     de: 'Schnappschüsse',
     fr: 'Instantanés',
     hu: 'Pillanatképek',
@@ -890,6 +976,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_sync': {
     en: 'Sync',
+    es: 'Sincronización',
     de: 'Synchronisation',
     fr: 'Synchronisation',
     hu: 'Szinkronizálás',
@@ -900,6 +987,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_settings_help': {
     en: 'Help',
+    es: 'Ayuda',
     de: 'Hilfe',
     fr: 'Aide',
     hu: 'Segítség',
@@ -911,6 +999,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_keybindings': {
     en: 'Keybindings',
+    es: 'Atajos de teclado',
     de: 'Tastenbelegung',
     fr: 'Raccourcis clavier',
     hu: 'Billentyűparancsok',
@@ -922,6 +1011,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_menu_editor': {
     en: 'Menu editor',
+    es: 'Editor de menú',
     de: 'Menü-Editor',
     fr: 'Éditeur de menus',
     hu: 'Menüszerkesztő',
@@ -933,6 +1023,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_menu_editor_tabs': {
     en: 'Tabs',
+    es: 'Pestañas',
     de: 'Tabs',
     fr: 'Onglets',
     hu: 'Lapok',
@@ -944,6 +1035,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_menu_editor_tabs_panel': {
     en: 'Tabs panel',
+    es: 'Panel de pestañas',
     de: 'Tab-Panel',
     fr: 'Panneau d’onglets',
     hu: 'Lappanel',
@@ -955,6 +1047,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_menu_editor_bookmarks': {
     en: 'Bookmarks',
+    es: 'Marcadores',
     de: 'Lesezeichen',
     fr: 'Marque-pages',
     hu: 'Könyvjelzők',
@@ -966,6 +1059,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_menu_editor_bookmarks_panel': {
     en: 'Bookmarks panel',
+    es: 'Panel de marcadores',
     de: 'Lesezeichen-Panel',
     fr: 'Panneau de marque-pages',
     hu: 'Könyvjelzőpanel',
@@ -977,6 +1071,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_styles_editor': {
     en: 'Styles editor',
+    es: 'Editor de estilos',
     de: 'Stil-Editor',
     fr: 'Éditeur de styles',
     hu: 'Stílusszerkesztő',
@@ -988,6 +1083,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.nav_snapshots': {
     en: 'Snapshots viewer',
+    es: 'Visor de instantáneas',
     de: 'Schnappschuss-Betrachter',
     fr: 'Visionneuse d’instantanés',
     hu: 'Pillanatképek',
@@ -1001,6 +1097,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   // - Details controls
   'settings.ctrl_edit': {
     en: 'EDIT',
+    es: 'EDITAR',
     de: 'BEARBEITEN',
     fr: 'MODIFIER',
     hu: 'SZERKESZTÉS',
@@ -1012,6 +1109,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.ctrl_save': {
     en: 'SAVE',
+    es: 'GUARDAR',
     de: 'SPEICHERN',
     fr: 'SAUVEGARDER',
     hu: 'MENTÉS',
@@ -1023,6 +1121,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.ctrl_update': {
     en: 'UPDATE',
+    es: 'ACTUALIZAR',
     de: 'AKTUALISIEREN',
     fr: 'METTRE À JOUR',
     hu: 'FRISSÍTÉS',
@@ -1033,6 +1132,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.ctrl_copy': {
     en: 'COPY',
+    es: 'COPIAR',
     de: 'KOPIEREN',
     fr: 'COPIER',
     hu: 'MÁSOLÁS',
@@ -1044,6 +1144,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.ctrl_close': {
     en: 'CLOSE',
+    es: 'CERRAR',
     de: 'SCHLIEẞEN',
     fr: 'FERMER',
     hu: 'BEZÁRÁS',
@@ -1057,6 +1158,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   // - General
   'settings.general_title': {
     en: 'General',
+    es: 'General',
     de: 'Allgemein',
     fr: 'Général',
     hu: 'Általános',
@@ -1068,6 +1170,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.native_scrollbars': {
     en: 'Use native scroll-bars',
+    es: 'Usar barras de desplazamiento nativas',
     de: 'Nativen Scroll-Balken verwenden',
     fr: 'Utiliser les barres de scroll natives',
     hu: 'Natív gördítősáv',
@@ -1079,6 +1182,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.native_scrollbars_thin': {
     en: 'Use thin scroll-bars',
+    es: 'Usar barras de desplazamiento delgadas',
     de: 'Schmalen Scroll-Balken verwenden',
     fr: 'Utiliser des barres de scroll fines',
     hu: 'Vékony gördítősáv',
@@ -1090,6 +1194,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.native_scrollbars_left': {
     en: 'Show scroll-bar at the left side',
+    es: 'Mostrar la barra de desplazamiento en el lado izquierdo',
     de: 'Scroll-Balken auf der linken Seite anzeigen',
     fr: 'Afficher la barre de scroll à gauche',
     hu: 'Bal oldali gördítősáv',
@@ -1101,6 +1206,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.sel_win_screenshots': {
     en: 'Show screenshots in the window selection menu when moving tabs via context menu',
+    es: 'Mostrar capturas de pantalla en el menú de selección de ventana al mover pestañas a través del menú contextual',
     de: 'Bildschirmfotos im Fensterauswahlmenü anzeigen, wenn Tabs über das Kontextmenü verschoben werden',
     fr: 'Afficher des captures d’écran dans le menu de sélection des fenêtres lors du déplacement d’onglets via le menu contextuel',
     hu: 'Képernyőképek megjelenítése az ablakválasztó menüben a lapok környezeti menüből történő áthelyezésekor',
@@ -1112,6 +1218,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.update_sidebar_title': {
     en: "Use active panel's name as sidebar title",
+    es: 'Usar el nombre del panel activo como título de la barra lateral',
     de: 'Name des aktiven Panels als Seitenleistenname verwenden',
     fr: 'Utiliser le nom du panneau actif comme titre de la barre latérale',
     hu: 'Az oldalsáv neve mindig egyezzen meg az aktív panel nevével',
@@ -1123,6 +1230,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.mark_window': {
     en: "Add preface to the browser window's title if Sidebery sidebar is active",
+    es: 'Agregar prefijo al título de la ventana del navegador si la barra lateral Sidebery está activa',
     de: 'Präfix dem Fensternamen des Browsers voranstellen, wenn die Sidebery-Seitenleiste geöffnet ist',
     fr: 'Ajouter un préfixe au titre de la fenêtre du navigateur quand la barre latérale Sidebery est actif',
     hu: 'Az ablak címében előtag jelzi, ha a Sidebery oldalsáv aktív',
@@ -1134,6 +1242,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.mark_window_preface': {
     en: 'Preface value',
+    es: 'Valor del prefijo',
     de: 'Präfix',
     fr: 'Préfixe',
     hu: 'Az előtag szövege',
@@ -1145,6 +1254,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.mark_window_preface_note': {
     en: 'Note: Available variables: %PN - active panel name',
+    es: 'Nota: Variables disponibles: %PN - nombre del panel activo',
     de: 'Hinweis: Verfügbare Variablen: %PN – aktiver Panel-Name',
     fr: 'Note: Variables disponibles: %PN – nom du panneau actif',
     hu: 'Megjegyzés: felhasználható változók: %PN – az aktív panel neve',
@@ -1156,6 +1266,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.copy_title_url_indent': {
     en: 'Append an indent for child tabs/bookmarks on copying',
+    es: 'Añadir sangría para pestañas hijas/marcadores al copiar',
     de: 'Beim Kopieren einen Einzug für untergeordnete Tabs/Lesezeichen anfügen',
     fr: 'Ajouter une indentation pour les onglets ou marque-pages enfants lors de la copie',
     hu: 'Behúzás hozzáfűzése a gyermek tabulátorokhoz/könyvjelzőkhöz másolásakor',
@@ -1167,6 +1278,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.copy_title_url_indent_or': {
     en: 'no indent',
+    es: 'sin sangría',
     de: 'keine Einrückung',
     fr: 'aucune indentation',
     hu: 'nincs bemélyedés',
@@ -1178,6 +1290,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.copy_multi_bullet': {
     en: 'Append a list mark when copying multiple items',
+    es: 'Añadir un signo de lista al copiar varios elementos',
     de: 'Beim Kopieren mehrerer Elemente eine Listenmarkierung anfügen',
     fr: 'Ajouter une puce lors de la copie de plusieurs éléments',
     hu: 'Listajel hozzáfűzése több elem másolásakor',
@@ -1189,6 +1302,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.copy_multi_bullet_or': {
     en: 'no mark',
+    es: 'sin signo',
     de: 'keine Listenmarkierung',
     fr: 'aucune puce',
     hu: 'nincs listajel',
@@ -1200,6 +1314,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   },
   'settings.copy_templates': {
     en: 'Copy by templates',
+    es: 'Copiar por plantillas',
     de: 'Kopieren nach Vorlagen',
     fr: 'Copier avec un modèle',
     hu: 'Másolás sablonok alapján',
@@ -1213,6 +1328,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
     en: `To use this feature enable "Copy by templates..." option in context menu editor or set keybindings.
 Templates are written per line in the form "Template name:Template" (without quotes).
 Available variables: %B - a list mark (bullet); %CT - custom title or title; %T - title; %U - URL`,
+    es: '`Para usar esta función, habilite la opción "Copiar por plantillas..." en el editor del menú contextual o configure atajos de teclado.\nLas plantillas se escriben por línea en el formato "Nombre de la plantilla:Plantilla" (sin comillas).\nVariables disponibles: %B - un signo de lista (viñeta); %CT - título personalizado o título; %T - título; %U - URL`',
     de: `Um diese Funktion zu nutzen, aktivieren Sie die Option "Kopieren nach Vorlagen..." im Kontextmenü-Editor oder legen Sie eine Tastenbelegung fest.
 Vorlagen werden zeilenweise im Format "Vorlagenname:Vorlage" (ohne Anführungszeichen) angegeben.
 Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel oder Titel; %T - Titel; %U - URL`,
@@ -1232,6 +1348,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.storage_btn': {
     en: "Sidebery's data:",
+    es: 'Datos de Sidebery:',
     de: 'Sidebery-Daten:',
     fr: 'Données de Sidebery:',
     hu: 'Sidebery-adatok:',
@@ -1243,6 +1360,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.permissions_btn': {
     en: 'Permissions',
+    es: 'Permisos',
     de: 'Berechtigungen',
     fr: 'Permissions',
     hu: 'Engedélyek',
@@ -1256,6 +1374,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   // - Storage
   'settings.storage_title': {
     en: 'Storage',
+    es: 'Almacenamiento',
     de: 'Speicher',
     fr: 'Stockage',
     hu: 'Tárhely',
@@ -1267,6 +1386,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.storage_edit_prop': {
     en: 'edit',
+    es: 'editar',
     de: 'Ändern',
     fr: 'modifier',
     hu: 'szerkesztés',
@@ -1278,6 +1398,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.storage_delete_prop': {
     en: 'delete',
+    es: 'eliminar',
     de: 'Löschen',
     fr: 'supprimer',
     hu: 'törlés',
@@ -1289,6 +1410,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.storage_delete_confirm': {
     en: 'Delete property ',
+    es: 'Eliminar propiedad ',
     de: 'Feld löschen ',
     fr: 'Supprimer la propriété',
     hu: 'Törölhető a tulajdonság: ',
@@ -1300,6 +1422,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.update_storage_info': {
     en: 'Update',
+    es: 'Actualizar',
     de: 'Aktualisieren',
     fr: 'Mettre à jour',
     hu: 'Frissítés',
@@ -1310,6 +1433,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.clear_storage_info': {
     en: 'Delete everything',
+    es: 'Eliminar todo',
     de: 'Alles löschen',
     fr: 'Tout supprimer',
     hu: 'Teljes törlés',
@@ -1321,6 +1445,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.clear_storage_confirm': {
     en: 'Are you sure you want to delete all Sidebery data?',
+    es: '¿Seguro que quieres eliminar todos los datos de Sidebery?',
     de: 'Wirklich alle Sidebery-Daten löschen?',
     fr: 'Voulez-vous vraiment supprimer toutes les données de Sidebery?',
     hu: 'Biztosan törölhető a Sidebery összes adata?',
@@ -1332,6 +1457,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.favs_title': {
     en: 'Cached favicons',
+    es: 'Favicon en caché',
     de: 'Zwischengespeicherte Favicons',
     fr: 'Favicons en cache',
     hu: 'Gyorsítótárazott webhelyikonok',
@@ -1343,6 +1469,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.clear_favicons_cache': {
     en: 'Delete favicons cache',
+    es: 'Eliminar caché de favicon',
     de: 'Favicon-Zwischenspeicher löschen',
     ru: 'Удалить кэш иконок сайтов',
     zh_CN: '删除图标缓存',
@@ -1350,6 +1477,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.clear_favicons_cache_confirm': {
     en: 'Are you sure you want to delete favicons cache?',
+    es: '¿Seguro que quieres eliminar el caché de favicon?',
     de: 'Möchten Sie den Favicon-Zwischenspeicher wirklich löschen?',
     ru: 'Вы уверены, что хотите удалить кэш иконок сайтов?',
     zh_CN: '确定要删除图标缓存吗？',
@@ -1359,6 +1487,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   // - Permissions
   'settings.permissions_title': {
     en: 'Permissions',
+    es: 'Permisos',
     de: 'Berechtigungen',
     fr: 'Permissions',
     hu: 'Engedélyek',
@@ -1370,6 +1499,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.all_urls_label': {
     en: 'Accessing web requests data:',
+    es: 'Acceso a datos de solicitudes web:',
     de: 'Zugriff auf Daten für Webanfragen:',
     fr: 'Accéder aux données pour tous les sites web:',
     hu: 'Hozzáférés a webes lekérések adataihoz:',
@@ -1381,6 +1511,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.all_urls_info': {
     en: 'Required for:\n- Cleaning cookies\n- Proxy and URL rules of containers\n- Screenshots for the group page and windows selection panel\n- Changing the User-Agent per container',
+    es: '`Requerido para:\n- Limpiar cookies\n- Reglas de proxy y URL de contenedores\n- Capturas de pantalla para la página de grupo y el panel de selección de ventanas\n- Cambiar el User-Agent por contenedor`',
     de: 'Benötigt für:\n- Cookies löschen\n- Proxy- und URL-Regeln für Umgebungen\n- Bildschirmfotos für die Gruppenseite und das Fensterauswahlmenü\n- User-Agent per Umgebung ändern',
     fr: 'Requis pour\n– Nettoyer les cookies\n– Les règles de proxy et d’URL des conteneurs\n– Les captures d’écran pour la page de groupe et le panneau de sélection des fenêtres\n– Changer l’agent utilisateur par conteneur',
     hu: 'A következő funkciókhoz szükséges:\n– Sütik törlése\n– A konténerek proxy- és URL-szabályainak beállítása\n– Képernyőképek a csoportoldalhoz és az ablakválasztóhoz\n– Konténerenkénti böngészőazonosító megadása',
@@ -1394,6 +1525,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.perm.bookmarks_label': {
     en: 'Bookmarks:',
+    es: 'Marcadores:',
     de: 'Lesezeichen:',
     fr: 'Marque-pages:',
     hu: 'Hozzáférés a könyvjelzőkhöz:',
@@ -1405,6 +1537,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.perm.bookmarks_info': {
     en: 'Required for:\n- Bookmarks panels',
+    es: '`Requerida para:\n- Paneles de marcadores`',
     de: 'Benötigt für:\n- Lesezeichen-Panels',
     fr: 'Requis pour:\n– Le panneau des marques pages',
     hu: 'A következő funkciókhoz szükséges:\n– Könyvjelzőpanelok',
@@ -1416,6 +1549,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.tab_hide_label': {
     en: 'Hiding tabs:',
+    es: 'Ocultar pestañas:',
     de: 'Tabs verstecken:',
     fr: 'Cacher les onglets:',
     hu: 'Lapok elrejtése:',
@@ -1427,6 +1561,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.tab_hide_info': {
     en: 'Required for:\n- Hiding tabs in inactive panels\n- Hiding folded tabs',
+    es: '`Requerida para:\n- Ocultar pestañas en paneles inactivos\n- Ocultar pestañas dobladas`',
     de: 'Benötigt für:\n- Verstecken von Tabs in inaktiven Panels\n- Eingeklappte Tabs verstecken',
     fr: 'Requis pour:\n– Cacher les onglets dans les panneaux inactifs\n– Cacher les onglets repliés',
     hu: 'A következő funkciókhoz szükséges:\n– Az inaktív panelok lapjainak elrejtése\n– A becsukott ágak lapjainak elrejtése',
@@ -1438,6 +1573,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.clipboard_write_label': {
     en: 'Writing to clipboard:',
+    es: 'Escribir en el portapapeles:',
     de: 'In Zwischenablage schreiben:',
     fr: 'Écrire dans le presse-papiers:',
     hu: 'A vágólap írása:',
@@ -1449,6 +1585,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.clipboard_write_info': {
     en: 'Required for:\n- Copying URLs of tabs/bookmarks through context menu',
+    es: '`Requerida para:\n- Copiar URLs de pestañas/marcadores a través del menú contextual`',
     de: 'Benötigt für:\n- URLs von Tabs/Lesezeichen über Kontextmenü kopieren',
     fr: 'Requis pour:\n– Copier les URLs des onglets et marque-pages via le menu contextuel',
     hu: 'A következő funkciókhoz szükséges:\n– A lapok/könyvjelzők URL-jének másolása a környezeti menü segítségével',
@@ -1460,6 +1597,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.clipboard_read_label': {
     en: 'Reading from clipboard:',
+    es: 'Leer desde el portapapeles:',
     de: 'Lesen aus der Zwischenablage:',
     fr: 'Lire le presse-papier:',
     hu: 'Olvasás a vágólapról:',
@@ -1471,6 +1609,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.clipboard_read_info': {
     en: 'Required for:\n- Paste function',
+    es: '`Requerida para:\n- Función de pegar`',
     de: 'Benötigt für:\n- Einfügefunktion',
     fr: 'Requis pour:\n– La fonction Coller',
     hu: 'A következő funkciókhoz szükséges:\n– Beillesztés funkció',
@@ -1482,6 +1621,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.history_label': {
     en: 'History:',
+    es: 'Historial:',
     de: 'Chronik:',
     fr: 'Historique:',
     hu: 'Hozzáférés az előzményekhez:',
@@ -1493,6 +1633,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.history_info': {
     en: 'Required for:\n- History panel',
+    es: '`Requerida para:\n- Panel de historial`',
     de: 'Benötigt für:\n- Chronik-Panel',
     fr: 'Requis pour:\n– Le panneau d’historique',
     hu: 'A következő funkciókhoz szükséges:\n– Előzménypanel',
@@ -1504,6 +1645,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.perm.downloads_label': {
     en: 'Downloads:',
+    es: 'Descargas:',
     de: 'Downloads:',
     hu: 'Hozzáférés a letöltésekhez:',
     fr: 'Téléchargements:',
@@ -1515,6 +1657,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.perm.downloads_info': {
     en: 'Required for:\n- Snapshot auto export',
+    es: '`Requerida para:\n- Exportación automática de instantáneas`',
     de: 'Benötigt für:\n- Automatischen Export von Schnappschüssen',
     fr: 'Requis pour:\n– L’export automatique des instantanés',
     hu: 'A következő funkciókhoz szükséges:\n– A pillanatképek automatikus exportálása',
@@ -1528,6 +1671,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   // - Context menu
   'settings.ctx_menu_title': {
     en: 'Context menu',
+    es: 'Menú contextual',
     de: 'Kontextmenü',
     fr: 'Menu contextuel',
     hu: 'Környezeti menü',
@@ -1539,6 +1683,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.ctx_menu_native': {
     en: 'Use native context menu',
+    es: 'Usar menú contextual nativo',
     de: 'Natives Kontextmenü verwenden',
     fr: 'Utiliser le menu contextuel natif',
     hu: 'Natív környezeti menü',
@@ -1550,6 +1695,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.ctx_menu_render_inact': {
     en: 'Render inactive options',
+    es: 'Renderizar opciones inactivas',
     de: 'Inaktive Optionen anzeigen',
     fr: 'Afficher les options inactives',
     hu: 'Az inaktív menüpontok megjelenítése',
@@ -1561,6 +1707,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.ctx_menu_render_icons': {
     en: 'Render icons',
+    es: 'Renderizar iconos',
     de: 'Symbole anzeigen',
     fr: 'Afficher les icones',
     hu: 'Ikonok megjelenítése',
@@ -1572,6 +1719,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.ctx_menu_ignore_ctr': {
     en: 'Ignore containers',
+    es: 'Ignorar contenedores',
     de: 'Umgebungen ignorieren',
     fr: 'Ignorer les contenenurs',
     hu: 'Konténerek kihagyása',
@@ -1582,6 +1730,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.ctx_menu_ignore_ctr_or': {
     en: 'e.g. /^tmp.+/, Google, Facebook',
+    es: 'p. ej. /^tmp.+/, Google, Facebook',
     de: 'z. B. /^tmp.+/, Google, Facebook',
     fr: 'ex: /^tmp.+/, Google, Facebook',
     hu: 'pl. /^tmp.+/, Google, Facebook',
@@ -1592,6 +1741,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.ctx_menu_ignore_ctr_note': {
     en: 'Use comma-separated list of container names or /regexp/',
+    es: 'Usa una lista separada por comas de nombres de contenedores o /regexp/',
     de: 'Komma-getrennte Liste von Umgebungsnamen oder /RegExp/ verwenden',
     fr: 'Liste de noms de conteneur ou /RegExp/ séparés par des virgules',
     hu: 'Vesszővel tagolt konténernevek vagy /RegExp/',
@@ -1603,6 +1753,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   },
   'settings.ctx_menu_editor': {
     en: 'Edit context menu',
+    es: 'Editar menú contextual',
     fr: 'Modifier le menu contextuel',
     de: 'Kontextmenü bearbeiten',
     hu: 'A környezeti menü szerkesztése',
@@ -1616,12 +1767,14 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
   // - Address bar (Omnibox)
   'settings.omnibox_title': {
     en: 'Address bar (Omnibox)',
+    es: 'Barra de direcciones (Omnibox)',
     de: 'Adressleiste (Omnibox)',
     fr: 'Barre d’adresse (Omnibox)',
     ru: 'Адресная строка (Omnibox)',
   },
   'settings.omnibox_desc': {
     en: `Use the address bar (aka Omnibox) for fast triggering some Sidebery commands.`,
+    es: 'Usa la barra de direcciones (también conocida como Omnibox) para activar rápidamente algunos comandos de Sidebery.',
     de: `Nutzen Sie die Adressleiste (Omnibox), um einige Sidebery-Befehle schnell auszuführen.`,
     fr: 'Utiliser la barre d’adresse (aka Omnibox) pour déclencher rapidement des commandes Sidebery.',
     ru: 'Используйте адресную строку (она же Omniox) для быстрого вызова некоторых команд Sidebery.',
@@ -1630,6 +1783,7 @@ Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel
     en: `To start, focus the address bar (Ctrl+L/Cmd+L), then input "=" followed by a space, then start typing target container/panel/group name (case-insensitive). Choose desired command from the list or just press Enter to use the first one.
 
 You can also set prefixes for each command type for faster navigation. Starting your query (after the "=" and space) with any characters from the configured prefix will give commands of this type a higher priority.`,
+    es: '`Para empezar, enfoca la barra de direcciones (Ctrl+L/Cmd+L), luego ingresa "=" seguido de un espacio, luego empieza a escribir el nombre del contenedor/panel/grupo objetivo (sin distinción entre mayúsculas y minúsculas). Elige el comando deseado de la lista o simplemente presiona Enter para usar el primero.\n\nTambién puedes configurar prefijos para cada tipo de comando para una navegación más rápida. Al comenzar tu consulta (después del "=" y espacio) con cualquier carácter del prefijo configurado, se dará a los comandos de este tipo una prioridad mayor.`',
     de: `Setzen Sie zunächst den Fokus in die Adressleiste (Strg+L/Cmd+L), geben Sie "=" gefolgt von einem Leerzeichen ein und tippen Sie dann den Namen der gewünschten Umgebung, des Panels oder der Gruppe (Groß-/Kleinschreibung wird ignoriert). Wählen Sie den gewünschten Befehl aus der Liste oder drücken Sie einfach die Eingabetaste, um den ersten zu verwenden.
 
 Sie können außerdem für jeden Befehlstyp ein Präfix festlegen, um schneller zu navigieren. Beginnt Ihre Eingabe (nach "=" und Leerzeichen) mit Zeichen aus dem festgelegten Präfix, erhalten Befehle dieses Typs eine höhere Priorität.`,
@@ -1641,36 +1795,42 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.omnibox_cmds': {
     en: 'Available commands:',
+    es: 'Comandos disponibles:',
     de: 'Verfügbare Befehle:',
     fr: 'Commandes disponibles:',
     ru: 'Доступные команды:',
   },
   'settings.omni_reopen_in_ctr': {
     en: 'Reopen an active tab in container...',
+    es: 'Reabrir una pestaña activa en contenedor...',
     de: 'Aktiven Tab in Umgebung neu öffnen...',
     fr: 'Réouvrir un onglet actif dans un contenur…',
     ru: 'Переоткрыть активную вкладку в контейнере...',
   },
   'settings.omni_switch_to_panel': {
     en: 'Switch to panel...',
+    es: 'Cambiar a panel...',
     de: 'Zu Panel wechseln...',
     fr: 'Basculer vers le panneau…',
     ru: 'Переключиться на панель...',
   },
   'settings.omni_move_to_panel': {
     en: 'Move an active tab to panel...',
+    es: 'Mover una pestaña activa a panel...',
     de: 'Aktiven Tab in Panel verschieben...',
     fr: 'Déplacer un onglet actif vers le panneau…',
     ru: 'Переместить активную вкладку на панель...',
   },
   'settings.omni_move_to_group': {
     en: 'Move an active tab to group...',
+    es: 'Mover una pestaña activa a grupo...',
     de: 'Aktiven Tab in Gruppe verschieben...',
     fr: 'Déplacer un onglet actif vers le groupe…',
     ru: 'Переместить активную вкладку в группу...',
   },
   'settings.omni_cmd_prefix': {
     en: 'Prefix:',
+    es: 'Prefijo:',
     de: 'Präfix:',
     fr: 'Préfixe:',
     ru: 'Префикс:',
@@ -1680,6 +1840,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   // TODO: rename 'nav' to 'navbar'
   'settings.nav_title': {
     en: 'Navigation bar',
+    es: 'Barra de navegación',
     de: 'Navigationsleiste',
     fr: 'Barre de navigation',
     hu: 'Vezérlősáv',
@@ -1691,6 +1852,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_layout': {
     en: 'Layout',
+    es: 'Diseño',
     de: 'Anordnung',
     hu: 'Elrendezés',
     fr: 'Disposition',
@@ -1702,6 +1864,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_layout_horizontal': {
     en: 'horizontal',
+    es: 'horizontal',
     de: 'Horizontal',
     fr: 'horizontale',
     hu: 'vízszintes',
@@ -1712,6 +1875,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_layout_vertical': {
     en: 'vertical',
+    es: 'vertical',
     de: 'Vertikal',
     fr: 'verticale',
     hu: 'függőleges',
@@ -1722,6 +1886,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_layout_hidden': {
     en: 'hidden',
+    es: 'oculta',
     de: 'Versteckt',
     fr: 'cachée',
     hu: 'rejtett',
@@ -1733,6 +1898,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_inline': {
     en: 'Show navigation bar in one line',
+    es: 'Mostrar barra de navegación en una línea',
     de: 'Navigationsleiste in einer Zeile anzeigen',
     fr: 'Afficher la barre de navigation sur une ligne',
     hu: 'Egysoros vezérlősáv',
@@ -1744,6 +1910,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_side': {
     en: 'Side',
+    es: 'Lado',
     de: 'Seite',
     fr: 'Côté',
     hu: 'Oldal',
@@ -1755,6 +1922,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_side_left': {
     en: 'left',
+    es: 'izquierda',
     de: 'Links',
     fr: 'gauche',
     hu: 'bal',
@@ -1766,6 +1934,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_side_right': {
     en: 'right',
+    es: 'derecha',
     de: 'Rechts',
     fr: 'droite',
     hu: 'jobb',
@@ -1777,6 +1946,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_btn_count': {
     en: 'Show count of tabs/bookmarks',
+    es: 'Mostrar recuento de pestañas/marcadores',
     de: 'Anzahl der Tabs/Lesezeichen anzeigen',
     fr: 'Afficher le nombre d’onglets ou de marque-pages',
     hu: 'A lapok/könyvjelzők darabszámának jelzése',
@@ -1788,6 +1958,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.hide_empty_panels': {
     en: 'Hide empty tabs panels',
+    es: 'Ocultar paneles de pestañas vacíos',
     de: 'Leere Tab-Panels ausblenden',
     fr: 'Cacher les panneaux d’onglets vides',
     hu: 'Az üres lappanelok elrejtése',
@@ -1799,6 +1970,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.hide_discarded_tab_panels': {
     en: 'Hide tab panel if all its tabs unloaded',
+    es: 'Ocultar panel de pestañas si todas sus pestañas están descargadas',
     de: 'Tab-Panel ausblenden, wenn alle seine Tabs entladen sind',
     fr: 'Cacher les panneaux d’onglets dont tous les onglets sont déchargés',
     hu: 'A lappanel elrejtése, ha minden lapja ki lett söpörve',
@@ -1810,6 +1982,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_switch_panels_delay': {
     en: 'Min delay between panels switching (ms)',
+    es: 'Retraso mínimo entre el cambio de paneles (ms)',
     de: 'Mindestverzögerung beim Wechsel zwischen Panels (ms)',
     fr: 'Durée minimum entre chaque basculement de panneau (ms)',
     hu: 'A panelváltás minimális késleltetése (ms)',
@@ -1821,6 +1994,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.bottom_bar': {
     en: 'Bottom bar of tabs panel',
+    es: 'Barra inferior del panel de pestañas',
     de: 'Untere Leiste der Tab-Panels',
     fr: 'Barre du bas du panneau d’onglets',
     hu: 'A lappanelok alsó sávja',
@@ -1832,6 +2006,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.sub_panel.recently_closed_tabs': {
     en: 'Recently closed tabs sub panel',
+    es: 'Subpanel de pestañas recientemente cerradas',
     de: '"Zuletzt geschlossene Tabs"-Unter-Panel',
     fr: 'Sous-panneau d’onglets récemment fermés',
     hu: 'Legutóbb bezárt lapok',
@@ -1843,6 +2018,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.sub_panel.bookmarks': {
     en: 'Bookmarks sub panel',
+    es: 'Subpanel de marcadores',
     de: '"Lesezeichen"-Unter-Panel',
     fr: 'Sous-panneau de marque-pages',
     hu: 'Könyvjelzők',
@@ -1854,6 +2030,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.sub_panel.history': {
     en: 'History sub panel',
+    es: 'Subpanel de historial',
     de: '"Chronik"-Unter-Panel',
     fr: 'Sous-panneau d’historique',
     hu: 'Előzmények',
@@ -1865,6 +2042,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.sub_panel.sync': {
     en: 'Sync sub-panel',
+    es: 'Panel de sincronización',
     de: 'Synchronisierungs-Unter-Panel',
     fr: 'Sous-panneau Synchronisation',
     hu: 'Szinkronizálás alpanel',
@@ -1875,6 +2053,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_enabled': {
     en: 'Enabled elements',
+    es: 'Elementos habilitados',
     de: 'Aktivierte Elemente',
     fr: 'Éléments activés',
     hu: 'Megjelenítendő elemek',
@@ -1886,6 +2065,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_enabled_inline_note': {
     en: 'Note: "In one line" mode is enabled, so the navigation bar elements will be separated into two groups: panels (on the left) and buttons (on the right)',
+    es: 'Nota: El modo "En una línea" está activado, por lo que los elementos de la barra de navegación se dividirán en dos grupos: paneles (a la izquierda) y botones (a la derecha)',
     de: 'Hinweis: Der Modus „In einer Zeile“ ist aktiviert, sodass die Elemente der Navigationsleiste in zwei Gruppen unterteilt werden: Panels (links) und Schaltflächen (rechts)',
     fr: 'Remarque : le mode « Sur une seule ligne » est activé, les éléments de la barre de navigation seront donc séparés en deux groupes : les panneaux (à gauche) et les boutons (à droite)',
     hu: 'Megjegyzés: Az „Egy sorban” mód engedélyezve van, így a navigációs sáv elemei két csoportra lesznek felosztva: panelek (bal oldalon) és gombok (jobb oldalon)',
@@ -1897,6 +2077,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar.no_elements': {
     en: 'No elements',
+    es: 'No hay elementos',
     de: 'Keine Elemente',
     fr: 'Aucun élément',
     hu: 'Nincsenek elemek',
@@ -1908,6 +2089,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar.inact_note': {
     en: '(Inactive)',
+    es: '(Inactivo)',
     de: '(Inaktiv)',
     fr: '(Inactif)',
     hu: '(Inaktív)',
@@ -1919,6 +2101,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar.available_elements': {
     en: 'Available elements',
+    es: 'Elementos disponibles',
     de: 'Verfügbare Elemente',
     fr: 'Éléments disponibles',
     hu: 'Rendelkezésre álló elemek',
@@ -1930,6 +2113,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_tabs_panel': {
     en: 'Tabs panel',
+    es: 'Panel de pestañas',
     de: 'Tab-Panel',
     fr: 'Panneau d’onglets',
     hu: 'Lappanel',
@@ -1941,6 +2125,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_bookmarks_panel': {
     en: 'Bookmarks panel',
+    es: 'Panel de marcadores',
     de: 'Lesezeichen-Panel',
     fr: 'Panneau de marque-pages',
     hu: 'Könyvjelzőpanel',
@@ -1952,6 +2137,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_sp': {
     en: 'Space',
+    es: 'Espacio',
     de: 'Leerraum',
     fr: 'Espace',
     hu: 'Helykitöltő',
@@ -1963,6 +2149,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_sd': {
     en: 'Delimiter',
+    es: 'Delimitador',
     de: 'Trennlinie',
     fr: 'Délimiteur',
     hu: 'Elválasztó',
@@ -1974,6 +2161,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_hdn': {
     en: 'Hidden panels',
+    es: 'Paneles ocultos',
     de: 'Versteckte Panels',
     fr: 'Panneaux cachés',
     hu: 'Rejtett panelok',
@@ -1985,6 +2173,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_history': {
     en: 'History panel',
+    es: 'Panel de historial',
     de: 'Chronik-Panel',
     fr: 'Panneau d’historique',
     hu: 'Előzménypanel',
@@ -1996,6 +2185,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_sync': {
     en: 'Sync panel',
+    es: 'Panel de sincronización',
     de: 'Synchronisations-Panel',
     fr: 'Panneau de synchronisation',
     hu: 'Szinkronizálási panel',
@@ -2006,6 +2196,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_search': {
     en: 'Search',
+    es: 'Buscar',
     de: 'Suche',
     fr: 'Recherche',
     hu: 'Keresés',
@@ -2017,6 +2208,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_add_tp': {
     en: 'Create tabs panel',
+    es: 'Crear panel de pestañas',
     de: 'Tab-Panel erstellen',
     fr: 'Créer un panneau d’onglets',
     hu: 'Új lappanel',
@@ -2028,6 +2220,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_create_snapshot': {
     en: 'Create snapshot',
+    es: 'Crear instantánea',
     de: 'Schnappschuss erstellen',
     fr: 'Créer un instantané',
     hu: 'Pillanatkép készítése',
@@ -2039,6 +2232,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_collapse': {
     en: 'Collapse all',
+    es: 'Colapsar todo',
     de: 'Alle einklappen',
     fr: 'Tout replier',
     hu: 'Ágak becsukása',
@@ -2050,6 +2244,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_expand': {
     en: 'Expand all',
+    es: 'Expandir todo',
     de: 'Alle ausklappen',
     fr: 'Tout déplier',
     hu: 'Ágak megnyitása',
@@ -2061,6 +2256,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_remute_audio_tabs': {
     en: 'Mute/Unmute audible tabs',
+    es: 'Silenciar/Desilenciar pestañas con sonido',
     de: 'Stumm-/Lautschalten hörbarer Tabs',
     fr: 'Désactiver/réactiver le son des onglets audibles',
     hu: 'Lapok hangja ki/be',
@@ -2072,6 +2268,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_bar_btn_settings': {
     en: 'Settings',
+    es: 'Configuración',
     de: 'Einstellungen',
     fr: 'Paramètres',
     hu: 'Beállítások',
@@ -2084,6 +2281,8 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.nav_rm_tabs_panel_confirm': {
     en: name =>
       `Delete "${name}" panel?\nAll tabs of this panel will be assigned to nearest tabs panel.`,
+    es: name =>
+      `¿Eliminar el panel "${name}"?\nTodas las pestañas de este panel se asignarán al panel de pestañas más cercano.`,
     de: name =>
       `Panel "${name}" löschen?\nAlle Tabs dieses Panels werden dem nächsten Tab-Panel zugeordnet.`,
     fr: name =>
@@ -2101,6 +2300,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.nav_rm_bookmarks_panel_confirm': {
     en: name => `Delete "${name}" panel?`,
+    es: name => `¿Eliminar el panel "${name}"?`,
     de: name => `Panel "${name}" löschen?`,
     fr: name => `Supprimer le panneau “${name}”?`,
     hu: name => `Törölhető a panel: „${name}”?`,
@@ -2114,6 +2314,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   // - Group page
   'settings.group_title': {
     en: 'Group page',
+    es: 'Página de grupo',
     de: 'Gruppenseite',
     fr: 'Page de groupe',
     hu: 'Csoportoldal',
@@ -2125,6 +2326,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.group_layout': {
     en: 'Layout of tabs',
+    es: 'Diseño de las pestañas',
     de: 'Tab-Layout',
     fr: 'Disposition des onglets',
     hu: 'A lapok elrendezése',
@@ -2136,6 +2338,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.group_layout_grid': {
     en: 'grid',
+    es: 'cuadrícula',
     de: 'Gitter',
     fr: 'grille',
     hu: 'rács',
@@ -2147,6 +2350,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.group_layout_list': {
     en: 'list',
+    es: 'lista',
     de: 'Liste',
     fr: 'liste',
     hu: 'lista',
@@ -2159,6 +2363,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   // - Containers
   'settings.containers_title': {
     en: 'Containers',
+    es: 'Contenedores',
     de: 'Umgebungen',
     fr: 'Conteneurs',
     hu: 'Konténerek',
@@ -2169,6 +2374,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.containers_sort_by_name': {
     en: 'Sort containers by name',
+    es: 'Ordenar contenedores por nombre',
     de: 'Umgebungen nach Namen sortieren',
     fr: 'Trier les conteneurs par nom',
     hu: 'A konténerek rendezése név szerint',
@@ -2180,6 +2386,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.container_remove_confirm': {
     en: name => `Are you sure you want to delete "${name}" container?`,
+    es: name => `¿Seguro que quieres eliminar el contenedor "${name}"?`,
     de: name => `Möchten Sie die Umgebung "${name}" wirklich löschen?`,
     fr: name => `Voulez-vous vraiment supprimer le conteneur “${name}”?`,
     hu: name => `Biztos törölhető a konténer: „${name}”?`,
@@ -2191,6 +2398,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.containers_create_btn': {
     en: 'Create container',
+    es: 'Crear contenedor',
     de: 'Umgebung erstellen',
     fr: 'Créer le conteneur',
     hu: 'Új konténer',
@@ -2204,6 +2412,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   // - Drag and drop
   'settings.dnd_title': {
     en: 'Drag and Drop',
+    es: 'Arrastrar y Soltar',
     de: 'Ziehen und Ablegen',
     fr: 'Glisser-déposer',
     hu: 'Húzd és ejtsd',
@@ -2214,6 +2423,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_tab_act': {
     en: 'Activate tab on hover',
+    es: 'Activar pestaña al pasar el ratón',
     de: 'Tabs beim Darüberfahren mit der Maus aktivieren',
     fr: 'Activer l’onglet au survol',
     hu: 'Lap aktiválása, ha fölé ér az egérmutató',
@@ -2225,6 +2435,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_tab_act_delay': {
     en: 'With delay (ms)',
+    es: 'Con retraso (ms)',
     de: 'Mit Verzögerung (ms)',
     fr: 'Avec un délai (ms)',
     hu: 'Késleltetés (ms)',
@@ -2236,6 +2447,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_mod': {
     en: 'With pressed key',
+    es: 'Con tecla presionada',
     de: 'Mit Tastendruck',
     fr: 'En appuyant sur la touche',
     hu: 'Módosítóbillentyű',
@@ -2248,6 +2460,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.dnd_mod_alt': {
     ru: 'alt',
     en: 'alt',
+    es: 'alt',
     de: 'Alt',
     fr: 'alt',
     hu: 'Alt',
@@ -2257,6 +2470,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.dnd_mod_shift': {
     ru: 'shift',
     en: 'shift',
+    es: 'shift',
     de: 'Umschalttaste',
     fr: 'maj',
     hu: 'Shift',
@@ -2266,6 +2480,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.dnd_mod_ctrl': {
     ru: 'ctrl',
     en: 'ctrl',
+    es: 'ctrl',
     de: 'Strg',
     fr: 'ctrl',
     hu: 'Ctrl',
@@ -2274,6 +2489,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_mod_none': {
     en: 'none',
+    es: 'ninguna',
     de: 'Ohne',
     fr: 'aucune',
     hu: 'nincs',
@@ -2285,6 +2501,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_exp': {
     en: 'Expand/Fold the branch on hovering over the',
+    es: 'Expandir/Fold la rama al pasar el ratón sobre el',
     de: 'Zweig ein-/ausklappen beim Darüberfahren mit der Maus über',
     fr: 'Déplier/replier la branche en survolant',
     hu: 'Ág nyitása/csukása, ha az egérmutató érinti',
@@ -2296,6 +2513,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_exp_pointer': {
     en: "pointer's triangle",
+    es: 'triángulo del puntero',
     de: 'Dreieck des Indikators',
     fr: 'l’indicateur triangulaire',
     hu: 'az ágjelző nyilacskát',
@@ -2307,6 +2525,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_exp_hover': {
     en: 'tab/bookmark',
+    es: 'pestaña/marcador',
     de: 'Tab/Lesezeichen',
     fr: 'l’onglet/le marque-page',
     hu: 'a lapot/könyvjelzőt',
@@ -2318,6 +2537,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_exp_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nichts',
     fr: 'rien',
     hu: 'semmi',
@@ -2329,6 +2549,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_exp_delay': {
     en: 'With delay (ms)',
+    es: 'Con retraso (ms)',
     de: 'Mit Verzögerung (ms)',
     fr: 'Avec un délai (ms)',
     hu: 'Késleltetés (ms)',
@@ -2340,6 +2561,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_outside': {
     en: 'Action on drag-and-drop to the outside of sidebar',
+    es: 'Acción al arrastrar y soltar fuera de la barra lateral',
     de: 'Aktion beim Ziehen und Ablegen aus der Seitenleiste heraus',
     fr: 'Action lors d’un glisser-déposer hors de la barre latérale',
     hu: 'Az oldalsávon kívülre történő húzás művelete',
@@ -2351,6 +2573,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_outside_win': {
     en: 'Open in new window',
+    es: 'Abrir en nueva ventana',
     de: 'In neuem Fenster öffnen',
     fr: 'Ouvrir dans une nouvelle fenêtre',
     hu: 'Megnyitás új ablakban',
@@ -2362,6 +2585,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_outside_data': {
     en: 'Pass dragged data to the target',
+    es: 'Pasar datos arrastrados al destino',
     de: 'Daten auf Ziel übertragen',
     fr: 'Passer les données à la cible',
     hu: 'Adat átadása a célnak',
@@ -2373,6 +2597,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.settings.dnd_outside_note': {
     en: 'Press the "Alt" key before dragging to invert this option',
+    es: 'Presiona la tecla "Alt" antes de arrastrar para invertir esta opción',
     de: '"Alt"-Taste vor dem Ziehen gedrückt halten, um diese Option zu invertieren',
     fr: 'Appuyer sur “Alt” avant de démarrer le glisser-déposer pour inverser cet action',
     hu: 'A húzás megkezdése előtt az „Alt” billentyű lenyomása felcseréli a beállítást',
@@ -2384,6 +2609,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_act_tab_from_link': {
     en: 'Activate tab created from a dragged link',
+    es: 'Activar pestaña creada a partir de un enlace arrastrado',
     de: 'Tab aktivieren, der aus einem abgelegten Link erstellt wurde',
     fr: 'Activer l’onglet créé depuis un lien déposé',
     hu: 'Beejtett hivatkozásból létrehozott lap aktiválása',
@@ -2395,6 +2621,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_act_search_tab': {
     en: 'Activate tab created to search for dragged text',
+    es: 'Activar pestaña creada para buscar el texto arrastrado',
     de: 'Tab aktivieren, der für die Suche nach abgelegtem Text erstellt wurde',
     fr: 'Activer l’onglet créé pour rechercher un texte déposé',
     hu: 'Beejtett szöveg keresésére létrehozott lap aktiválása',
@@ -2406,6 +2633,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_move_tabs': {
     en: 'Close tabs after dropping them to bookmarks',
+    es: 'Cerrar pestañas después de soltarlas en marcadores',
     de: 'Tabs schließen, nachdem sie auf Lesezeichen abgelegt wurden',
     fr: 'Fermer les onglets après les avoir déposés dans les marque-pages',
     hu: 'Lapok bezárása a könyvjelzők közé ejtésük után',
@@ -2417,6 +2645,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_move_tabs_note': {
     en: 'Note: Ctrl+Drop will preserve the tabs',
+    es: 'Nota: Ctrl+Drop mantendrá las pestañas',
     de: '"Strg"-Taste vor dem Ablegen gedrückt halten, um die Tabs zu erhalten',
     fr: 'Note: Ctrl+Déposer empêche la fermeture des onglets',
     hu: 'Megjegyzés: a Ctrl+ejtés megőrzi a lapokat',
@@ -2428,6 +2657,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_move_bookmarks': {
     en: 'Delete bookmarks after dropping them to tabs',
+    es: 'Eliminar marcadores después de soltarlos en pestañas',
     de: 'Lesezeichen löschen, nachdem sie auf Tabs abgelegt wurden',
     fr: 'Supprimer les marque-pages après les avoir déposés dans les onglets',
     hu: 'Könyvjelzők törlése a lapok közé ejtésük után',
@@ -2439,6 +2669,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.dnd_move_bookmarks_note': {
     en: 'Note: Ctrl+Drop will preserve the bookmarks',
+    es: 'Nota: Ctrl+Drop mantendrá los marcadores',
     de: '"Strg"-Taste vor dem Ablegen gedrückt halten, um die Lesezeichen zu erhalten',
     fr: 'Note: Ctrl+Déposer empêche la suppression des marque-pages',
     hu: 'Megjegyzés: a Ctrl+ejtés megőrzi a könyvjelzőket',
@@ -2450,6 +2681,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.move_tab_to_panel': {
     en: 'Position when dropping tabs to a panel',
+    es: 'Posición al soltar pestañas en un panel',
     de: 'Position beim Ablegen von Tabs auf einem Panel',
     fr: 'Position lors du dépôt des onglets sur un panneau',
     hu: 'Pozíció a lapok panelre való ejtésekor',
@@ -2461,6 +2693,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.move_tab_to_panel_start': {
     en: 'Panel start',
+    es: 'Inicio del panel',
     de: 'Panel-Anfang',
     fr: 'Début du panneau',
     hu: 'Panel eleje',
@@ -2472,6 +2705,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.move_tab_to_panel_end': {
     en: 'Panel end',
+    es: 'Fin del panel',
     de: 'Panel-Ende',
     fr: 'Fin du panneau',
     hu: 'Panel vége',
@@ -2485,6 +2719,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   // - Search;
   'settings.search_title': {
     en: 'Search',
+    es: 'Buscar',
     de: 'Suche',
     fr: 'Recherche',
     hu: 'Keresés',
@@ -2496,6 +2731,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_bar_mode': {
     en: 'Search bar mode',
+    es: 'Modo de la barra de búsqueda',
     de: 'Modus der Suchleiste',
     fr: 'Mode de la barre de recherche',
     hu: 'Működési mód',
@@ -2507,6 +2743,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_bar_mode_static': {
     en: 'always shown',
+    es: 'siempre visible',
     de: 'Immer anzeigen',
     fr: 'toujours affichée',
     hu: 'mindig látható',
@@ -2518,6 +2755,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_bar_mode_dynamic': {
     en: 'dynamic',
+    es: 'dinámica',
     de: 'Dynamisch',
     fr: 'dynamique',
     hu: 'dinamikus',
@@ -2529,6 +2767,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_bar_mode_none': {
     en: 'inactive',
+    es: 'inactiva',
     de: 'Inaktiv',
     fr: 'inactive',
     hu: 'inaktív',
@@ -2540,6 +2779,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_panel_switch': {
     en: 'Keep searching when switching panels',
+    es: 'Continuar buscando al cambiar de paneles',
     de: 'Suche beim Wechseln der Panels beibehalten',
     fr: 'Continuer de chercher après un basculement de panneau',
     hu: 'A keresések megőrzése panelváltáskor',
@@ -2551,6 +2791,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_panel_switch_any': {
     en: 'any panel',
+    es: 'cualquier panel',
     de: 'Bei allen Panels',
     fr: 'n’importe quel panneau',
     hu: 'bármely panel',
@@ -2561,6 +2802,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_panel_switch_same_type': {
     en: 'same panel type',
+    es: 'mismo tipo de panel',
     de: 'Bei Panels gleichen Typs',
     fr: 'panneaux du même type',
     hu: 'azonos típusú panel',
@@ -2572,6 +2814,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_panel_switch_none': {
     en: 'off',
+    es: 'apagado',
     de: 'Nie',
     fr: 'off',
     hu: 'kikapcsolva',
@@ -2583,18 +2826,21 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   },
   'settings.search_tab_switch': {
     en: 'Keep searching after switching tabs',
+    es: 'Continuar buscando después de cambiar de pestañas',
     de: 'Suche beim Wechseln der Tabs beibehalten',
     fr: 'Continuer à chercher après avoir changé d’onglet',
     ru: 'Продолжать поиск после переключения вкладок',
   },
   'settings.search_menu_trigger': {
     en: 'Keep searching after triggering the context menu option',
+    es: 'Continuar buscando después de activar la opción del menú contextual',
     de: 'Suche nach Auslösen einer Kontextmenü-Option beibehalten',
     fr: 'Continuer à chercher après avoir déclenché l’option du menu contextuel',
     ru: 'Продолжать поиск после выбора пункта контекстного меню',
   },
   'settings.search.shortcuts': {
     en: 'Shortcuts',
+    es: 'Atajos',
     de: 'Tastenkombinationen',
     fr: 'Raccourcis',
     hu: 'Billentyűparancsok',
@@ -2607,6 +2853,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.search.shortcuts.note': {
     en: `Available modifiers: ctrl, alt, cmd
 Examples: "*", "ctrl+$", "ctrl+alt+g"`,
+    es: '`Modificadores disponibles: ctrl, alt, cmd\nEjemplos: "*", "ctrl+$", "ctrl+alt+g"`',
     de: `Verfügbare Modifikatoren: ctrl, alt, cmd
 Beispiele: "*", "ctrl+$", "ctrl+alt+g"`,
     fr: `Modificateurs disponibles: ctrl, alt, cmd
@@ -2626,6 +2873,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.search.bookmarks_shortcut': {
     en: 'Switch to bookmarks',
+    es: 'Cambiar a marcadores',
     de: 'Zu Lesezeichen wechseln',
     fr: 'Basculer vers les marque-pages',
     hu: 'Váltás a könyvjelzőkre',
@@ -2637,6 +2885,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.search.history_shortcut': {
     en: 'Switch to history',
+    es: 'Cambiar a historial',
     de: 'Zur Chronik wechseln',
     fr: 'Basculer vers l’historique',
     hu: 'Váltás az előzményekre',
@@ -2650,6 +2899,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   // - Tabs
   'settings.tabs_title': {
     en: 'Tabs',
+    es: 'Pestañas',
     de: 'Tabs',
     hu: 'Lapok',
     fr: 'Onglets',
@@ -2661,6 +2911,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.warn_on_multi_tab_close': {
     en: 'Warn on trying to close multiple tabs',
+    es: 'Advertir al intentar cerrar múltiples pestañas',
     de: 'Beim Schließen mehrerer Tabs warnen',
     fr: 'Demander confirmation avant de fermer de plusieurs onglets',
     hu: 'Figyelmeztetés több lap egyidejű bezáráskor',
@@ -2672,6 +2923,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.warn_on_multi_tab_close_any': {
     en: 'any',
+    es: 'cualquier',
     de: 'Alle',
     fr: 'tous',
     hu: 'bármely',
@@ -2682,6 +2934,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.warn_on_multi_tab_close_collapsed': {
     en: 'collapsed',
+    es: 'colapsadas',
     de: 'Eingeklappte',
     fr: 'repliés',
     hu: 'becsukott',
@@ -2693,6 +2946,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.warn_on_multi_tab_close_none': {
     en: 'none',
+    es: 'ninguna',
     de: 'Nie',
     fr: 'aucun',
     hu: 'nem',
@@ -2703,6 +2957,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.tabs_rm_undo_note': {
     en: 'Show undo notification on closing multiple tabs',
+    es: 'Mostrar notificación de deshacer al cerrar múltiples pestañas',
     de: '"Rückgängig"-Meldung nach dem Schließen mehrerer Tabs anzeigen',
     fr: 'Afficher une notification pour annuler la fermeture de plusieurs onglets',
     hu: 'Visszavonási értesítés több lap egyidejű bezárásakor',
@@ -2714,6 +2969,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_last_tab_on_panel_switching': {
     en: 'Activate last active tab on panel switching',
+    es: 'Activar la última pestaña activa al cambiar de panel',
     de: 'Beim Wechseln des Panels den zuletzt aktiven Tab aktivieren',
     fr: 'Activer le dernier onglet lors du basculement vers un panneau',
     hu: 'Panelváltáskor a legutóbb aktív lapra ugrás',
@@ -2725,6 +2981,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_last_tab_on_panel_switching_loaded_only': {
     en: 'Except unloaded tabs',
+    es: 'Excepto las pestañas no cargadas',
     de: 'Außer entladenen Tabs',
     fr: 'Sauf les onglets déchargés',
     hu: 'Kivéve a kisöpört lapokat',
@@ -2736,6 +2993,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.switch_panel_after_switching_tab': {
     en: 'Automatically switch panel on activating tab of another panel',
+    es: 'Cambiar automáticamente de panel al activar una pestaña de otro panel',
     de: 'Panel bei Aktivierung eines Tabs eines anderen Panels automatisch wechseln',
     fr: 'Basculer automatiquement de panneau lors de l’activation de l’onglet d’un autre panneau',
     hu: 'Automatikus panelváltás egy másik panel lapjának aktiválásakor',
@@ -2747,6 +3005,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.switch_panel_after_switching_tab_always': {
     en: 'always',
+    es: 'siempre',
     de: 'Immer',
     fr: 'tout le temps',
     hu: 'mindig',
@@ -2758,6 +3017,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.switch_panel_after_switching_tab_mouseleave': {
     en: 'if the mouse left the sidebar',
+    es: 'si el ratón sale de la barra lateral',
     de: 'Wenn der Mauszeiger die Seitenleiste verlassen hat',
     fr: 'si la souris sort de la barre latérale',
     hu: 'ha az egér elhagyja az oldalsávot',
@@ -2769,6 +3029,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.switch_panel_after_switching_tab_no': {
     en: 'no',
+    es: 'no',
     de: 'Nie',
     fr: 'jamais',
     hu: 'soha',
@@ -2780,6 +3041,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.scroll_panel_after_switching_tab': {
     en: 'Automatically scroll panel to activated tab',
+    es: 'Desplazar automáticamente el panel a la pestaña activada',
     de: 'Panel automatisch zum aktivierten Tab scrollen',
     pl: 'Automatycznie przewiń panel do aktywowanej karty',
     ru: 'Автоматически прокручивать панель к активной вкладке',
@@ -2788,6 +3050,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.scroll_panel_after_switching_tab_always': {
     en: 'always',
+    es: 'siempre',
     de: 'Immer',
     hu: 'mindig',
     pl: 'zawsze',
@@ -2798,6 +3061,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.scroll_panel_after_switching_tab_mouseleave': {
     en: 'if the mouse left the sidebar',
+    es: 'si el ratón sale de la barra lateral',
     de: 'Wenn der Mauszeiger die Seitenleiste verlassen hat',
     hu: 'ha az egér elhagyja az oldalsávot',
     pl: 'jeśli myszka została na panelu bocznym',
@@ -2808,6 +3072,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.scroll_panel_after_switching_tab_no': {
     en: 'no',
+    es: 'no',
     de: 'Nie',
     hu: 'soha',
     pl: 'nie',
@@ -2818,6 +3083,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.tab_rm_btn': {
     en: 'Show close button',
+    es: 'Mostrar botón de cerrar',
     de: '"Schließen"-Schaltfläche anzeigen',
     fr: 'Afficher le bouton de fermeture',
     hu: 'Bezáró gomb megjelenítése',
@@ -2829,6 +3095,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.tab_rm_btn_always': {
     en: 'always',
+    es: 'siempre',
     de: 'Immer',
     fr: 'tout le temps',
     hu: 'mindig',
@@ -2840,6 +3107,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.tab_rm_btn_hover': {
     en: 'on mouse hover',
+    es: 'al pasar el ratón',
     de: 'Beim Darüberfahren mit der Maus',
     fr: 'lors du survol de la souris',
     hu: 'az egérmutató alatt',
@@ -2851,6 +3119,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.tab_rm_btn_none': {
     en: 'no',
+    es: 'ninguno',
     de: 'Nie',
     fr: 'jamais',
     hu: 'soha',
@@ -2862,6 +3131,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing': {
     en: 'After closing current tab activate',
+    es: 'Después de cerrar la pestaña actual, activa',
     de: 'Nach Schließen des aktuellen Tabs, aktiviere',
     fr: 'Après la fermeture de l’onglet actif, activer',
     hu: 'Az aktuális lap bezárása után legyen aktív',
@@ -2873,6 +3143,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing_prev_act': {
     en: 'previously active tab',
+    es: 'la pestaña anteriormente activa',
     de: 'Den zuletzt aktiven Tab',
     fr: 'l’onglet précédemment actif',
     hu: 'az előzőleg aktív lap',
@@ -2884,6 +3155,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing_next': {
     en: 'next tab',
+    es: 'la siguiente pestaña',
     de: 'Den nächsten Tab',
     fr: 'l’onglet suivant',
     hu: 'a következő lap',
@@ -2895,6 +3167,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing_prev': {
     en: 'previous tab',
+    es: 'la pestaña anterior',
     de: 'Den vorherigen Tab',
     fr: 'l’onglet précédent',
     hu: 'az előző lap',
@@ -2906,6 +3179,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing_none': {
     en: 'off',
+    es: 'apagado',
     de: 'Nichts',
     fr: 'rien',
     hu: 'nincs megadva',
@@ -2917,6 +3191,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing_stay_in_panel': {
     en: 'Stay in panel to the last tab',
+    es: 'Permanecer en el panel en la última pestaña',
     de: 'Bis zum letzten Tab im Panel bleiben',
     fr: 'Rester dans le panneau jusqu’au dernier onglet',
     hu: 'Maradjon a panelon az utolsó lapig',
@@ -2928,6 +3203,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing_global': {
     en: 'Globally',
+    es: 'Globalmente',
     de: 'Global',
     fr: 'Globalement',
     hu: 'Globálisan',
@@ -2939,6 +3215,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing_no_folded': {
     en: 'Ignore folded tabs',
+    es: 'Ignorar las pestañas plegadas',
     de: 'Eingeklappte Tabs ignorieren',
     fr: 'Ignorer les onglets repliés',
     hu: 'Becsukott lapok kihagyása',
@@ -2950,6 +3227,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.activate_after_closing_no_discarded': {
     en: 'Ignore discarded tabs',
+    es: 'Ignorar las pestañas suspendidas',
     de: 'Entladene Tabs ignorieren',
     fr: 'Ignorer les onglets déchargés',
     hu: 'Kisöpört lapok kihagyása',
@@ -2961,6 +3239,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.tabs_unread_mark': {
     en: 'Show mark on unread tabs',
+    es: 'Mostrar marca en pestañas no leídas',
     de: 'Markierung an ungelesenen Tabs anzeigen',
     fr: 'Afficher un indicateur sur les onglets non lus',
     hu: 'Az olvasatlan lapok megjelölése',
@@ -2973,6 +3252,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
 
   'settings.tabs_badge': {
     en: 'Show badges over tab favicons on URL or title update',
+    es: 'Mostrar insignias sobre los favicons de las pestañas',
     de: 'Badges über Tab-Favicons bei Aktualisierung von URL oder Titel anzeigen',
     fr: `Afficher des badges sur les favicons des onglets lors de la mise à jour de l'URL ou du titre`,
     hu: 'Jelvények megjelenítése a lapok faviconjain az URL vagy a cím frissülésekor',
@@ -2984,6 +3264,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   },
   'settings.tabs_badge_rules': {
     en: 'Badge rules',
+    es: 'Reglas de insignia',
     de: 'Badge-Regeln',
     fr: 'Règles des badges',
     hu: 'Jelvényszabályok',
@@ -3010,6 +3291,7 @@ Available parameters:
 - \`normal\`: Applies the rule only to non-pinned tabs.
 - \`value:{Text}\`: Sets a static value for the badge.
 - \`minIdleTime:{Milliseconds}\`: Applies the rule when the tab title changes after the tab has been idle for at least \`{Milliseconds}\`.`,
+    es: 'Una lista separada por nuevas líneas de reglas de insignia',
     de: `Eine durch Zeilenumbrüche getrennte Liste von Badge-Regeln. Jede Regel besteht aus optionalen Parametern, getrennt durch ein Semikolon und ein Leerzeichen: \`; \`.
 Beispiele:
 \`\`\`
@@ -3046,6 +3328,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
 
   'settings.tabs_notification_badge_scope': {
     en: 'Show notification badges over tab favicons',
+    es: 'Mostrar insignias de notificación sobre los favicons de las pestañas',
     de: 'Benachrichtigungs-Badges auf Tab-Favicons anzeigen',
     fr: "Afficher les badges de notification sur les favicons d'onglet",
     hu: 'Értesítési jelzők megjelenítése a lap ikonjain',
@@ -3057,6 +3340,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_scope_all': {
     en: 'on',
+    es: 'sí',
     de: 'Ein',
     fr: 'tous',
     hu: 'be',
@@ -3068,6 +3352,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_scope_pin': {
     en: 'only for pinned',
+    es: 'solo para las fijadas',
     de: 'Nur für angeheftete',
     fr: 'onglets épinglés seulement',
     hu: 'csak rögzített',
@@ -3079,6 +3364,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_scope_norm': {
     en: 'only for not pinned',
+    es: 'solo para las no fijadas',
     de: 'Nur für nicht angeheftete',
     fr: 'onlets non épinglés seulement',
     hu: 'csak nem rögzített',
@@ -3090,6 +3376,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_scope_none': {
     en: 'off',
+    es: 'apagado',
     de: 'Aus',
     fr: 'aucun',
     hu: 'ki',
@@ -3101,6 +3388,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_style': {
     en: 'Show notification badge with count or a dot',
+    es: 'Mostrar un distintivo de notificación con el recuento o un punto',
     de: 'Benachrichtigungs-Badge mit Zähler oder Punkt anzeigen',
     fr: 'Afficher le badge de notification avec compteur ou point',
     hu: 'Értesítési jelző megjelenítése számlálóval vagy ponttal',
@@ -3112,6 +3400,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_style_count': {
     en: 'count',
+    es: 'recuento',
     de: 'Zähler',
     fr: 'compteur',
     hu: 'számláló',
@@ -3123,6 +3412,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_style_dot': {
     en: 'dot',
+    es: 'punto',
     de: 'Punkt',
     fr: 'point',
     hu: 'pont',
@@ -3134,6 +3424,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_regexp_pattern': {
     en: 'Regular expression for matching notification count in tab title',
+    es: 'Expresión regular para coincidir con el recuento de notificaciones en el título de la pestaña',
     de: 'Regulärer Ausdruck zur Übereinstimmung der Benachrichtigungszahl im Tab-Titel',
     fr: "Expression régulière pour correspondre au nombre de notifications dans le titre de l'onglet",
     hu: 'Reguláris kifejezés az értesítések számának megfeleltetéséhez a lap címében',
@@ -3145,6 +3436,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_notification_badge_regexp_pattern_info': {
     en: 'Returns the first found capturing group in the pattern',
+    es: 'Devuelve el primer grupo capturado en el patrón',
     de: 'Gibt die erste gefundene Erfassungsgruppe im Muster zurück',
     fr: 'Renvoie le premier groupe de capture trouvé dans le motif',
     hu: 'Visszaadja a minta első megtalált rögzítő csoportját',
@@ -3156,6 +3448,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_reload_limit': {
     en: 'Limit the count of simultaneously reloading tabs',
+    es: 'Limitar el número de pestañas que se están recargando simultáneamente',
     de: 'Anzahl gleichzeitig neu ladender Tabs begrenzen',
     fr: 'Limiter le nombre d’onglets s’actualisant en même temps',
     hu: 'Az egyidejű oldalújratöltések korlátozása',
@@ -3167,6 +3460,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_reload_limit_notif': {
     en: 'Show notification with the reloading progress',
+    es: 'Mostrar una notificación con el progreso de la recarga',
     de: 'Benachrichtigung mit Fortschritt des Neuladens anzeigen',
     fr: 'Afficher une notification avec la progression de l’actualisation',
     hu: 'Az oldalújratöltés folyamatának jelzése',
@@ -3178,6 +3472,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_switch_act_move': {
     en: 'Switch panel after manually moving active tab to another panel',
+    es: 'Cambiar de panel después de mover manualmente la pestaña activa a otro panel',
     de: 'Panel nach manuellem Verschieben des aktiven Tabs in ein anderes Panel wechseln',
     fr: 'Basculer vers le panneau où l’onglet actif a été manuellement déplacé.',
     hu: 'Váltás a célpanelra az aktív lap kézi áthelyezésekor',
@@ -3189,6 +3484,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_switch_act_move_auto': {
     en: 'Switch panel after auto moving active tab to another panel',
+    es: 'Cambiar de panel después de mover automáticamente la pestaña activa a otro panel',
     de: 'Panel nach automatischem Verschieben des aktiven Tabs in ein anderes Panel wechseln',
     fr: 'Basculer vers le panneau où l’onglet actif a été automatiquement déplacé.',
     hu: 'Váltás a célpanelra az aktív lap automatikus áthelyezésekor',
@@ -3200,6 +3496,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_url_in_tooltip': {
     en: 'Show URL in tooltip',
+    es: 'Mostrar URL en el tooltip',
     de: 'URL im Tooltip anzeigen',
     fr: 'Afficher l’URL dans l’infobulle',
     hu: 'URL megjelenítése a buboréksúgóban',
@@ -3211,6 +3508,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_url_in_tooltip_full': {
     en: 'full',
+    es: 'completa',
     de: 'Vollständig',
     fr: 'entière',
     hu: 'teljes',
@@ -3222,6 +3520,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_url_in_tooltip_stripped': {
     en: 'stripped',
+    es: 'simplificada',
     de: 'Gekürzt',
     fr: 'raccourcie',
     hu: 'rövidített',
@@ -3233,6 +3532,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_url_in_tooltip_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Gar nicht',
     fr: 'non',
     hu: 'nem',
@@ -3244,6 +3544,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_container_in_tooltip': {
     en: 'Show container in tooltip',
+    es: 'Mostrar contenedor en el tooltip',
     de: 'Umgebung im Tooltip anzeigen',
     fr: 'Afficher le nom du conteneur dans l’infobulle',
     hu: 'Container megjelenítése a buboréksúgóban',
@@ -3255,6 +3556,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.show_new_tab_btns': {
     en: 'Show new tab buttons',
+    es: 'Mostrar botones de nueva pestaña',
     de: '"Neuer Tab"-Schaltflächen anzeigen',
     fr: 'Afficher le bouton “Nouvel onglet”',
     hu: '„Új lap” gombok megjelenítése',
@@ -3266,6 +3568,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.new_tab_bar_position': {
     en: 'Position',
+    es: 'Posición',
     de: 'Position',
     hu: 'Elhelyezés',
     fr: 'Position',
@@ -3276,6 +3579,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.new_tab_bar_position_after_tabs': {
     en: 'after tabs',
+    es: 'después de las pestañas',
     de: 'Nach Tabs',
     fr: 'après les onglets',
     hu: 'a lapok után',
@@ -3287,6 +3591,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.new_tab_bar_position_bottom': {
     en: 'bottom',
+    es: 'abajo',
     de: 'Unten',
     fr: 'en bas',
     hu: 'alul',
@@ -3302,6 +3607,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // },
   'settings.tabs_switch_delay': {
     en: 'Min delay between tabs switching (ms)',
+    es: 'Retraso mínimo entre cambios de pestaña (ms)',
     de: 'Mindestverzögerung beim Wechsel zwischen Tabs (ms)',
     fr: 'Durée minimum entre deux basculements d’onglet (ms)',
     hu: 'A lapváltás minimális késleltetése (ms)',
@@ -3312,28 +3618,34 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sticky_active_tab': {
     en: 'Sticky active tab',
+    es: 'Pestaña activa fija al desplazarse',
     de: 'Aktiven Tab beim Scrollen sichtbar halten',
   },
   'settings.tabs_title_lines_max': {
     en: 'Max count of title lines',
+    es: 'Número máximo de líneas del título',
     de: 'Maximale Anzahl von Titelzeilen',
   },
   'settings.tabs_title_lines_br': {
     en: 'Break the title by',
+    es: 'Dividir el título por',
     de: 'Zeilenumbruch im Titel',
   },
   'settings.tabs_title_lines_br_w': {
     en: 'words',
+    es: 'palabras',
     de: 'Wortweise',
   },
   'settings.tabs_title_lines_br_c': {
     en: 'characters',
+    es: 'caracteres',
     de: 'Zeichenweise',
   },
 
   // - New tab position
   'settings.move_new_tab_pin': {
     en: 'Place new tab opened from pinned tab',
+    es: 'Colocar nueva pestaña abierta desde una pestaña fijada',
     de: 'Position von Tabs, die aus einem angehefteten Tab geöffnet werden',
     fr: 'Emplacement des onglets ouverts depuis un onglet épinglé',
     hu: 'Rögzített lapról megnyitott lap elhelyezése',
@@ -3345,6 +3657,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_pin_start': {
     en: 'panel start',
+    es: 'inicio del panel',
     de: 'Am Anfang des Panels',
     fr: 'début du panneau',
     hu: 'a panel elejére',
@@ -3355,6 +3668,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_pin_end': {
     en: 'panel end',
+    es: 'fin del panel',
     de: 'Am Ende des Panels',
     fr: 'fin du panneau',
     hu: 'a panel végére',
@@ -3365,6 +3679,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pinned_auto_group': {
     en: 'Group tabs that were opened from a pinned tab',
+    es: 'Agrupar pestañas que se abrieron desde una pestaña fijada',
     de: 'Tabs gruppieren, die aus einem angehefteten Tab geöffnet wurden',
     fr: 'Grouper les onglets qui ont été ouverts depuis un onglet épinglé',
     hu: 'Rögzített lapról nyitott lapok csoportosítása',
@@ -3376,6 +3691,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent': {
     en: 'Place new tab opened from another tab',
+    es: 'Colocar nueva pestaña abierta desde otra pestaña',
     de: 'Position von Tabs, die aus einem anderen Tab geöffnet werden',
     fr: 'Emplacement des onglets ouverts depuis un autre onglet',
     hu: 'Másik lapról megnyitott lap elhelyezése',
@@ -3387,6 +3703,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_before': {
     en: 'before parent',
+    es: 'antes de la padre',
     de: 'Vor übergeordnetem Tab',
     fr: 'avant le parent',
     hu: 'a szülő elé',
@@ -3398,6 +3715,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_sibling': {
     en: 'after parent',
+    es: 'después de la padre',
     de: 'Nach übergeordnetem Tab',
     fr: 'après le parent',
     hu: 'a szülő mögé',
@@ -3409,6 +3727,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_first_child': {
     en: 'first child',
+    es: 'primer hijo',
     de: 'Als erstes Unterelement',
     fr: 'premier enfant',
     hu: 'első utódként',
@@ -3420,6 +3739,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_last_child': {
     en: 'last child',
+    es: 'último hijo',
     de: 'Als letztes Unterelement',
     fr: 'dernier enfant',
     hu: 'utolsó utódként',
@@ -3431,6 +3751,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_start': {
     en: 'panel start',
+    es: 'inicio del panel',
     de: 'Am Anfang des Panels',
     fr: 'début du panneau',
     hu: 'a panel elejére',
@@ -3441,6 +3762,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_end': {
     en: 'panel end',
+    es: 'fin del panel',
     de: 'Am Ende des Panels',
     fr: 'fin du panneau',
     hu: 'a panel végére',
@@ -3451,6 +3773,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_default': {
     en: 'do not move it',
+    es: 'no moverla',
     de: 'Nicht bewegen',
     fr: 'ne pas le déplacer',
     hu: 'ne helyezze át',
@@ -3462,6 +3785,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_none': {
     en: 'use general rule',
+    es: 'usar regla general',
     de: 'Allgemeine Regel verwenden',
     fr: 'utiliser la règle générale',
     hu: 'a főszabály szerint',
@@ -3473,6 +3797,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_indent': {
     en: 'Create and maintain a tree structure if possible',
+    es: 'Crear y mantener una estructura de árbol si es posible',
     de: 'Nach Möglichkeit eine Baumstruktur erstellen und beibehalten',
     fr: 'Créer et maintenir une structure arborescente si possible',
     hu: 'Ha lehetséges, hozzon létre és tartson fenn fa szerkezetet',
@@ -3484,6 +3809,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_parent_act_panel': {
     en: 'Only if panel of parent tab is active',
+    es: 'Solo si el panel de la pestaña padre está activo',
     de: 'Nur, wenn Panel des übergeordneten Tabs aktiv ist',
     fr: 'Seulement si le panneau de l’onglet parent est actif',
     hu: 'Csak ha a szülőlap panelja aktív',
@@ -3495,6 +3821,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_button': {
     en: `Place new tab created by the Sidebery new tab button`,
+    es: 'Colocar nueva pestaña creada por el botón de nueva pestaña de Sidebery',
     de: 'Position von Tabs, die mit der Sidebery-Schaltfläche "Neuer Tab" erstellt werden',
     fr: 'Emplacement des onglets ouverts par le bouton Nouvel onglet de Sidebery',
     hu: 'Az új lap pozíciója, amelyet a Sidebery új lap gombjával hoztunk létre',
@@ -3506,6 +3833,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab': {
     en: 'Place new tab (general rule)',
+    es: 'Colocar nueva pestaña (regla general)',
     de: 'Position neuer Tabs (allgemeine Regel)',
     fr: 'Emplacement des nouveaux onglets (règle générale)',
     hu: 'Új lap elhelyezése (főszabály)',
@@ -3517,6 +3845,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_start': {
     en: 'panel start',
+    es: 'inicio del panel',
     de: 'Am Anfang des Panels',
     fr: 'début du panneau',
     hu: 'a panel elejére',
@@ -3527,6 +3856,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_end': {
     en: 'panel end',
+    es: 'fin del panel',
     de: 'Am Ende des Panels',
     fr: 'fin du panneau',
     hu: 'a panel végére',
@@ -3537,6 +3867,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_before': {
     en: 'before active tab',
+    es: 'antes de la pestaña activa',
     de: 'Vor aktivem Tab',
     fr: 'avant l’onglet actif',
     hu: 'az aktív lap elé',
@@ -3548,6 +3879,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_after': {
     en: 'after active tab',
+    es: 'después de la pestaña activa',
     de: 'Nach aktivem Tab',
     fr: 'après l’onglet actif',
     hu: 'az aktív lap után',
@@ -3559,6 +3891,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_first_child': {
     en: 'first child of active tab',
+    es: 'primer hijo de la pestaña activa',
     de: 'Erstes Unterelement des aktiven Tabs',
     fr: 'premier enfant de l’onglet actif',
     hu: 'az aktív lap első utódlapjaként',
@@ -3570,6 +3903,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_last_child': {
     en: 'last child of active tab',
+    es: 'último hijo de la pestaña activa',
     de: 'Letztes Unterelement des aktiven Tabs',
     fr: 'dernier enfant de l’onglet actif',
     hu: 'az aktív lap utolsó utódlapjaként',
@@ -3581,6 +3915,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nichts',
     fr: 'ne pas le déplacer',
     hu: 'semmi',
@@ -3592,6 +3927,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.move_new_tab_active_pin': {
     en: 'If active tab is pinned',
+    es: 'Si la pestaña activa está fijada',
     de: 'Wenn der aktive Tab angeheftet ist',
     fr: 'Is l’onflet actif est épinglé',
     hu: 'Ha az aktív lap rögzítve van',
@@ -3603,6 +3939,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_scroll_to_new_tab': {
     en: 'Auto scroll to position of new tab',
+    es: 'Desplazamiento automático a la posición de la nueva pestaña',
     de: 'Automatisch zur Position des neuen Tabs scrollen',
     fr: 'Scroller automatiquement à la position du nouvel onglet',
     hu: 'Automatikus görgetés az új lap pozíciójához',
@@ -3616,6 +3953,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Pinned tabs
   'settings.pinned_tabs_position': {
     en: 'Pinned tabs position',
+    es: 'Posición de las pestañas fijadas',
     de: 'Position angehefteter Tabs',
     fr: 'Position des onglets épinglés',
     hu: 'A rögzített lapok elhelyezése',
@@ -3627,6 +3965,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pinned_tabs_position_panel': {
     en: 'in panel - top',
+    es: 'en el panel - arriba',
     de: 'Im Panel - Oben',
     fr: 'Dans le panneau – en haut',
     hu: 'a panelon – fent',
@@ -3638,6 +3977,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pinned_tabs_position_top': {
     en: 'globally - top',
+    es: 'globalmente - arriba',
     de: 'Global - Oben',
     fr: 'Globale – en haut',
     hu: 'globálisan – fent',
@@ -3649,6 +3989,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pinned_tabs_position_left': {
     en: 'globally - left',
+    es: 'globalmente - izquierda',
     de: 'Global - Links',
     fr: 'Globale – à gauche',
     hu: 'globálisan – balra',
@@ -3660,6 +4001,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pinned_tabs_position_right': {
     en: 'globally - right',
+    es: 'globalmente - derecha',
     de: 'Global - Rechts',
     fr: 'Globale – à droite',
     hu: 'globálisan – jobbra',
@@ -3671,6 +4013,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pinned_tabs_list': {
     en: 'Show titles of pinned tabs',
+    es: 'Mostrar títulos de las pestañas fijadas',
     de: 'Titel angehefteter Tabs anzeigen',
     fr: 'Afficher le titre des onglets épinglés',
     hu: 'A rögzített lapok címének kijelzése',
@@ -3682,6 +4025,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pinned.no_unload': {
     en: 'Prevent pinned tabs from unloading',
+    es: 'Prevenir que las pestañas fijadas se descarguen',
     de: 'Entladen angehefteter Tabs verhindern',
     fr: 'Empêcher les onglets épinglés de se décharger',
     hu: 'A rögzített lapok kisöprésének megelőzése',
@@ -3693,6 +4037,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pinned.no_unload_explicit': {
     en: 'Including explicit unloading via context menu, mouse action or keybinding',
+    es: 'Incluyendo la descarga explícita a través del menú contextual, acción del mouse o atajo de teclado',
     de: 'Auch beim gezielten Entladen über Kontextmenü, Mausaktion oder Tastenkombination',
     fr: 'Incluant le déchargement explicite via le menu contextuel, une action de souris ou un raccourci clavier',
     ru: 'Включая явную выгрузку через контекстное меню, действие мыши или горячую клавишу',
@@ -3701,6 +4046,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Tabs tree
   'settings.tabs_tree_layout': {
     en: 'Tabs tree structure',
+    es: 'Estructura de árbol de pestañas',
     de: 'Baumstruktur aktivieren',
     fr: 'Arborescence des onglets',
     hu: 'A lapok megjelenítése fanézetben',
@@ -3712,6 +4058,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_tree_limit': {
     en: 'Tabs tree level limit',
+    es: 'Límite de nivel del árbol de pestañas',
     de: 'Maximale Anzahl von Ebenen',
     fr: 'Niveau d’arborescence maximal des onglets',
     hu: 'A fanézet szintkorlátja',
@@ -3723,26 +4070,32 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_tree_limit_1': {
     en: '1',
+    es: '1',
     ru: '1',
   },
   'settings.tabs_tree_limit_2': {
     en: '2',
+    es: '2',
     ru: '2',
   },
   'settings.tabs_tree_limit_3': {
     en: '3',
+    es: '3',
     ru: '3',
   },
   'settings.tabs_tree_limit_4': {
     en: '4',
+    es: '4',
     ru: '4',
   },
   'settings.tabs_tree_limit_5': {
     en: '5',
+    es: '5',
     ru: '5',
   },
   'settings.tabs_tree_limit_none': {
     en: 'none',
+    es: 'ninguna',
     de: 'Unbegrenzt',
     fr: 'aucun',
     hu: 'nincs',
@@ -3754,6 +4107,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sticky_ancestor_tabs': {
     en: 'Sticky ancestor tabs of the active tab',
+    es: 'Fijar pestañas superiores de la pestaña activa',
     de: 'Übergeordnete Tabs des aktiven Tabs beim Scrollen sichtbar halten',
     // TODO: Updated, translation is needed
     // de: 'Fixierte übergeordnete Tabs',
@@ -3767,6 +4121,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sticky_ancestor_tabs_limit': {
     en: 'Depth limit',
+    es: 'Límite de profundidad',
     de: 'Maximale Tiefe',
     // TODO: Updated, need translation
     // de: 'Maximale Tiefe der fixierten übergeordneten Tabs',
@@ -3795,6 +4150,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sticky_ancestor_tabs_limit_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Unbegrenzt',
     fr: 'aucun',
     hu: 'nincs',
@@ -3806,18 +4162,22 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sticky_ancestor_tabs_layout': {
     en: 'Layout',
+    es: 'Disposición',
     de: 'Anordnung',
   },
   'settings.sticky_ancestor_tabs_layout_col': {
     en: 'vertical',
+    es: 'vertical',
     de: 'Vertikal',
   },
   'settings.sticky_ancestor_tabs_layout_row': {
     en: 'horizontal',
+    es: 'horizontal',
     de: 'Horizontal',
   },
   'settings.auto_fold_tabs': {
     en: 'Auto fold tabs branch on expanding another branch',
+    es: 'Colapsar automáticamente la rama de pestañas al expandir otra rama',
     de: 'Zweig beim Öffnen eines anderen Zweiges automatisch einklappen',
     fr: 'Replier automatiquement les autres branches d’onglets lorsqu’une branche est dépliée',
     hu: 'Az ágak becsukása másik ág lenyitásakor',
@@ -3829,6 +4189,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_fold_tabs_except': {
     en: 'Max count of open branches',
+    es: 'Número máximo de ramas abiertas',
     de: 'Maximale Anzahl offener Zweige',
     fr: 'Nombre maximal de branches dépliées',
     hu: 'A nyitott ágak maximális száma',
@@ -3839,26 +4200,32 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_fold_tabs_except_1': {
     en: '1',
+    es: '1',
     ru: '1',
   },
   'settings.auto_fold_tabs_except_2': {
     en: '2',
+    es: '2',
     ru: '2',
   },
   'settings.auto_fold_tabs_except_3': {
     en: '3',
+    es: '3',
     ru: '3',
   },
   'settings.auto_fold_tabs_except_4': {
     en: '4',
+    es: '4',
     ru: '4',
   },
   'settings.auto_fold_tabs_except_5': {
     en: '5',
+    es: '5',
     ru: '5',
   },
   'settings.auto_fold_tabs_except_none': {
     en: 'none',
+    es: 'ninguna',
     de: 'Unbegrenzt',
     fr: 'aucun',
     hu: 'nincs',
@@ -3870,6 +4237,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_exp_tabs': {
     en: 'Auto expand tab on activation',
+    es: 'Expandir automáticamente la pestaña al activarla',
     de: 'Tabs bei Aktivierung automatisch ausklappen',
     fr: 'Déplier automatiquement l’onglet lors de son activation',
     hu: 'A lap lenyitása aktiváláskor',
@@ -3881,6 +4249,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_exp_tabs_on_new': {
     en: 'Auto expand branch on creating a new child tab',
+    es: 'Expandir automáticamente la rama al crear una nueva pestaña hija',
     de: 'Zweig nach Erstellung eines untergeordneten Tabs automatisch ausklappen',
     fr: 'Déplier automatiquement la branche à la création d’un onglet enfant',
     hu: 'Az ág lenyitása új utódlap létrehozásakor',
@@ -3892,6 +4261,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.rm_child_tabs': {
     en: 'Close child tabs along with parent',
+    es: 'Cerrar las pestañas hijas junto con la padre',
     de: 'Untergeordnete Tabs zusammen mit übergeordneten schließen',
     fr: 'Fermer les onglets enfants en même temps que son parent',
     hu: 'Az utódlapok bezárása a szülővel együtt',
@@ -3903,6 +4273,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.rm_child_tabs_all': {
     en: 'all',
+    es: 'todas',
     de: 'Alle',
     fr: 'tous',
     hu: 'mindig',
@@ -3913,6 +4284,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.rm_child_tabs_folded': {
     en: 'folded',
+    es: 'doblegadas',
     de: 'Eingeklappte',
     fr: 'repliés',
     hu: 'becsukottak',
@@ -3924,6 +4296,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.rm_child_tabs_none': {
     en: 'none',
+    es: 'ninguna',
     de: 'Keine',
     fr: 'aucun',
     hu: 'nem',
@@ -3934,6 +4307,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_lvl_dots': {
     en: 'Show marks to indicate tabs sub-tree levels',
+    es: 'Mostrar marcas para indicar los niveles de subárbol de pestañas',
     de: 'Markierungen für die Ebenen der Tab-Unterbäume anzeigen',
     fr: 'Afficher des guides pour indiquer le niveau d’arborescense des onglets',
     hu: 'Az utódlapok szintjének kijelzése',
@@ -3945,6 +4319,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.discard_folded': {
     en: 'Unload folded tabs',
+    es: 'Descargar pestañas dobladas',
     de: 'Eingeklappte Tabs entladen',
     fr: 'Décharger les onglets repliés',
     hu: 'Az összecsukot lapok kisöprése',
@@ -3956,6 +4331,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.discard_folded_delay': {
     en: 'With delay',
+    es: 'Con retraso',
     de: 'Mit Verzögerung',
     fr: 'Avec un délai',
     hu: 'Késleltetéssel',
@@ -3967,6 +4343,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.discard_folded_delay_sec': {
     en: n => (n === 1 ? 'second' : 'seconds'),
+    es: n => (n === 1 ? 'segundo' : 'segundos'),
     de: n => (n === 1 ? 'Sekunde' : 'Sekunden'),
     fr: n => (n === 1 ? 'seconde' : 'secondes'),
     hu: 'másodperc',
@@ -3985,6 +4362,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.discard_folded_delay_min': {
     en: n => (n === 1 ? 'minute' : 'minutes'),
+    es: n => (n === 1 ? 'minuto' : 'minutos'),
     de: n => (n === 1 ? 'Minute' : 'Minuten'),
     fr: n => (n === 1 ? 'minute' : 'minutes'),
     hu: 'perc',
@@ -4003,6 +4381,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_tree_bookmarks': {
     en: 'Preserve tree on creating bookmarks',
+    es: 'Preservar el árbol al crear marcadores',
     de: 'Baumstruktur beim Erstellen von Lesezeichen erhalten',
     fr: 'Converser l’arboresence à la création de marque-pages',
     hu: 'Könyvjelzőzéskor a lapok faszerkezetének megőrzése',
@@ -4014,6 +4393,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tree_rm_outdent': {
     en: 'After closing parent tab, outdent',
+    es: 'Después de cerrar la pestaña padre, desindentar',
     de: 'Nach Schließen von übergeordnetem Tab ausrücken',
     fr: 'Après la fermeture d’un onglet parent, désindenter',
     hu: 'A szülőlap bezárásakor szintcsökkentés',
@@ -4025,6 +4405,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tree_rm_outdent_branch': {
     en: 'whole branch',
+    es: 'rama completa',
     de: 'Ganzen Zweig',
     fr: 'toute la branche',
     hu: 'a teljes ágra',
@@ -4036,6 +4417,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tree_rm_outdent_first_child': {
     en: 'first child',
+    es: 'primer hijo',
     de: 'Erstes Unterelement',
     fr: 'le premier enfant',
     hu: 'az első utódra',
@@ -4047,6 +4429,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_group_on_close': {
     en: 'Auto group child tabs after closing the parent tab',
+    es: 'Agrupar automáticamente las pestañas hijas después de cerrar la pestaña padre',
     de: 'Untergeordnete Tabs automatisch gruppieren, nachdem der übergeordnete Tab geschlossen wurde',
     fr: 'Grouper automatiquement les onglets enfant après la fermeture de leur parent',
     hu: 'Az utódlapok automatikus csoportosítása a szülőlap bezárásakor',
@@ -4058,6 +4441,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_group_on_close_0_lvl': {
     en: 'Only if the closed tab was on the root level',
+    es: 'Solo si la pestaña cerrada estaba en el nivel raíz',
     de: 'Nur wenn sich der geschlossene Tab auf der Stammebene befand',
     fr: 'Seulement si l’onglet fermé était à la racine de l’arborescence',
     hu: 'Csak ha a bezárt lap legfelső szintű volt',
@@ -4069,6 +4453,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_group_on_close_mouse_only': {
     en: 'Only if the tab was closed with the mouse',
+    es: 'Solo si la pestaña fue cerrada con el mouse',
     de: 'Nur wenn der Tab mit der Maus geschlossen wurde',
     fr: 'Seulement si l’onglet a été fermé à la souris',
     hu: 'Csak ha a lap egérrel lett bezárva',
@@ -4080,6 +4465,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.ignore_folded_parent': {
     en: 'Open a new tab one level down if the parent tab is folded',
+    es: 'Abrir una nueva pestaña un nivel más abajo si la pestaña padre está doblada',
     de: 'Neuen Tab eine Ebene tiefer öffnen, wenn der übergeordnete Tab eingeklappt ist',
     fr: 'Ouvrir le nouvel onglet un niveau plus bas si l’onglet parent est replié',
     hu: 'Az új lap egy szinttel lejjebb kerüljön, ha a szülőlap csukott',
@@ -4091,6 +4477,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.show_new_group_conf': {
     en: 'Show config popup when creating a group',
+    es: 'Mostrar ventana emergente de configuración al crear un grupo',
     de: 'Einstellungsdialog anzeigen, wenn eine Gruppe erstellt wird',
     fr: 'Afficher la popup de configuration lorsqu’un groupe est créé',
     hu: 'Beállítóablak megjelenítése csoportosításkor',
@@ -4102,6 +4489,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sort_groups_first': {
     en: 'Sort groups before other tabs',
+    es: 'Ordenar grupos antes que otras pestañas',
     de: 'Gruppen vor anderen Tabs sortieren',
     fr: 'Trier les groupes avant les autres onglets',
     hu: 'A csoportok elhelyezése a többi lap elé',
@@ -4115,6 +4503,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Tabs colorization
   'settings.colorize_tabs': {
     en: 'Colorize tabs',
+    es: 'Colorear pestañas',
     de: 'Tabs einfärben',
     fr: 'Coloriser les onglets',
     hu: 'Színes lapok',
@@ -4126,6 +4515,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.colorize_tabs_src': {
     en: 'Generate color from',
+    es: 'Generar color a partir de',
     de: 'Farbe ableiten von',
     fr: 'Générer la couleur depuis',
     hu: 'A színezés szempontja',
@@ -4137,6 +4527,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.colorize_tabs_src_domain': {
     en: 'domain',
+    es: 'dominio',
     de: 'Domäne',
     fr: 'le domaine',
     hu: 'tartomány',
@@ -4147,6 +4538,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.colorize_tabs_src_container': {
     en: 'container',
+    es: 'contenedor',
     de: 'Umgebung',
     fr: 'le conteneur',
     hu: 'konténer',
@@ -4157,6 +4549,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.colorize_branches': {
     en: 'Colorize branches',
+    es: 'Colorear ramas',
     de: 'Zweige einfärben',
     fr: 'Coloriser les branches',
     hu: 'Az ágak színezése',
@@ -4168,6 +4561,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.colorize_branches_src': {
     en: 'Generate color from',
+    es: 'Generar color a partir de',
     de: 'Farbe ableiten von',
     fr: 'Générer la couleur depuis',
     hu: 'A színezés szempontja',
@@ -4179,12 +4573,14 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.colorize_branches_src_url': {
     en: 'URL',
+    es: 'URL',
     fr: 'l’URL',
     ru: 'URL',
     zh_TW: '網址',
   },
   'settings.colorize_branches_src_domain': {
     en: 'domain',
+    es: 'dominio',
     de: 'Domäne',
     fr: 'le domaine',
     hu: 'tartomány',
@@ -4195,6 +4591,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.inherit_custom_color': {
     en: 'Inherit custom (manually set) color in the child tabs',
+    es: 'Heredar color personalizado (establecido manualmente) en las pestañas hijas',
     de: 'Manuell festgelegte Farbe an untergeordnete Tabs vererben',
     fr: 'Hériter les couleurs personalisées (définies manuellement) dans les onglets enfants',
     hu: 'Az utódlapok örököljék a kézzel beállított színt',
@@ -4208,6 +4605,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Tabs Preview
   'settings.tabs.preview': {
     en: 'Show tab preview on mouse hover',
+    es: 'Mostrar vista previa de la pestaña al pasar el mouse por encima',
     de: 'Tab-Vorschau beim Darüberfahren mit der Maus anzeigen',
     fr: 'Afficher un aperçu des onglets au survol de la souris',
     hu: 'Az egérmutató alatti lap előnézetének megjelenítése',
@@ -4219,6 +4617,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_mode': {
     en: 'Preview mode',
+    es: 'Modo de vista previa',
     de: 'Vorschaumodus',
     fr: 'Mode de d’affichage',
     hu: 'Előnézeti mód',
@@ -4230,6 +4629,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_mode_i': {
     en: 'popup in sidebar',
+    es: 'popup en barra lateral',
     de: 'Seitenleisten-Popup',
     fr: 'popup dans la barre latérale',
     hu: 'oldalsávos felugró',
@@ -4241,6 +4641,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_mode_p': {
     en: 'popup in page',
+    es: 'popup en página',
     de: 'Popup auf der Seite',
     fr: 'popup dans la page',
     hu: 'az oldalon felbukkanó ablakban',
@@ -4252,6 +4653,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_mode_n': {
     en: "don't show preview",
+    es: 'no mostrar vista previa',
     de: 'Vorschau nicht anzeigen',
     fr: 'ne pas afficher d’aperçu',
     hu: 'ne legyen előnézet',
@@ -4263,6 +4665,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_page_mode_fallback': {
     en: "Fallback mode (if it's impossible to use the main mode)",
+    es: 'Modo de respaldo (si no es posible usar el modo principal)',
     de: 'Rückfallmodus (falls die Nutzung des Hauptmodus nicht möglich ist)',
     fr: 'Option de repli (si c’est impossible d’utiliser le mode principal)',
     hu: 'Tartalékmód (ha nem lehet használni az alapértelmezett módot)',
@@ -4274,6 +4677,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_delay': {
     en: 'Delay before appearing (ms)',
+    es: 'Retraso antes de aparecer (ms)',
     de: 'Verzögerung vor dem Erscheinen (ms)',
     fr: 'Délai avant l’apparition (ms)',
     hu: 'A megjelenés késleltetése (ms)',
@@ -4285,6 +4689,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_inline_height': {
     en: 'Max preview height in sidebar (px, 0 = auto)',
+    es: 'Altura máxima de la vista previa en la barra lateral (px, 0 = automática)',
     de: 'Max. Vorschauhöhe in der Seitenleiste (px, 0 = auto)',
     fr: 'Hauteur max de l’aperçu dans la barre latérale (px, 0 = auto)',
     hu: 'Előnézet max. magassága az oldalsávban (px, 0 = auto)',
@@ -4296,6 +4701,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_popup_width': {
     en: 'Preview width in page (px)',
+    es: 'Ancho de la vista previa en la página (px)',
     de: 'Vorschaubreite auf der Seite (px)',
     fr: `Largeur de l'aperçu dans la page (px)`,
     hu: 'Előnézet szélessége az oldalon (px)',
@@ -4307,6 +4713,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_title': {
     en: 'Max number of title lines',
+    es: 'Número máximo de líneas del título',
     de: 'Maximale Anzahl von Titelzeilen',
     fr: 'Nombre de lignes maximum pour le titre',
     hu: 'A címsorok maximális száma',
@@ -4318,6 +4725,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_url': {
     en: 'Max number of URL lines',
+    es: 'Número máximo de líneas de la URL',
     de: 'Maximale Anzahl von URL-Zeilen',
     fr: 'Nombre de lignes maximim pour l’URL',
     hu: 'Az URL-sorok maximális száma',
@@ -4329,6 +4737,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_side': {
     en: 'Sidebar side (needed to correctly calculate position of the popup)',
+    es: 'Lado de la barra lateral (necesario para calcular correctamente la posición del popup)',
     de: 'Position der Seitenleiste (Wird benötigt, um die Position des Popups korrekt zu berechnen)',
     fr: 'Position de la barre latérale (requise pour calculer correctement la position de la popup)',
     hu: 'Az oldalsáv oldala (a felbukkanó ablakok elhelyezése miatt szükséges)',
@@ -4340,6 +4749,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_side_right': {
     en: 'left',
+    es: 'izquierda',
     de: 'Links',
     fr: 'gauche',
     hu: 'bal',
@@ -4351,6 +4761,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_side_left': {
     en: 'right',
+    es: 'derecha',
     de: 'Rechts',
     fr: 'droite',
     hu: 'jobb',
@@ -4362,6 +4773,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_follow_mouse': {
     en: 'Follow the mouse cursor',
+    es: 'Seguir el cursor del mouse',
     de: 'Mauszeiger folgen',
     fr: 'Suivre le pointeur de la souris',
     hu: 'Az egérkurzor követése',
@@ -4373,6 +4785,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_in_page_offset_y': {
     en: 'Popup vertical offset in page (px)',
+    es: 'Desplazamiento vertical del popup en la página (px)',
     de: 'Vertikaler Popup-Versatz in Seite (px)',
     fr: 'Décalage vertical de la popup dans la page (px)',
     hu: 'A felbukkanó ablak függőleges eltolása az oldalon (px)',
@@ -4384,6 +4797,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_in_page_offset_x': {
     en: 'Popup horizontal offset in page (px)',
+    es: 'Desplazamiento horizontal del popup en la página (px)',
     de: 'Horizontaler Popup-Versatz in Seite (px)',
     fr: 'Décalage horizontal de la popup dans la page (px)',
     hu: 'A felbukkanó ablak vízszintes eltolása az oldalon (px)',
@@ -4395,6 +4809,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs.preview_crop_right': {
     en: 'Crop preview from right side (px)',
+    es: 'Recortar vista previa desde el lado derecho (px)',
     de: 'Vorschau von rechts zuschneiden (px)',
     fr: 'Rogner l’aperçu depuis le côté droit (px)',
     hu: 'Az előnézet levágása jobbról (px)',
@@ -4408,6 +4823,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Native tabs
   'settings.hide_inactive_panel_tabs': {
     en: 'Hide native tabs of inactive panels',
+    es: 'Ocultar pestañas nativas de paneles inactivos',
     de: 'Native Tabs inaktiver Panels ausblenden',
     fr: 'Cacher les onglets natifs des panneaux inactifs',
     hu: 'Az inaktív panel natív lapjainak elrejtése',
@@ -4419,6 +4835,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.hide_folded_tabs': {
     en: 'Hide native tabs in folded branch',
+    es: 'Ocultar pestañas nativas en rama plegada',
     de: 'Native Tabs in eingeklappten Zweigen ausblenden',
     fr: 'Cacher les onglets natifs des branches repliées',
     hu: 'Az összecsukot ágak natív lapjainak elrejtése',
@@ -4430,6 +4847,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.hide_folded_parent': {
     en: 'Also hide the parent tab',
+    es: 'También ocultar la pestaña padre',
     de: 'Auch den übergeordneten Tab ausblenden',
     fr: 'Cacher aussi l’onglet parent',
     hu: 'A szülőlapot is rejtse el',
@@ -4441,6 +4859,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.hide_folded_parent_any': {
     en: 'any tab',
+    es: 'cualquier pestaña',
     de: 'Jeden Tab',
     fr: 'de tous les onglets',
     hu: 'bármely lap',
@@ -4452,6 +4871,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.hide_folded_parent_group': {
     en: 'group tab',
+    es: 'pestaña de grupo',
     de: 'Gruppen-Tab',
     fr: 'des groupe d’onglets',
     hu: 'csoportlap',
@@ -4463,6 +4883,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.hide_folded_parent_none': {
     en: 'off',
+    es: 'apagado',
     de: 'aus',
     fr: 'jamais',
     hu: 'nem',
@@ -4474,6 +4895,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.hide_unloaded_tabs': {
     en: 'Hide unloaded native tabs',
+    es: 'Ocultar pestañas nativas no cargadas',
     de: 'Nicht geladene native Tabs ausblenden',
     fr: 'Cacher les onglets natifs déchargés',
     hu: 'Elrejti a betöltetlen natív lapokat',
@@ -4485,6 +4907,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.native_highlight': {
     en: 'Highlight native tabs when selecting Sidebery tabs',
+    es: 'Resaltar pestañas nativas al seleccionar pestañas de Sidebery',
     de: 'Native Tabs bei der Auswahl von Tabs in Sidebery hervorheben',
     fr: "Mettre en surbrillance les onglets natifs lors de la sélection d'onglets dans Sidebery",
     hu: 'A natív lapok kiemelése a Sidebery lapjaival összhangban',
@@ -4496,6 +4919,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.native_highlight_note': {
     en: "This will also highlight the active tab, since Firefox doesn't allow you to highlight only inactive tabs",
+    es: 'Esto también resaltará la pestaña activa, ya que Firefox no permite resaltar solo pestañas inactivas',
     de: 'Dadurch wird auch der aktive Tab hervorgehoben, da Firefox es nicht zulässt, nur inaktive Tabs hervorzuheben',
     fr: 'L’onglet actif sera aussi marqué comme sélectionné, car Firefox n’autorise pas de sélectionner uniquement des onglets inactifs',
     hu: 'Az aktív lap is ki lesz emelve, mert a Firefox nem teszi lehetővé kizárólag inaktív lapok kiemelését',
@@ -4509,6 +4933,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Bookmarks
   'settings.bookmarks_title': {
     en: 'Bookmarks',
+    es: 'Marcadores',
     de: 'Lesezeichen',
     fr: 'Marque-pages',
     hu: 'Könyvjelzők',
@@ -4520,6 +4945,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.load_bookmarks_on_demand': {
     en: 'Load bookmarks on demand',
+    es: 'Cargar marcadores a petición',
     de: 'Lesezeichen bei Bedarf laden',
     fr: 'Charger les marques-pages à la demande',
     hu: 'A könyvjelzők azonnali betöltése',
@@ -4531,6 +4957,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.warn_on_multi_bookmark_delete': {
     en: 'Warn on trying delete multiple bookmarks',
+    es: 'Advertir al intentar eliminar varios marcadores',
     de: 'Beim Löschen mehrerer Lesezeichen warnen',
     fr: 'Demander confirmation avant de fermer de plusieurs onglets',
     hu: 'Figyelmeztetés több könyvjelző egyidejű törlésekor',
@@ -4542,6 +4969,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.warn_on_multi_bookmark_delete_any': {
     en: 'any',
+    es: 'cualquier',
     de: 'Immer',
     fr: 'tous',
     hu: 'bármely',
@@ -4553,6 +4981,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.warn_on_multi_bookmark_delete_collapsed': {
     en: 'collapsed',
+    es: 'colapsados',
     de: 'Eingeklappte',
     fr: 'repliés',
     hu: 'becsukott',
@@ -4564,6 +4993,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.warn_on_multi_bookmark_delete_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nie',
     fr: 'aucun',
     hu: 'nem',
@@ -4575,6 +5005,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.ask_new_bookmark_place': {
     en: 'Ask where to store bookmarks',
+    es: 'Preguntar dónde almacenar los marcadores',
     de: 'Nachfragen, wo Lesezeichen gespeichert werden sollen',
     fr: 'Demander où sauvegarder les marque-pages',
     hu: 'Rákérdezés a könyvjelző helyére',
@@ -4586,6 +5017,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.bookmarks_rm_undo_note': {
     en: 'Show undo notification after deleting bookmarks',
+    es: 'Mostrar notificación de deshacer después de eliminar marcadores',
     de: '"Rückgängig"-Meldung nach dem Löschen von Lesezeichen anzeigen',
     fr: 'Afficher une notification pour annuler la suppression de plusieurs marque-pages',
     hu: 'Visszavonási értesítés a könyvjelzők törlése után',
@@ -4597,6 +5029,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_close_bookmarks': {
     en: 'Auto-close folders',
+    es: 'Cerrar automáticamente carpetas',
     de: 'Ordner automatisch schließen',
     fr: 'Fermer automatiquement les dossiers',
     hu: 'Mappák automatikus becsukása',
@@ -4608,6 +5041,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_rm_other': {
     en: 'Auto-delete on opening bookmarks from the "Other Bookmarks" folder',
+    es: 'Eliminar automáticamente al abrir marcadores desde la carpeta "Otros Marcadores"',
     de: 'Lesezeichen aus dem Ordner "Weitere Lesezeichen" beim Öffnen automatisch löschen',
     fr: 'Supprimer automatiquement à l’ouverture de marque-pages du dossier “Autres marque-pages”',
     hu: 'Az „Egyéb könyvjelzők” mappából megnyitott könyvjelző automatikus törlése',
@@ -4619,6 +5053,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.show_bookmark_len': {
     en: 'Show folder size',
+    es: 'Mostrar tamaño de la carpeta',
     de: 'Ordnergröße anzeigen',
     fr: 'Afficher la taille des dossiers',
     hu: 'A mappa méretének kijelzése',
@@ -4630,6 +5065,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.highlight_open_bookmarks': {
     en: 'Mark open bookmarks',
+    es: 'Marcar marcadores abiertos',
     de: 'Geöffnete Lesezeichen kennzeichnen',
     fr: 'Indiquer les marque-pages ouverts',
     hu: 'A megnyitott könyvjelzők megjelölése',
@@ -4641,6 +5077,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.activate_open_bookmark_tab': {
     en: 'Go to open tab instead of opening new one',
+    es: 'Ir a la pestaña abierta en lugar de abrir una nueva',
     de: 'Zu geöffnetem Tab wechseln, statt einen neuen zu öffnen',
     fr: 'Aller à l’onglet ouvert au lieu d’en ouvrir un nouveau',
     hu: 'A megnyitott lapra ugrás új lap nyitása helyett',
@@ -4652,6 +5089,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.pin_opened_bookmarks_folder': {
     en: 'Always show open folders when scrolling',
+    es: 'Mostrar siempre carpetas abiertas al desplazarse',
     de: 'Geöffnete Ordner beim Scrollen sichtbar halten',
     fr: 'Toujours afficher le dossier ouvert pendant le scroll',
     hu: 'Görgetéskor mindig látszódjanak a nyitott mappák',
@@ -4663,6 +5101,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.old_bookmarks_after_save': {
     en: 'What to do with old bookmarks after saving tabs panel',
+    es: 'Qué hacer con los marcadores antiguos después de guardar el panel de pestañas',
     de: 'Wie mit alten Lesezeichen nach Speicherung des Tab-Panels als Lesezeichen verfahren',
     fr: 'Que faire des anciens marque-pages après avoir sauvegardé un panneau d’onglet',
     hu: 'A lappanelok mentése után a régi könyvjelzőkre alkalmazandó művelet',
@@ -4674,6 +5113,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.old_bookmarks_after_save_ask': {
     en: 'ask',
+    es: 'preguntar',
     de: 'Nachfragen',
     fr: 'demander',
     hu: 'kérdés',
@@ -4685,6 +5125,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.old_bookmarks_after_save_del': {
     en: 'delete',
+    es: 'eliminar',
     de: 'Löschen',
     fr: 'les supprimer',
     hu: 'törlés',
@@ -4696,6 +5137,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.old_bookmarks_after_save_keep': {
     en: 'keep',
+    es: 'mantener',
     de: 'Behalten',
     fr: 'les garder',
     hu: 'megtartás',
@@ -4706,6 +5148,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.fetch_bookmarks_favs': {
     en: 'Fetch favicons',
+    es: 'Obtener favicon',
     de: 'Favicons herunterladen',
     fr: 'Récupérer les favicons',
     hu: 'Webhelyikonok letöltése',
@@ -4717,6 +5160,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.fetch_bookmarks_favs_stop': {
     en: 'Stop fetching',
+    es: 'Detener obtención',
     de: 'Herunterladen stoppen',
     fr: 'Arrêter la récupération',
     hu: 'A letöltés leállítása',
@@ -4728,6 +5172,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.fetch_bookmarks_favs_done': {
     en: 'done',
+    es: 'hecho',
     de: 'Fertig',
     fr: 'effectués',
     hu: 'kész',
@@ -4738,6 +5183,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.fetch_bookmarks_favs_errors': {
     en: 'errors',
+    es: 'errores',
     de: 'Fehler',
     fr: 'erreurs',
     hu: 'hiba',
@@ -4751,6 +5197,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - History
   'settings.history_title': {
     en: 'History',
+    es: 'Historial',
     de: 'Chronik',
     fr: 'Historique',
     hu: 'Előzmények',
@@ -4762,6 +5209,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.load_history_on_demand': {
     en: 'Initialize history service on demand',
+    es: 'Inicializar el servicio de historial a petición',
     de: 'Chronik-Dienst bei Bedarf initialisieren',
     fr: 'Démarrer le service d’historique à la demande',
     hu: 'Az előzmények azonnali betöltése',
@@ -4775,6 +5223,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Appearance
   'settings.appearance_title': {
     en: 'Appearance',
+    es: 'Apariencia',
     de: 'Erscheinungsbild',
     fr: 'Apparence',
     hu: 'Megjelenés',
@@ -4786,6 +5235,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.font_size': {
     en: 'Font size',
+    es: 'Tamaño de fuente',
     de: 'Schriftgröße',
     fr: 'Taille de la police',
     hu: 'Betűméret',
@@ -4797,34 +5247,42 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.font_size_xxs': {
     en: 'XXS',
+    es: 'XXS',
     ru: 'XXS',
   },
   'settings.font_size_xs': {
     en: 'XS',
+    es: 'XS',
     ru: 'XS',
   },
   'settings.font_size_s': {
     en: 'S',
+    es: 'S',
     ru: 'S',
   },
   'settings.font_size_m': {
     en: 'M',
+    es: 'M',
     ru: 'M',
   },
   'settings.font_size_l': {
     en: 'L',
+    es: 'L',
     ru: 'L',
   },
   'settings.font_size_xl': {
     en: 'XL',
+    es: 'XL',
     ru: 'XL',
   },
   'settings.font_size_xxl': {
     en: 'XXL',
+    es: 'XXL',
     ru: 'XXL',
   },
   'settings.font_family': {
     en: 'Default font-family',
+    es: 'Familia de fuentes predeterminada',
     de: 'Standard-Schriftart',
     fr: 'Police par défaut',
     hu: 'Alapértelmezett font-family',
@@ -4836,6 +5294,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.animations': {
     en: 'Animations',
+    es: 'Animaciones',
     de: 'Animationen',
     fr: 'Animations',
     hu: 'Animáció',
@@ -4847,6 +5306,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.animation_speed': {
     en: 'Animations speed',
+    es: 'Velocidad de animaciones',
     de: 'Animationsgeschwindigkeit',
     fr: 'Vitesse des animations',
     hu: 'Az animáció sebessége',
@@ -4858,6 +5318,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.animation_speed_fast': {
     en: 'fast',
+    es: 'rápida',
     de: 'Schnell',
     fr: 'rapide',
     hu: 'gyors',
@@ -4868,6 +5329,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.animation_speed_norm': {
     en: 'normal',
+    es: 'normal',
     de: 'Normal',
     fr: 'normale',
     hu: 'közepes',
@@ -4878,6 +5340,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.animation_speed_slow': {
     en: 'slow',
+    es: 'lento',
     de: 'Langsam',
     fr: 'lente',
     hu: 'lassú',
@@ -4888,6 +5351,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.theme': {
     en: 'Theme',
+    es: 'Tema',
     de: 'Design',
     fr: 'Thème',
     hu: 'Téma',
@@ -4899,6 +5363,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.theme_proton': {
     en: 'proton',
+    es: 'proton',
     de: 'Proton',
     fr: 'proton',
     ru: 'протон',
@@ -4908,6 +5373,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.theme_plain': {
     en: 'plain',
+    es: 'plano',
     de: 'Schlicht',
     fr: 'sobre',
     hu: 'egyszerű',
@@ -4918,6 +5384,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.density': {
     en: 'Density',
+    es: 'Densidad',
     de: 'Dichte',
     fr: 'Densité',
     hu: 'Térköz',
@@ -4928,6 +5395,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.density_compact': {
     en: 'compact',
+    es: 'compacta',
     de: 'Kompakt',
     fr: 'compacte',
     hu: 'zárt',
@@ -4939,6 +5407,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.density_default': {
     en: 'default',
+    es: 'predeterminada',
     de: 'Standard',
     fr: 'normale',
     hu: 'alapértelmezett',
@@ -4950,6 +5419,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.density_loose': {
     en: 'relaxed',
+    es: 'relajada',
     de: 'Locker',
     fr: 'aérée',
     hu: 'szellős',
@@ -4961,6 +5431,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.switch_color_scheme': {
     en: 'Color scheme',
+    es: 'Esquema de colores',
     de: 'Farbschema',
     fr: 'Schéma de couleur',
     hu: 'Színséma',
@@ -4971,6 +5442,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.color_scheme_dark': {
     en: 'dark',
+    es: 'oscuro',
     de: 'Dunkel',
     fr: 'sombre',
     hu: 'sötét',
@@ -4981,6 +5453,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.color_scheme_light': {
     en: 'light',
+    es: 'claro',
     de: 'Hell',
     fr: 'clair',
     hu: 'világos',
@@ -4991,6 +5464,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.color_scheme_sys': {
     en: 'auto: dark/light',
+    es: 'automático: oscuro/claro',
     de: 'Auto: dunkel/hell',
     fr: 'auto: sombre/clair',
     hu: 'automatikus: sötét/világos',
@@ -5002,6 +5476,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.color_scheme_ff': {
     en: 'firefox',
+    es: 'firefox',
     de: 'Firefox',
     fr: 'Firefox',
     hu: 'Firefox',
@@ -5012,6 +5487,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.appearance_notes_title': {
     en: 'Notes:',
+    es: 'Notas:',
     de: 'Hinweis:',
     fr: 'Notes:',
     hu: 'Megjegyzés:',
@@ -5023,6 +5499,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.appearance_notes': {
     en: '- To apply theme color to Sidebery buttons in browser interface set "svg.context-properties.content.enabled" to "true" in about:config page.',
+    es: '- Para aplicar el color del tema a los botones de Sidebery en la interfaz del navegador, establece "svg.context-properties.content.enabled" a "true" en la página about:config.',
     de: '- Um die Theme-Farbe auf Sidebery-Schaltflächen in der Browseroberfläche anzuwenden, setzen Sie "svg.context-properties.content.enabled" auf "true" auf der Seite "about:config".',
     fr: '– Pour appliquer le thème de couleurs aux boutons de Sidebery dans l’interface du navigateur, définissez “svg.context-properties.content.enabled” à “true” dans la page “about:config”',
     hu: 'A gombokra vonatkozó témaszínek alkalmazásához a böngésző about:config lapján az „svg.context-properties.content.enabled” beállításnak „true” értéket kell adni.',
@@ -5036,6 +5513,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.edit_styles': {
     en: 'Edit styles',
+    es: 'Editar estilos',
     de: 'Stile anpassen',
     fr: 'Modifier les styles',
     hu: 'Stílusszerkesztő',
@@ -5049,6 +5527,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Mouse
   'settings.mouse_title': {
     en: 'Mouse',
+    es: 'Mouse',
     de: 'Maus',
     fr: 'Souris',
     hu: 'Egér',
@@ -5060,6 +5539,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.h_scroll_action': {
     en: 'Use horizontal scroll to',
+    es: 'Usar desplazamiento horizontal para',
     de: 'Aktion beim horizontalen Scrollen',
     fr: 'Scroller horizontalement pour',
     hu: 'A vízszintes görgetés művelete',
@@ -5071,6 +5551,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.h_scroll_action_switch_panels': {
     en: 'switch panels',
+    es: 'cambiar paneles',
     de: 'Panel wechseln',
     fr: 'basculer entre les panneaux',
     hu: 'panelváltás',
@@ -5082,6 +5563,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.h_scroll_action_switch_act_tabs': {
     en: 'switch recently active tabs',
+    es: 'cambiar pestañas recientemente activas',
     de: 'Zuletzt aktive Tabs wechseln',
     fr: 'basculer entre les onglets actifs',
     hu: 'váltás a nemrég aktív lapok között',
@@ -5093,6 +5575,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.h_scroll_action_none': {
     en: 'do nothing',
+    es: 'no hacer nada',
     de: 'Nichts',
     fr: 'rien',
     hu: 'semmi',
@@ -5104,6 +5587,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.one_panel_switch_per_scroll': {
     en: 'Limit to one panel switch per scroll',
+    es: 'Limitar a un cambio de panel por desplazamiento',
     de: 'Nur ein Panel pro Scroll-Bewegung wechseln',
     fr: 'Limiter à un basculement de panneau par scroll',
     hu: 'Csak egy panelváltás görgetésenként',
@@ -5115,6 +5599,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs': {
     en: 'Switch tabs using vertical scroll',
+    es: 'Cambiar pestañas usando desplazamiento vertical',
     de: 'Tabs durch vertikales Scrollen wechseln',
     fr: 'Basculer d’onglet en scrollant verticalement',
     hu: 'Lapváltás egérgörgővel',
@@ -5126,6 +5611,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_panel': {
     en: 'in panel',
+    es: 'en el panel',
     de: 'Im Panel',
     fr: 'dans le panneau',
     hu: 'a panelon',
@@ -5136,6 +5622,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_global': {
     en: 'globally',
+    es: 'globalmente',
     de: 'Global',
     fr: 'entre tous les onglets',
     hu: 'mindenütt',
@@ -5147,6 +5634,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_psp': {
     en: 'preselect in panel',
+    es: 'preseleccionar en el panel',
     de: 'Vorauswahl im Panel',
     fr: 'présélectionner dans le panneau',
     hu: 'kijelöltek a panelon',
@@ -5158,6 +5646,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_psg': {
     en: 'preselect globally',
+    es: 'preseleccionar globalmente',
     de: 'Global vorauswählen',
     fr: 'présélectionner parmi tous les onglets',
     hu: 'kijelöltek mindenütt',
@@ -5169,6 +5658,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nie',
     fr: 'jamais',
     hu: 'nem',
@@ -5179,6 +5669,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_preselect_note': {
     en: 'Select tab using vertical scroll and activate it after mouse leave',
+    es: 'Seleccionar pestaña usando desplazamiento vertical y activarla después de que el mouse salga',
     de: 'Tab durch vertikales Scrollen auswählen und aktivieren, sobald der Mauszeiger die Seitenleiste verlässt',
     fr: 'Sélectionner un onglet avec le scroll vertical et l’activer quand la souris sort du panneau',
     hu: 'A lap kijelölése az egérgörgővel, majd a lap aktiválása, miután az egérmutató elhagyta',
@@ -5190,12 +5681,14 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_glob_pin_isolate': {
     en: 'Isolate globally pinned tabs',
+    es: 'Isolar pestañas fijadas globalmente',
     de: 'Global angeheftete Tabs isolieren',
     fr: 'Isoler les onglets épinglés globalement',
     ru: 'Изолировать глобально закрепленные вкладки',
   },
   'settings.scroll_through_visible_tabs': {
     en: 'Skip folded tabs',
+    es: 'Omitir pestañas colapsadas',
     de: 'Eingeklappte Tabs überspringen',
     fr: 'Ignorer les onglets repliés',
     hu: 'A becsukott lapok kihagyása',
@@ -5207,6 +5700,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_skip_discarded': {
     en: 'Skip unloaded tabs',
+    es: 'Omitir pestañas descargadas',
     de: 'Entladene Tabs überspringen',
     fr: 'Ignorer les onglets déchargés',
     hu: 'A kisöpört lapok kihagyása',
@@ -5218,6 +5712,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_except_overflow': {
     en: 'Unless panel is overflowing',
+    es: 'A menos que el panel esté desbordado',
     de: 'Außer, wenn Panel überläuft',
     fr: 'Sauf si le panneau a une barre de scroll',
     hu: 'Csak a panel túlcsordulásáig',
@@ -5229,6 +5724,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_cyclic': {
     en: 'Cyclically',
+    es: 'Cíclica',
     de: 'Zyklisch',
     fr: 'De façon cyclique',
     hu: 'Ciklikusan',
@@ -5240,6 +5736,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_scroll_area': {
     en: 'Scroll area width (px)',
+    es: 'Ancho del área de desplazamiento (px)',
     de: 'Größe des Scroll-Bereiches (px)',
     fr: 'Largeur de la zone de scroll (px)',
     hu: 'A gördítési terület szélessége (px)',
@@ -5251,6 +5748,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.scroll_through_tabs_scroll_area_note': {
     en: 'Positive - at the right, negative - at the left side of the panel',
+    es: 'Positivo - a la derecha, negativo - a la izquierda del panel',
     de: 'Positiv - rechte Seite, Negativ - linke Seite des Panels',
     fr: 'Positive: à droite ou négative: à gauche du panneau',
     hu: 'Pozitív: a panel jobb; negatív: a panel bal oldalán',
@@ -5262,6 +5760,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_menu_multi_sel': {
     en: 'Automatically open context menu on right-button multi-selection',
+    es: 'Abrir automáticamente el menú contextual en selección múltiple con el botón derecho',
     de: 'Nach Mehrfachauswahl mit rechter Maustaste Kontextmenü automatisch öffnen',
     fr: 'Ouvrir le menu contextuel automatiquement après une sélection multiple au clic droit',
     hu: 'Jobb gombos többes kijelöléskor a környezeti menü automatikus megnyitása',
@@ -5273,6 +5772,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.auto_menu_multi_sel_note': {
     en: 'Only for non-native context menu',
+    es: 'Solo para el menú contextual no nativo',
     de: 'Wird nur bei Verwendung des nicht-nativen Kontextmenüs unterstützt',
     fr: 'Seulement pour le menu contextuel non natif',
     hu: 'Csak a nem natív környezeti menü esetén',
@@ -5284,6 +5784,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.long_click_delay': {
     en: 'Long click delay (ms)',
+    es: 'Retraso de clic largo (ms)',
     de: 'Dauer für langen Klick (ms)',
     fr: 'Durée du clic long (ms)',
     hu: 'A hosszú kattintás ideje (ms)',
@@ -5295,6 +5796,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.wheel_threshold': {
     en: 'Set threshold for switching between panels and tabs by scrolling',
+    es: 'Establecer umbral para cambiar entre paneles y pestañas al desplazar',
     de: 'Grenzwert für Wechsel zwischen Panels und Tabs durch Scrollen',
     fr: 'Définir un seuil de scroll avant de basculer entre les panneaux et onglets',
     hu: 'Az egérgörgős lap- és panelváltás küszöbszintje',
@@ -5306,6 +5808,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.wheel_threshold_y': {
     en: 'Vertical scrolling (px)',
+    es: 'Desplazamiento vertical (px)',
     de: 'Vertikales Scrollen (px)',
     fr: 'Scroll vertical (px)',
     hu: 'Függőleges görgetés (px)',
@@ -5317,6 +5820,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.wheel_accumulation_y': {
     en: 'Vertical scroll accumulation',
+    es: 'Acumulación de desplazamiento vertical',
     de: 'Vertikale Scroll-Akkumulation',
     fr: 'Cumul du scroll vertical',
     hu: 'A függőleges egérgörgetés halmozása',
@@ -5328,6 +5832,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.wheel_threshold_x': {
     en: 'Horizontal scrolling (px)',
+    es: 'Desplazamiento horizontal (px)',
     de: 'Horizontales Scrollen (px)',
     fr: 'Scroll horizontal (px)',
     hu: 'Vízszintes görgetés (px)',
@@ -5339,6 +5844,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.wheel_accumulation_x': {
     en: 'Horizontal scroll accumulation',
+    es: 'Acumulación de desplazamiento horizontal',
     de: 'Horizontale Scroll-Akkumulation',
     fr: 'Cumul du scroll horizontal',
     hu: 'A vízszintes egérgörgetés halmozása',
@@ -5352,6 +5858,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // Navigation bar actions
   'settings.nav_act_tabs_panel_left_click': {
     en: 'Left click on active tabs panel',
+    es: 'Clic izquierdo en el panel de pestañas activas',
     de: 'Linksklick auf aktives Tab-Panel',
     fr: 'Clic gauche sur un panneau d’onglets actif',
     hu: 'Bal kattintás az aktív lappanelon',
@@ -5363,6 +5870,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_act_tabs_panel_left_click_scroll': {
     en: 'scroll to start/end',
+    es: 'desplazarse al inicio/final',
     de: 'Zum Anfang/Ende scrollen',
     fr: 'scroller tout en haut/tout en bas',
     hu: 'gördítés az elejére/végére',
@@ -5374,6 +5882,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_act_tabs_panel_left_click_new_tab': {
     en: 'create tab',
+    es: 'crear pestaña',
     de: 'Tab erstellen',
     fr: 'créer un onglet',
     hu: 'új lap nyitása',
@@ -5385,6 +5894,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_act_tabs_panel_left_click_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nichts',
     fr: 'rien',
     hu: 'semmi',
@@ -5396,6 +5906,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_act_bookmarks_panel_left_click': {
     en: 'Left click on active bookmarks panel',
+    es: 'Clic izquierdo en el panel de marcadores activo',
     de: 'Linksklick auf aktives Lesezeichen-Panel',
     fr: 'Clic gauche sur un panneau de marque-pages actif',
     hu: 'Bal kattintás az aktív könyvjelzőpanelon',
@@ -5407,6 +5918,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_act_bookmarks_panel_left_click_scroll': {
     en: 'scroll to start/end',
+    es: 'desplazarse al inicio/final',
     de: 'Zum Anfang/Ende scrollen',
     fr: 'scroller tout en haut/tout en bas',
     hu: 'gördítés az elejére/végére',
@@ -5418,6 +5930,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_act_bookmarks_panel_left_click_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nichts',
     fr: 'rien',
     hu: 'semmi',
@@ -5429,6 +5942,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click': {
     en: 'Middle click on tabs panel',
+    es: 'Clic medio en el panel de pestañas',
     de: 'Mittelklick auf Tab-Panel',
     fr: 'Clic du milieu sur un panneau d’onglet',
     hu: 'Középső kattintás egy lappanelon',
@@ -5440,6 +5954,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_rm_act_tab': {
     en: 'close active tab',
+    es: 'cerrar pestaña activa',
     de: 'Aktiven Tab schließen',
     fr: 'fermer l’onglet actif',
     hu: 'az aktív lap bezárása',
@@ -5451,6 +5966,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_rm_all': {
     en: 'close tabs',
+    es: 'cerrar pestañas',
     de: 'Tabs schließen',
     fr: 'fermer les onglets',
     hu: 'a lapok bezárása',
@@ -5462,6 +5978,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_rm_rmp': {
     en: 'close tabs and remove panel',
+    es: 'cerrar pestañas y eliminar panel',
     de: 'Tabs schließen und Panel entfernen',
     fr: 'fermer les onglets et supprimer le panneau',
     hu: 'a lapok bezárása és a panel törlése',
@@ -5473,6 +5990,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_discard': {
     en: 'unload tabs',
+    es: 'descargar pestañas',
     de: 'Tabs entladen',
     fr: 'décharger les onglets',
     hu: 'a lapok kisöprése',
@@ -5484,6 +6002,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_hide': {
     en: 'hide panel',
+    es: 'ocultar panel',
     de: 'Panel ausblenden',
     fr: 'cacher le panneau',
     hu: 'a panel elrejtése',
@@ -5495,6 +6014,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_bookmark': {
     en: 'save panel to bookmarks',
+    es: 'guardar panel en marcadores',
     de: 'Panel in Lesezeichen speichern',
     fr: 'sauvegarder le panneau dans les marque-pages',
     hu: 'a panel könyvjelzőzése',
@@ -5506,6 +6026,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_bkm_rmp': {
     en: 'save to bookmarks and remove panel',
+    es: 'guardar en marcadores y eliminar panel',
     de: 'In Lesezeichen speichern und Panel entfernen',
     fr: 'sauvegarder dans les marque-pages et supprimer le panneau',
     hu: 'a panel könyvjelzőzése és törlése',
@@ -5517,6 +6038,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_convert': {
     en: 'convert to bookmarks',
+    es: 'convertir a marcadores',
     de: 'In Lesezeichen umwandeln',
     fr: 'convertir en marque-pages',
     hu: 'átalakítás könyvjelzőkké',
@@ -5528,6 +6050,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_conv_hide': {
     en: 'convert to bookmarks panel and hide',
+    es: 'convertir a panel de marcadores y ocultar',
     de: 'In Lesezeichen-Panel umwandeln und ausblenden',
     fr: 'convertir en panneau de marque-pages et le cacher',
     hu: 'átalakítás könyvjelzőpanellá és elrejtés',
@@ -5539,6 +6062,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_tabs_panel_mid_click_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nichts',
     fr: 'rien',
     hu: 'semmi',
@@ -5550,6 +6074,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_bookmarks_panel_mid_click': {
     en: 'Middle click on bookmarks panel',
+    es: 'Clic medio en el panel de marcadores',
     de: 'Mittelklick auf Lesezeichen-Panel',
     fr: 'Clic du milieu sur un panneau de marque-pages',
     hu: 'Középső kattintás egy könyvjelzőpanelon',
@@ -5561,6 +6086,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_bookmarks_panel_mid_click_convert': {
     en: 'convert to tabs',
+    es: 'convertir a pestañas',
     de: 'In Tabs umwandeln',
     fr: 'convertir en onglets',
     hu: 'átalakítás lapokká',
@@ -5572,6 +6098,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_bookmarks_panel_mid_click_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nichts',
     fr: 'rien',
     hu: 'semmi',
@@ -5583,6 +6110,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.nav_switch_panels_wheel': {
     en: 'Switch panels using vertical scroll over navigation bar',
+    es: 'Cambiar paneles utilizando la rueda de desplazamiento sobre la barra de navegación',
     de: 'Panels durch vertikales Scrollen über der Navigationsleiste wechseln',
     fr: 'Basculer entre les panneaux en scrollant verticalement sur la barre de navigation',
     hu: 'Egérgörgős panelváltás a vezérlősávon',
@@ -5596,6 +6124,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // Tab actions
   'settings.tab_double_click': {
     en: 'Double click on tab',
+    es: 'Doble clic en la pestaña',
     de: 'Doppelklick auf Tab',
     fr: 'Double-clic sur un onglet',
     hu: 'Dupla kattintás a lapon',
@@ -5607,6 +6136,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_second_click_act_prev': {
     en: 'Activate previously active tab when clicking on the active tab (Tab flip)',
+    es: 'Activar la pestaña anteriormente activa al hacer clic en la pestaña activa (Volteo de pestañas)',
     de: 'Beim Klick auf den aktiven Tab zum zuvor aktiven Tab wechseln',
     fr: 'Cliquer sur l’onglet actif active l’onglet précédemment actif (Onglet revers)',
     hu: 'Az aktív lapra kattintás aktiválja az előzőleg aktív lapot (lapváltogatás)',
@@ -5618,6 +6148,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_second_click_act_prev_panel_only': {
     en: 'Only in the active panel',
+    es: 'Solo en el panel activo',
     de: 'Nur im aktiven Panel',
     fr: 'Seulement sur le panneau actif',
     hu: 'Csak az aktív panelon',
@@ -5629,6 +6160,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_second_click_act_prev_no_unload': {
     en: 'Skip unloaded tabs',
+    es: 'Omitir pestañas descargadas',
     de: 'Entladene Tabs überspringen',
     fr: 'Ignorer les onglets déchargés',
     hu: 'A kisöpört lapok kihagyása',
@@ -5640,6 +6172,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.activate_on_mouseup': {
     en: 'Activate tab on mouse button release',
+    es: 'Activar la pestaña al liberar el botón del mouse',
     de: 'Tab beim Loslassen der Maustaste aktivieren',
     fr: 'Activer l’onglet lors du relâchement du bouton de la souris',
     hu: 'A lap aktiválása az egérgomb felengedésekor',
@@ -5651,6 +6184,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_close_on_mouse_up': {
     en: 'Trigger the close button action on mouse button release',
+    es: 'Desencadenar la acción del botón de cierre al liberar el botón del mouse',
     de: 'Die Schließfunktion beim Loslassen der Maustaste auslösen',
     fr: "Lancer l'action du bouton de fermeture lorsque le bouton de la souris est relâché",
     hu: 'A bezárás gomb műveletének elindítása az egérgomb elengedésekor',
@@ -5662,6 +6196,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.shift_selection_from_active': {
     en: 'Start shift+click selection from the active tab',
+    es: 'Iniciar la selección con shift+click desde la pestaña activa',
     de: 'Umschalt+Klick-Auswahl beim aktiven Tab beginnen',
     fr: 'Démarrer la sélection maj+clic depuis l’onglet actif',
     hu: 'A Shift+kattintás típusú kijelölés indítása az aktív laptól',
@@ -5673,6 +6208,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.ctrl_selection_include_active': {
     en: 'Make initial ctrl+click selection include the active tab',
+    es: 'Hacer que la selección inicial con ctrl+click incluya la pestaña activa',
     de: 'Erste Strg+Klick-Auswahl schließt den aktiven Tab ein',
     fr: 'Faire que la sélection ctrl+clic initiale inclue l’onglet actif',
     hu: 'A kezdeti ctrl+kattintás kijelölése tartalmazza az aktív lapot',
@@ -5684,6 +6220,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_long_left_click': {
     en: 'Long left click on tab',
+    es: 'Clic largo en la pestaña',
     de: 'Langer Linksklick auf Tab',
     fr: 'Clic gauche long sur un onglet',
     hu: 'Hosszú bal kattintás a lapon',
@@ -5695,6 +6232,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_long_right_click': {
     en: 'Long right click on tab',
+    es: 'Clic largo con el botón derecho en la pestaña',
     de: 'Langer Rechtsklick auf Tab',
     fr: 'Clic droit long sur un onglet',
     hu: 'Hosszú jobb kattintás a lapon',
@@ -5706,6 +6244,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_middle_click': {
     en: 'Middle click on tab',
+    es: 'Clic medio en la pestaña',
     de: 'Mittelklick auf Tab',
     fr: 'Clic milieu sur un onglet',
     hu: 'Középső kattintás a lapon',
@@ -5717,6 +6256,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_middle_click_ctrl': {
     en: 'With Ctrl key pressed',
+    es: 'Con la tecla Ctrl presionada',
     de: 'Mit gedrückter Strg-Taste',
     fr: 'Avec la touche Ctrl enfoncée',
     hu: 'Nyomva tartott Ctrl billentyűvel',
@@ -5728,6 +6268,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_middle_click_shift': {
     en: 'With Shift key pressed',
+    es: 'Con la tecla Shift presionada',
     de: 'Mit gedrückter Umschalttaste',
     fr: 'Avec la touche Maj enfoncée',
     hu: 'Nyomva tartott Shift billentyűvel',
@@ -5739,6 +6280,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_pinned_middle_click': {
     en: 'If tab is pinned',
+    es: 'Si la pestaña está fijada',
     de: 'Bei angehefteten Tabs',
     fr: 'Si l’onglet est épinglé',
     hu: 'Ha egy lap rögzítve van',
@@ -5750,6 +6292,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.multiple_middle_close': {
     en: 'Use multi-selection when closing tabs with middle-click',
+    es: 'Usar selección múltiple al cerrar pestañas con clic medio',
     de: 'Mehrfachauswahl beim Schließen von Tabs per Mittelklick verwenden',
     fr: 'Utiliser la sélection multiple pour fermer plusieurs onglets avec le clic milieu',
     hu: 'A többes kijelölés figyelembe vétele a lapok középső gombos bezárásakor',
@@ -5761,6 +6304,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.multiple_middle_close_note': {
     en: 'Selected tabs will be closed on releasing the button',
+    es: 'Las pestañas seleccionadas se cerrarán al soltar el botón',
     de: 'Ausgewählte Tabs werden beim Loslassen der Taste geschlossen',
     fr: 'Les onglets sélectionnés seront fermés lors du relâchement du bouton',
     hu: 'A kijelölt lapok a gomb felengedésekor be lesznek zárva',
@@ -5772,6 +6316,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_close_middle_click': {
     en: 'Middle click on close tab button',
+    es: 'Clic medio en el botón de cerrar pestaña',
     de: 'Mittelklick auf "Schließen"-Schaltfläche',
     fr: 'Clic milieu sur le bouton de fermeture d’onglet”',
     hu: 'Középső kattintás a lapbezáró gombon',
@@ -5783,6 +6328,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_reload': {
     en: 'reload',
+    es: 'recargar',
     de: 'Neu laden',
     fr: 'actualiser',
     hu: 'újratöltés',
@@ -5794,6 +6340,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_duplicate': {
     en: 'duplicate',
+    es: 'duplicar',
     de: 'Duplizieren',
     fr: 'dupliquer',
     hu: 'megkettőzés',
@@ -5805,6 +6352,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_dup_child': {
     en: 'duplicate as a child',
+    es: 'duplicar como hijo',
     de: 'Als untergeordneten Tab duplizieren',
     fr: 'dupliquer en tant qu’enfant',
     hu: 'megkettőzés utódként',
@@ -5816,6 +6364,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_pin': {
     en: 'pin',
+    es: 'fijar',
     de: 'Anheften',
     fr: 'épingler',
     hu: 'rögzítés',
@@ -5827,6 +6376,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_unpin': {
     en: 'unpin',
+    es: 'desfijar',
     de: 'Lösen',
     fr: 'desépingler',
     hu: 'feloldás',
@@ -5838,6 +6388,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_mute': {
     en: 'mute',
+    es: 'silenciar',
     de: 'Stumm schalten',
     fr: 'couper le son',
     hu: 'némítás',
@@ -5849,6 +6400,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_clear_cookies': {
     en: 'clear cookies',
+    es: 'borrar cookies',
     de: 'Cookies löschen',
     fr: 'supprimer les cookies',
     hu: 'sütik törlése',
@@ -5859,6 +6411,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_exp': {
     en: 'expand',
+    es: 'expandir',
     de: 'Ausklappen',
     fr: 'étendre',
     hu: 'lenyitás',
@@ -5870,6 +6423,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_new_after': {
     en: 'new sibling tab',
+    es: 'nueva pestaña hermana',
     de: 'Neuer Tab auf gleicher Ebene',
     fr: 'nouvel onglet voisin',
     hu: 'új testvérlap',
@@ -5881,6 +6435,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_new_child': {
     en: 'new child tab',
+    es: 'nueva pestaña hija',
     de: 'Neuer untergeordneter Tab',
     fr: 'nouvel onglet enfant',
     hu: 'új utódlap',
@@ -5892,6 +6447,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_close': {
     en: 'close tab',
+    es: 'cerrar pestaña',
     de: 'Tab schließen',
     fr: 'fermer l’onglet',
     hu: 'bezárás',
@@ -5903,6 +6459,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_discard': {
     en: 'unload',
+    es: 'descargar',
     de: 'Entladen',
     fr: 'décharger',
     hu: 'kisöprés',
@@ -5914,6 +6471,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_discard_or_close': {
     en: 'unload or close tab',
+    es: 'descargar o cerrar pestaña',
     de: 'Entladen oder Schließen des Tabs',
     fr: 'décharger ou fermer l’onglet',
     hu: 'lap kirakása vagy bezárása',
@@ -5925,6 +6483,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_edit_title': {
     en: 'edit title',
+    es: 'editar título',
     de: 'Titel bearbeiten',
     fr: 'modifier le titre',
     hu: 'cím szerkesztése',
@@ -5936,6 +6495,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tab_action_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nichts',
     fr: 'rien',
     hu: 'semmi',
@@ -5949,6 +6509,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // Tabs panel actions
   'settings.tabs_panel_left_click_action': {
     en: 'Left click on tabs panel',
+    es: 'Clic izquierdo en el panel de pestañas',
     de: 'Linksklick auf Tab-Panel',
     fr: 'Clic gauche sur un panneau d’onglets',
     hu: 'Bal kattintás egy lappanelon',
@@ -5960,6 +6521,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_double_click_action': {
     en: 'Double click on tabs panel',
+    es: 'Doble clic en el panel de pestañas',
     de: 'Doppelklick auf Tab-Panel',
     fr: 'Double clic sur un panneau d’onglets',
     hu: 'Dupla kattintás egy lappanelon',
@@ -5971,6 +6533,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_right_click_action': {
     en: 'Right click on tabs panel',
+    es: 'Clic derecho en el panel de pestañas',
     de: 'Rechtsklick auf Tab-Panel',
     fr: 'Clic droit sur un panneau d’onglets',
     hu: 'Jobb kattintás egy lappanelon',
@@ -5982,6 +6545,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_middle_click_action': {
     en: 'Middle click on tabs panel',
+    es: 'Clic central en el panel de pestañas',
     de: 'Mittelklick auf Tab-Panel',
     fr: 'Clic milieu sur un panneau d’onglets',
     hu: 'Középső kattintás egy lappanelon',
@@ -5993,6 +6557,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_prev': {
     en: 'previous panel',
+    es: 'panel anterior',
     de: 'Vorheriges Panel',
     fr: 'panneau précédent',
     hu: 'előző panel',
@@ -6004,6 +6569,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_next': {
     en: 'next panel',
+    es: 'siguiente panel',
     de: 'Nächstes Panel',
     fr: 'panneau suivant',
     hu: 'következő panel',
@@ -6015,6 +6581,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_expand': {
     en: 'expand/fold',
+    es: 'expandir/fold',
     de: 'Ein-/Ausklappen',
     fr: 'déplier/replier',
     hu: 'nyitás/csukás',
@@ -6026,6 +6593,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_parent': {
     en: 'activate parent tab',
+    es: 'activar pestaña principal',
     de: 'Übergeordneten Tab aktivieren',
     fr: 'activer l’onglet parent',
     hu: 'szülőlap aktiválása',
@@ -6037,6 +6605,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_tab': {
     en: 'create tab',
+    es: 'crear pestaña',
     de: 'Tab erstellen',
     fr: 'créer un onglet',
     hu: 'új lap',
@@ -6048,6 +6617,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_collapse': {
     en: 'collapse inactive branches',
+    es: 'colapsar ramas inactivas',
     de: 'Inaktive Zweige einklappen',
     fr: 'replier les branches inactives',
     hu: 'inaktív ágak becsukása',
@@ -6059,6 +6629,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_menu': {
     en: 'show menu',
+    es: 'mostrar menú',
     de: 'Menü anzeigen',
     fr: 'afficher le menu',
     hu: 'menü megjelenítése',
@@ -6070,6 +6641,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_rm_act_tab': {
     en: 'close active tab',
+    es: 'cerrar pestaña activa',
     de: 'Aktiven Tab schließen',
     fr: 'fermer l’onglet actif',
     hu: 'aktív lap bezárása',
@@ -6081,6 +6653,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_undo': {
     en: 'undo tab close',
+    es: 'deshacer cierre de pestaña',
     de: '"Tab schließen" rückgängig machen',
     fr: 'rouvrir l’onglet fermé',
     hu: 'lapbezárás visszavonása',
@@ -6092,6 +6665,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.tabs_panel_action_none': {
     en: 'none',
+    es: 'ninguno',
     de: 'Nichts',
     fr: 'rien',
     hu: 'semmi',
@@ -6105,6 +6679,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // New Tab button actions
   'settings.mouse.new_tab_middle_click_action': {
     en: 'Middle click on New Tab button',
+    es: 'Clic medio en el botón Nueva Pestaña',
     de: 'Mittelklick auf "Neuer Tab"-Schaltfläche',
     fr: 'Clic milieu sur le bouton “Nouvel onglet”',
     hu: 'Középső kattintás az „Új lap” gombon',
@@ -6116,6 +6691,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.new_tab_action_new_child': {
     en: 'open new child tab',
+    es: 'abrir nueva pestaña hija',
     de: 'Neuen untergeordneten Tab erstellen',
     fr: 'ouvrir un nouvel onglet enfant',
     hu: 'új utódlap',
@@ -6127,6 +6703,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.new_tab_action_reopen': {
     en: 'apply container or URL',
+    es: 'aplicar contenedor o URL',
     de: 'Umgebung oder URL anwenden',
     fr: 'appliquer le conteneur ou l’URL',
     hu: 'konténer vagy URL alkalmazása',
@@ -6140,6 +6717,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // Bookmark actions
   'settings.mouse.bookmarks.left_click_action': {
     en: 'Left-click on the bookmark',
+    es: 'Clic izquierdo en el marcador',
     de: 'Linksklick auf Lesezeichen',
     fr: 'Clic gauche sur un marque-page',
     hu: 'Bal kattintás egy könyvjelzőn',
@@ -6151,6 +6729,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bookmarks.mid_click_action': {
     en: 'Middle-click on the bookmark',
+    es: 'Clic medio en el marcador',
     de: 'Mittelklick auf Lesezeichen',
     fr: 'Clic milieu sur un marque-page',
     hu: 'Középső kattintás egy könyvjelzőn',
@@ -6162,6 +6741,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bookmarks.mid_click_action_open_in_new': {
     en: 'open in new tab',
+    es: 'abrir en nueva pestaña',
     de: 'In neuem Tab öffnen',
     fr: 'ouvrir dans un nouvel onglet',
     hu: 'megnyitás új lapon',
@@ -6173,6 +6753,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bookmarks.mid_click_action_edit': {
     en: 'edit',
+    es: 'editar',
     de: 'Ändern',
     fr: 'modifier',
     hu: 'szerkesztés',
@@ -6184,6 +6765,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bookmarks.mid_click_action_delete': {
     en: 'delete',
+    es: 'eliminar',
     de: 'Löschen',
     fr: 'supprimer',
     hu: 'törlés',
@@ -6195,6 +6777,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bookmarks.new_tab_rm': {
     en: 'Remove clicked bookmark',
+    es: 'Eliminar marcador al hacer clic',
     de: 'Angeklicktes Lesezeichen entfernen',
     fr: 'Supprimer le marque-page cliqué',
     hu: 'Az érintett könyvjelző törlése',
@@ -6208,6 +6791,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // History items actions
   'settings.mouse.history.left_click_action': {
     en: 'Left-click on the history item',
+    es: 'Clic izquierdo en el elemento del historial',
     de: 'Linksklick auf Chronik-Eintrag',
     fr: 'Clic gauche sur une entrée de l’historique',
     hu: 'Bal kattintás egy előzményen',
@@ -6219,6 +6803,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.history.mid_click_action': {
     en: 'Middle-click on the history item',
+    es: 'Clic medio en el elemento del historial',
     de: 'Mittelklick auf Chronik-Eintrag',
     fr: 'Clic milieu sur une entrée de l’historique',
     hu: 'Középső kattintás egy előzményen',
@@ -6230,6 +6815,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.history.mid_click_action_open_in_new': {
     en: 'open in new tab',
+    es: 'abrir en nueva pestaña',
     de: 'In neuem Tab öffnen',
     fr: 'ouvrir dans un nouvel onglet',
     hu: 'megnyitás új lapon',
@@ -6241,6 +6827,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.history.mid_click_action_forget_visit': {
     en: 'forget visit',
+    es: 'olvidar visita',
     de: 'Besuch vergessen',
     fr: 'oublier la visite',
     hu: 'a megtekintés törlése',
@@ -6254,6 +6841,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // Bookmark and History item actions
   'settings.mouse.bh.left_click_action_open_in_act': {
     en: 'open in active tab',
+    es: 'abrir en pestaña activa',
     de: 'Im aktiven Tab öffnen',
     fr: 'ouvrir dans l’onglet actif',
     hu: 'megnyitás az aktív lapon',
@@ -6265,6 +6853,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bh.left_click_action_open_in_new': {
     en: 'open in new tab',
+    es: 'abrir en nueva pestaña',
     de: 'In neuem Tab öffnen',
     fr: 'ouvrir dans un nouvel onglet',
     hu: 'megnyitás új lapon',
@@ -6276,6 +6865,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bh.new_tab_activate': {
     en: 'Activate the new tab',
+    es: 'Activar la nueva pestaña',
     de: 'Neuen Tab aktivieren',
     fr: 'Activer le nouvel onglet',
     hu: 'Az új lap aktiválása',
@@ -6287,6 +6877,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bh.new_tab_pos': {
     en: 'Position of the new tab',
+    es: 'Posición de la nueva pestaña',
     de: 'Position des neuen Tabs',
     fr: 'Position du nouvel onglet',
     hu: 'Az új lap elhelyezése',
@@ -6298,6 +6889,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bh.new_tab_pos_default': {
     en: 'default',
+    es: 'por defecto',
     de: 'Standard',
     fr: 'par défaut',
     hu: 'alapértelmezett',
@@ -6309,6 +6901,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.mouse.bh.new_tab_pos_after': {
     en: 'after active tab',
+    es: 'después de la pestaña activa',
     de: 'Nach aktivem Tab',
     fr: 'après l’onglet actif',
     hu: 'az aktív lap után',
@@ -6322,6 +6915,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Snapshots
   'settings.snapshots_title': {
     en: 'Snapshots',
+    es: 'Instantáneas',
     de: 'Schnappschüsse',
     fr: 'Instantanés',
     hu: 'Pillanatképek',
@@ -6332,6 +6926,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_notify': {
     en: 'Show notification after snapshot creation',
+    es: 'Mostrar notificación después de crear una instantánea',
     de: 'Benachrichtigung nach dem Erstellen eines Schnappschusses anzeigen',
     fr: 'Afficher une notification après la création d’un instantané',
     hu: 'Értesítés a pillanatképek elkészültéről',
@@ -6343,6 +6938,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_exclude_private': {
     en: 'Exclude private windows',
+    es: 'Excluir ventanas privadas',
     de: 'Private Fenster ausschließen',
     fr: 'Ignorer les fenêtres de navigation privée',
     hu: 'A privát ablakok kihagyása',
@@ -6354,6 +6950,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_interval': {
     en: 'Auto-snapshots interval',
+    es: 'Intervalo de instantáneas automáticas',
     de: 'Intervall automatischer Schnappschüsse',
     fr: 'Intervalle entre les instantanés automatiques',
     hu: 'Automatikus pillanatképek időköze',
@@ -6365,6 +6962,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_interval_min': {
     en: n => (n === 1 ? 'minute' : 'minutes'),
+    es: n => (n === 1 ? 'minuto' : 'minutos'),
     de: n => (n === 1 ? 'Minute' : 'Minuten'),
     fr: n => (n === 0 || n === 1 ? 'minute' : 'minutes'),
     hu: 'perc',
@@ -6383,6 +6981,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_interval_hr': {
     en: n => (n === 1 ? 'hour' : 'hours'),
+    es: n => (n === 1 ? 'hora' : 'horas'),
     de: n => (n === 1 ? 'Stunde' : 'Stunden'),
     fr: n => (n === 0 || n === 1 ? 'heure' : 'heures'),
     hu: 'óra',
@@ -6402,6 +7001,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_interval_day': {
     en: n => (n === 1 ? 'day' : 'days'),
+    es: n => (n === 1 ? 'día' : 'días'),
     de: n => (n === 1 ? 'Tag' : 'Tage'),
     fr: n => (n === 0 || n === 1 ? 'jour' : 'jours'),
     hu: 'nap',
@@ -6416,6 +7016,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_export_md_tree': {
     en: 'Full-tree structure in Markdown',
+    es: 'Estructura de árbol completa en Markdown',
     de: 'Vollständige Baumstruktur im Markdown',
     fr: 'Structure de l’arborescence complète en Markdown',
     hu: 'Teljes fastruktúra a Markdown jelölőnyelvben',
@@ -6427,6 +7028,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_export_md_tree_note': {
     en: 'Add additional indents and bullets to window and panel items.',
+    es: 'Añade sangrías y viñetas adicionales a los elementos de ventana y panel.',
     de: 'Fügt Fenster- und Panel-Elementen zusätzliche Einrückungen und Aufzählungszeichen hinzu.',
     fr: 'Ajoute des indenttions et puces supplémentaires pour les entrées des fenêtres et panneaux',
     hu: 'További behúzások és felsorolásjelek hozzáadása az ablak- és panelelemekhez.',
@@ -6438,6 +7040,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_auto_export': {
     en: 'Auto export (on every snapshot)',
+    es: 'Exportación automática (en cada instantánea)',
     de: 'Automatischer Export (bei jedem Schnappschuss)',
     fr: 'Export automatique (pour chaque instantané)',
     hu: 'Automatikus exportálás (minden pillanatképről)',
@@ -6449,6 +7052,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_auto_export_type': {
     en: 'Auto export format(s)',
+    es: 'Formato(s) de exportación automática',
     de: 'Dateiformat(e) der automatischen Exporte',
     fr: 'Format(s) des exports automatiques',
     hu: 'Az automatikus exportálás formátuma(i)',
@@ -6460,14 +7064,17 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_auto_export_type_json': {
     en: 'json',
+    es: 'json',
     ru: 'json',
   },
   'settings.snap_auto_export_type_md': {
     en: 'md',
+    es: 'md',
     ru: 'md',
   },
   'settings.snap_auto_export_type_both': {
     en: 'both',
+    es: 'ambos',
     de: 'beide',
     fr: 'les deux',
     hu: 'mindkettő',
@@ -6479,6 +7086,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_export_path': {
     en: 'Path with file name',
+    es: 'Ruta con nombre de archivo',
     de: 'Pfad mit Dateinamen',
     fr: 'Chemin avec le nom du fichier',
     hu: 'Elérési út és fájlnév',
@@ -6493,11 +7101,13 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // the default saved snapshot file name is always the same.
   'settings.snap_export_path_ph': {
     en: 'Sidebery/snapshot-%Y.%M.%D-%h.%m.%s',
+    es: 'Sidebery/snapshot-%Y.%M.%D-%h.%m.%s',
     ru: 'Sidebery/snapshot-%Y.%M.%D-%h.%m.%s',
   },
   'settings.snap_export_path_note': {
     en: `Note: Path is relative to the downloads folder and Firefox doesn't allow to set path outside it.
 %Y - year; %M - month; %D - day; %h - hour; %m - minute; %s - second`,
+    es: '`Nota: La ruta es relativa a la carpeta de descargas y Firefox no permite establecer una ruta fuera de ella.\n%Y - año; %M - mes; %D - día; %h - hora; %m - minuto; %s - segundo`',
     de: `Hinweis: Der Pfad ist relativ zum Download-Ordner. Firefox gestattet es jedoch nicht, ihn außerhalb dessen zu setzen.
 %Y - Jahr; %M - Monat; %D - Tag; %h - Stunde; %m - Minute; %s - Sekunde`,
     fr: `Note: le chemin est relatif au dossier de téléchargement, Firefox ne permet pas de définir un chemin hors de ce dossier.
@@ -6517,6 +7127,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_limit': {
     en: 'Snapshots limit',
+    es: 'Límite de instantáneas',
     de: 'Obergrenze für Schnappschüsse',
     fr: 'Limite du nombre d’instantanés',
     hu: 'Pillanatképek korlátja',
@@ -6527,6 +7138,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_limit_snap': {
     en: n => (n === 1 ? 'snapshot' : 'snapshots'),
+    es: n => (n === 1 ? 'instantánea' : 'instantáneas'),
     de: n => (n === 1 ? 'Schnappschuss' : 'Schnappschüsse'),
     fr: n => (n === 0 || n === 1 ? 'instantané' : 'instantanés'),
     hu: 'pillanatkép',
@@ -6545,6 +7157,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_limit_kb': {
     en: n => (n === 1 ? 'kbyte' : 'kbytes'),
+    es: n => (n === 1 ? 'kbyte' : 'kbytes'),
     de: 'KB',
     fr: 'Ko',
     hu: 'kbyte',
@@ -6562,6 +7175,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_limit_day': {
     en: n => (n === 1 ? 'day' : 'days'),
+    es: n => (n === 1 ? 'día' : 'días'),
     de: n => (n === 1 ? 'Tag' : 'Tage'),
     fr: n => (n === 0 || n === 1 ? 'jour' : 'jours'),
     hu: 'nap',
@@ -6579,6 +7193,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snap_limit_note': {
     en: "Doesn't apply to auto-exported snapshots",
+    es: 'No se aplica a las instantáneas exportadas automáticamente',
     de: 'Gilt nicht für automatisch exportierte Schnappschüsse',
     fr: 'Ne s’applique pas aux instantanés exportés automatiquement',
     hu: 'Az automatikus pillanatképekre nem érvényes',
@@ -6590,6 +7205,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.snapshots_view_label': {
     en: 'View snapshots',
+    es: 'Ver instantáneas',
     de: 'Schnappschüsse ansehen',
     fr: 'Voir les instantanés',
     hu: 'Pillanatképek megtekintése',
@@ -6601,6 +7217,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.make_snapshot': {
     en: 'Create snapshot',
+    es: 'Crear instantánea',
     de: 'Schnappschuss erstellen',
     fr: 'Créer un instantané',
     hu: 'Pillanatkép készítése',
@@ -6614,6 +7231,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Sync
   'settings.sync_title': {
     en: 'Sync',
+    es: 'Sincronización',
     de: 'Synchronisation',
     fr: 'Synchronisation',
     hu: 'Szinkronizálás',
@@ -6624,6 +7242,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_name': {
     en: 'Profile name for sync',
+    es: 'Nombre del perfil para la sincronización',
     de: 'Profilname für Synchronisation',
     fr: 'Nom du profil de synchronisation',
     hu: 'Profilnév a szinkronizáláshoz',
@@ -6635,6 +7254,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_name_or': {
     en: 'e.g: Firefox Beta Home',
+    es: 'por ejemplo: Firefox Beta Home',
     de: 'z. B. Firefox Beta Home',
     fr: 'ex. Firefox Beta maison',
     hu: 'pl.: Firefox Beta otthoni',
@@ -6645,6 +7265,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_use_ff': {
     en: 'Use Firefox Sync',
+    es: 'Usar Firefox Sync',
     de: 'Firefox Sync verwenden',
     fr: 'Utiliser Firefox Sync',
     hu: 'Használja a Firefox Sync alkalmazást',
@@ -6657,6 +7278,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
     en: `Notes:
 - You need to login to Firefox account to get it working
 - To be sure that data is uploaded to Firefox sync server you need to press the "Sync now" button in the Firefox settings or in your profile in the main menu (the three-line button)`,
+    es: '`Notas:\n- Necesitas iniciar sesión en tu cuenta de Firefox para que funcione\n- Para asegurarte de que los datos se suban al servidor de sincronización de Firefox, necesitas presionar el botón "Sincronizar ahora" en la configuración de Firefox o en tu perfil en el menú principal (el botón de tres líneas)`',
     de: `Hinweise:
 - Sie müssen sich bei Ihrem Firefox-Konto anmelden, damit es funktioniert.
 - Um sicherzustellen, dass die Daten auf den Firefox-Synchronisierungsserver hochgeladen werden, müssen Sie in den Firefox-Einstellungen oder in Ihrem Profil im Hauptmenü (die Schaltfläche mit den drei Strichen) auf die Schaltfläche „Jetzt synchronisieren“ klicken.`,
@@ -6687,6 +7309,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_use_gd': {
     en: 'Use Google Drive (experimental)',
+    es: 'Usar Google Drive (experimental)',
     de: 'Google Drive verwenden (experimentell)',
     fr: 'Utiliser Google Drive (expérimental)',
     hu: 'Használja a Google Drive-ot (kísérleti)',
@@ -6700,6 +7323,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
     en: `Notes:
 - Sidebery doesn't have access to your files on Google Drive
 - Sidebery files are stored in JSON, so Google can read their contents (encryption is planned)`,
+    es: '`Notas:\n- Sidebery no tiene acceso a tus archivos en Google Drive\n- Los archivos de Sidebery se almacenan en JSON, por lo que Google puede leer su contenido (la encriptación está planeada)`',
     de: `Hinweise:
 - Sidebery hat keinen Zugriff auf Ihre Dateien auf Google Drive
 - Sidebery-Dateien werden in JSON gespeichert, sodass Google deren Inhalte lesen kann (Verschlüsselung ist geplant)`,
@@ -6724,6 +7348,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api': {
     en: 'Use your own API key',
+    es: 'Usar tu propia clave API',
     de: 'Eigenen API-Schlüssel verwenden',
     fr: 'Utiliser votre propre clé d’API',
     hu: 'Használja saját API-kulcsát',
@@ -6735,6 +7360,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_note': {
     en: 'For advanced users. In case default key gets blocked due to exceeding the limits.',
+    es: 'Para usuarios avanzados. En caso de que la clave predeterminada se bloquee debido a exceder los límites.',
     de: 'Für fortgeschrittene Benutzer. Falls der Standardschlüssel aufgrund Überschreitung der Grenzwerte gesperrt wird.',
     fr: 'Paramètre avancé, dans le cas où la clé par défaut se fasse bloquer pour cause de dépassement des limites.',
     hu: 'Haladó felhasználóknak. Abban az esetben, ha az alapértelmezett kulcs a korlátok túllépése miatt blokkolva lesz.',
@@ -6746,6 +7372,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_link': {
     en: 'Link',
+    es: 'Enlace',
     de: 'Link',
     fr: 'Lien',
     ru: 'Ссылка',
@@ -6754,6 +7381,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_proj': {
     en: '1. Create a Google Cloud project:',
+    es: '1. Crea un proyecto en Google Cloud:',
     de: '1. Google-Cloud-Projekt erstellen:',
     fr: '1. Créer un project Google Cloud:',
     ru: '1. Создайте проект Google Cloud:',
@@ -6762,6 +7390,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_proj_sub': {
     en: '- Audience: External',
+    es: '- Público: Externo',
     de: '- Zielgruppe: Extern',
     fr: '– Audience: Externe',
     ru: '- Целевая аудитория: Внешняя (External)',
@@ -6770,6 +7399,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_drive': {
     en: '2. Enable Drive API:',
+    es: '2. Habilita la API de Drive:',
     de: '2. Drive API aktivieren:',
     fr: '2. Activer l’API Drive:',
     ru: '2. Включите Google Drive API:',
@@ -6778,6 +7408,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_cli': {
     en: '3. Create a Client:',
+    es: '3. Crea un Cliente:',
     de: '3. Client erstellen:',
     fr: '3. Créer un Client:',
     ru: '3. Создайте учетные данные (Client ID):',
@@ -6787,6 +7418,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.sync_gd_api_cli_sub': {
     en: `- Type: Web application
 - Authorized redirect URIs:`,
+    es: '`- Tipo: Aplicación web\n- URI de redirección autorizados:`',
     de: `- Typ: Webanwendung
 - Autorisierte Weiterleitungs-URIs:`,
     fr: `– Type: Application Web
@@ -6800,6 +7432,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_id': {
     en: '4. Open created client and get the Client ID:',
+    es: '4. Abre el cliente creado y obtén el ID del Cliente:',
     de: '4. Erstellten Client öffnen und die Client-ID kopieren:',
     fr: '4. Ouvrir le client créé et récupérer l’ID Client:',
     ru: '4. Откройте созданный клиент и скопируйте Идентификатор клиента (Client ID):',
@@ -6808,6 +7441,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_ins': {
     en: '5. Insert that Client ID here:',
+    es: '5. Inserta ese ID de cliente aquí:',
     de: '5. Diese Client-ID hier einfügen:',
     fr: '5. Insérer cet ID Client ici:',
     ru: '5. Вставьте этот Идентификатор клиента сюда:',
@@ -6816,6 +7450,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_scope': {
     en: '6. Add the following scopes in the Data Access section:',
+    es: '6. Añade los siguientes ámbitos en la sección Acceso a datos:',
     de: '6. Im Abschnitt "Datenzugriff" folgende Bereiche hinzufügen:',
     fr: '6. Ajouter les portées dans la section “Accès aux données”:',
     ru: '6. Добавьте следующие области доступа в разделе "Доступ к данным":',
@@ -6824,6 +7459,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_usr': {
     en: '7. Add a test user (your email):',
+    es: '7. Añade un usuario de prueba (tu correo electrónico):',
     de: '7. Testnutzer hinzufügen (Ihre E-Mail-Adresse):',
     fr: '7. Ajouter un compte de test (votre adresse email):',
     ru: '7. Добавьте тестового пользователя (ваш email):',
@@ -6832,6 +7468,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_reload': {
     en: '8. Disconnect Sidebery from your Google Drive:',
+    es: '8. Desconecta Sidebery de tu Google Drive:',
     de: '8. Sidebery von Ihrem Google Drive trennen:',
     fr: '8. Déconnecter Sidebery de votre Google Drive:',
     ru: '8. Отключите Sidebery от вашего Google Диска:',
@@ -6840,6 +7477,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_reload_sub': {
     en: '(if you used the default API key)',
+    es: '(si usaste la clave API predeterminada)',
     de: '(falls Sie den Standard-API-Schlüssel verwendet haben)',
     fr: '(si vous utilisiez la clé d’API par défaut)',
     ru: '(если вы использовали ключ API по умолчанию)',
@@ -6848,6 +7486,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_gd_api_done': {
     en: '9. Done. On the next request to Google Drive you will see a consent screen.',
+    es: '9. Listo. En la próxima solicitud a Google Drive verás una pantalla de consentimiento.',
     de: '9. Fertig. Bei der nächsten Anfrage an Google Drive erscheint ein Zustimmungsbildschirm.',
     fr: '9. Terminé. Lors de la prochaine requête à Google Drive, un écran de consentement apparaitra.',
     ru: '9. Готово. При следующем запросе к Google Диску вы увидите экран согласия.',
@@ -6856,6 +7495,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_save_settings': {
     en: 'Save settings to sync storage',
+    es: 'Guardar configuración en el almacenamiento sincronizado',
     de: 'Einstellungen im Synchronisationsspeicher sichern',
     fr: 'Sauvegarder les paramètres dans l’espace de stockage synchronisé',
     hu: 'A beállítások szinkronizálása',
@@ -6867,6 +7507,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_save_ctx_menu': {
     en: 'Save context menu to sync storage',
+    es: 'Guardar menú contextual en el almacenamiento sincronizado',
     de: 'Kontextmenü im Synchronisationsspeicher sichern',
     fr: 'Sauvegarder le menu contextuel dans l’espace de stockage synchronisé',
     hu: 'A környezeti menü szinkronizálása',
@@ -6878,6 +7519,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_save_styles': {
     en: 'Save styles to sync storage',
+    es: 'Guardar estilos en el almacenamiento sincronizado',
     de: 'Stile im Synchronisationsspeicher sichern',
     fr: 'Sauvegarder les styles dans l’espace de stockage synchronisé',
     hu: 'A stílusok szinkronizálása',
@@ -6889,6 +7531,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_save_kb': {
     en: 'Save keybindings to sync storage',
+    es: 'Guardar atajos de teclado en el almacenamiento sincronizado',
     de: 'Tastenbelegung im Synchronisationsspeicher sichern',
     fr: 'Sauvegarder les raccourcis clavier dans l’espace de stockage synchronisé',
     hu: 'A billentyűparancsok szinkronizálása',
@@ -6900,6 +7543,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_view_btn': {
     en: 'View synced data',
+    es: 'Ver datos sincronizados',
     de: 'Synchronisierte Daten anzeigen',
     fr: 'Voir les données synchronisées',
     ru: 'Просмотреть синхронизированные данные',
@@ -6908,6 +7552,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_settings_title': {
     en: 'Settings',
+    es: 'Configuración',
     de: 'Einstellungen',
     fr: 'Paramètres',
     hu: 'Beállítások',
@@ -6919,6 +7564,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_ctx_menu_title': {
     en: 'Context menu',
+    es: 'Menú contextual',
     de: 'Kontextmenü',
     fr: 'Menu contextuel',
     hu: 'Környezeti menü',
@@ -6930,6 +7576,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_styles_title': {
     en: 'Styles',
+    es: 'Estilos',
     de: 'Stile',
     fr: 'Styles',
     hu: 'Stílusok',
@@ -6941,6 +7588,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_kb_title': {
     en: 'Keybindings',
+    es: 'Atajos de teclado',
     de: 'Tastenbelegung',
     fr: 'Raccourcis clavier',
     hu: 'Billentyűparancsok',
@@ -6952,6 +7600,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_apply_btn': {
     en: 'Apply',
+    es: 'Aplicar',
     de: 'Anwenden',
     fr: 'Appliquer',
     hu: 'Alkalmaz',
@@ -6963,6 +7612,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_delete_btn': {
     en: 'Delete',
+    es: 'Eliminar',
     de: 'Löschen',
     fr: 'Supprimer',
     hu: 'Törlés',
@@ -6974,6 +7624,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_apply_confirm': {
     en: 'Are you sure you want to apply synced data?',
+    es: '¿Seguro que quieres aplicar los datos sincronizados?',
     de: 'Möchten Sie die synchronisierten Daten wirklich anwenden?',
     fr: 'Voulez-vous vraiment appliquer les données synchronisées?',
     hu: 'Biztosan alkalmazhatók szinkronizált adatok?',
@@ -6985,6 +7636,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync.apply_err': {
     en: 'Cannot apply synchronized data',
+    es: 'No se pueden aplicar los datos sincronizados',
     de: 'Kann synchronisierte Daten nicht anwenden',
     fr: 'Impossible d’appliquer les données synchronisées',
     hu: 'A szinkronizált adatok alkalmazása nem sikerült',
@@ -6996,6 +7648,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_notes_title': {
     en: 'Notes:',
+    es: 'Notas:',
     de: 'Hinweis:',
     fr: 'Notes:',
     hu: 'Megjegyzés:',
@@ -7009,6 +7662,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
     en: `Sidebery uses Firefox syncronization so:
 - You need to login to Firefox account to get it working
 - To be sure that data is uploaded to Firefox sync server you need to press the "Sync now" button in the Firefox settings or in your profile in the main menu (the three-line button)`,
+    es: '`Sidebery utiliza la sincronización de Firefox, por lo que:\n- Necesitas iniciar sesión en tu cuenta de Firefox para que funcione\n- Para asegurarte de que los datos se suban al servidor de sincronización de Firefox, necesitas presionar el botón "Sincronizar ahora" en la configuración de Firefox o en tu perfil en el menú principal (el botón de tres líneas)`',
     de: `Sidebery nutzt die Synchronisation von Firefox, deshalb:
 - müssen Sie sich bei Ihrem Firefox-Konto anmelden, damit es funktioniert
 - um sicherzugehen, dass die Daten auf die Firefox-Synchronisationsserver hochgeladen werden, müssen Sie in den Firefox-Einstellungen oder in Ihrem Profil im Hauptmenü (Drei-Striche-Menü) auf "Jetzt synchronisieren" drücken`,
@@ -7037,6 +7691,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.sync_update_btn': {
     en: 'Update synced data',
+    es: 'Actualizar datos sincronizados',
     de: 'Synchronisierte Daten aktualisieren',
     fr: 'Mettre à jour les données synchronisées',
     hu: 'A szinkronizált adatok frissítése',
@@ -7050,6 +7705,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Help
   'settings.help_title': {
     en: 'Help',
+    es: 'Ayuda',
     de: 'Hilfe',
     fr: 'Aide',
     hu: 'Segítség',
@@ -7061,6 +7717,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.help_exp_data': {
     en: 'Export addon data',
+    es: 'Exportar datos del complemento',
     de: 'Add-on-Daten exportieren',
     fr: 'Exporter les données de l’extension',
     hu: 'Adatok exportálása',
@@ -7072,6 +7729,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.help_imp_data': {
     en: 'Import addon data',
+    es: 'Importar datos del complemento',
     de: 'Add-on-Daten importieren',
     fr: 'Importer les données de l’extension',
     hu: 'Adatok importálása',
@@ -7083,6 +7741,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.help_imp_perm': {
     en: 'Additional permissions are required',
+    es: 'Se requieren permisos adicionales',
     de: 'Zusätzliche Berechtigungen werden benötigt',
     fr: 'Des permissions supplémentaires sont requises',
     hu: 'További engedélyekre van szükség',
@@ -7094,6 +7753,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.debug_info': {
     en: 'Show debug info',
+    es: 'Mostrar información de depuración',
     de: 'Debug-Informationen anzeigen',
     fr: 'Voir les informations de débuggage',
     hu: 'Hibakeresési információk',
@@ -7105,6 +7765,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.copy_devtools_url': {
     en: 'Copy devtools URL',
+    es: 'Copiar URL de DevTools',
     de: 'Devtools-URL kopieren',
     fr: 'Copier l’URL des outils de développement',
     hu: 'Devtools URL másolása',
@@ -7116,6 +7777,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.repo_bug': {
     en: 'Report a bug',
+    es: 'Reportar un error',
     de: 'Einen Fehler melden',
     fr: 'Signaler un bug',
     hu: 'Hibajelentés',
@@ -7127,6 +7789,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.repo_feature': {
     en: 'Suggest a feature',
+    es: 'Sugerir una función',
     de: 'Eine Verbesserung vorschlagen',
     fr: 'Suggérer une fonctionnalité',
     hu: 'Új funkció javaslata',
@@ -7138,6 +7801,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.reload_addon': {
     en: 'Reload add-on',
+    es: 'Recargar complemento',
     de: 'Add-on neu laden',
     fr: 'Actualiser l’extension',
     hu: 'Kiegészítő újratöltése',
@@ -7149,6 +7813,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.reset_settings': {
     en: 'Reset settings',
+    es: 'Restablecer configuración',
     de: 'Einstellungen zurücksetzen',
     fr: 'Réinitialiser les paramètres',
     hu: 'Beállítások alaphelyzetbe',
@@ -7160,6 +7825,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.reset_confirm': {
     en: 'Are you sure you want to reset settings?',
+    es: '¿Seguro que quieres restablecer la configuración?',
     de: 'Sind Sie sicher, dass Sie Ihre Einstellungen zurücksetzen möchten?',
     fr: 'Voulez-vous vraiment réinitialiser les paramètres?',
     hu: 'Biztosan alaphelyzetbe állíthatók a beállítások?',
@@ -7171,6 +7837,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.export_title': {
     en: 'Select what to export',
+    es: 'Selecciona qué exportar',
     de: 'Daten zum Export auswählen',
     fr: 'Sélectionner les données à exporter',
     hu: 'Az exportálandó adatok kiválasztása',
@@ -7182,6 +7849,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.import_title': {
     en: 'Select what to import',
+    es: 'Selecciona qué importar',
     de: 'Daten zum Import auswählen',
     fr: 'Sélectionner les données à importer',
     hu: 'Az importálandó adatok kiválasztása',
@@ -7193,6 +7861,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_all': {
     en: 'All',
+    es: 'Todo',
     de: 'Alles',
     fr: 'Tout',
     hu: 'Minden',
@@ -7203,6 +7872,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_settings': {
     en: 'Settings',
+    es: 'Configuración',
     de: 'Einstellungen',
     fr: 'Paramètres',
     hu: 'Beállítások',
@@ -7214,6 +7884,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_menu': {
     en: 'Context menu',
+    es: 'Menú contextual',
     de: 'Kontextmenü',
     fr: 'Menu contextuel',
     hu: 'Környezeti menü',
@@ -7225,6 +7896,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_containers': {
     en: 'Containers config',
+    es: 'Configuración de contenedores',
     de: 'Einstellungen für Umgebungen',
     fr: 'Configuration des conteneurs',
     hu: 'Konténerek beállításai',
@@ -7236,6 +7908,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_nav': {
     en: 'Panels and navigation bar',
+    es: 'Paneles y barra de navegación',
     de: 'Panels und Navigationsleiste',
     fr: 'Panneaux et barre de navigation',
     hu: 'Panelek és navigációs sáv',
@@ -7247,6 +7920,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_styles': {
     en: 'Styles',
+    es: 'Estilos',
     de: 'Stile',
     fr: 'Styles',
     hu: 'Stílusok',
@@ -7258,6 +7932,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_snapshots': {
     en: 'Snapshots',
+    es: 'Instantáneas',
     de: 'Schnappschüsse',
     fr: 'Instantanés',
     hu: 'Pillanatképek',
@@ -7268,6 +7943,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_favicons': {
     en: 'Sites icons cache',
+    es: 'Caché de iconos de sitios',
     de: 'Favicon-Zwischenspeicher',
     fr: 'Favicons en cache',
     hu: 'Webhelyikonok',
@@ -7279,6 +7955,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_kb': {
     en: 'Keybindings',
+    es: 'Atajos de teclado',
     de: 'Tastenbelegung',
     fr: 'Raccourcis claviers',
     hu: 'Billentyűparancsok',
@@ -7290,6 +7967,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.backup_parse_err': {
     en: 'Wrong format of imported data',
+    es: 'Formato incorrecto de los datos importados',
     de: 'Falsches Format der importierten Daten',
     fr: 'Format d’importation de données incorrect',
     hu: 'Az importált adatok formátuma hibás',
@@ -7303,6 +7981,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // - Keybindings
   'settings.kb_input': {
     en: 'Press new shortcut',
+    es: 'Presiona la nueva combinación de teclas',
     de: 'Neues Tastenkürzel drücken',
     fr: 'Saisissez le nouveau raccourci',
     hu: 'Most le kell nyomni az új billentyűparancsot',
@@ -7314,6 +7993,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_err_duplicate': {
     en: 'Already exists',
+    es: 'Ya existe',
     de: 'Existiert bereits',
     fr: 'Déjà affecté',
     hu: 'A billentyűparancs már foglalt',
@@ -7325,6 +8005,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_err_invalid': {
     en: 'Invalid shortcut',
+    es: 'Combinación de teclas no válida',
     de: 'Ungültiges Tastenkürzel',
     fr: 'Raccourci invalide',
     hu: 'Érvénytelen billentyűparancs',
@@ -7336,6 +8017,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_override_popup_title': {
     en: 'Keybinding is already in use.\nOverride?',
+    es: '`La combinación de teclas ya está en uso.\n¿Sobrescribir?`',
     de: 'Tastenkürzel wird bereits verwendet.\nÜberschreiben?',
     fr: 'Le raccourci est déjà affecté.\nRemplacer?',
     hu: 'A billentyűparancs már foglalt.\nFelülírható?',
@@ -7347,6 +8029,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_override_popup_note_shortcut': {
     en: shortcut => `Shortcut: "${shortcut}"`,
+    es: shortcut => `Atajo: "${shortcut}"`,
     de: shortcut => `Tastenkürzel: "${shortcut}"`,
     fr: shortcut => `Raccourci: ${shortcut}`,
     hu: shortcut => `Billentyűparancs: „${shortcut}”`,
@@ -7358,6 +8041,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_override_popup_note_used': {
     en: usedIn => `Used in: "${usedIn}"`,
+    es: usedIn => `Usado en: "${usedIn}"`,
     de: usedIn => `Verwendet in: "${usedIn}"`,
     fr: usedIn => `Utilisé pour: ${usedIn}`,
     hu: usedIn => `Jelenlegi parancs: „${usedIn}”`,
@@ -7369,6 +8053,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_general': {
     en: 'General',
+    es: 'General',
     de: 'Allgemein',
     fr: 'Général',
     hu: 'Általános',
@@ -7384,6 +8069,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
 - Fold/unfold an active tab branch or a selected bookmarks folder
 - Activate selected context-menu option
 - Activate selected panel`,
+    es: '`- Activar la pestaña seleccionada\n- Abrir el marcador seleccionado\n- Contraer/expandir una rama de pestañas activa o una carpeta de marcadores seleccionada\n- Activar la opción del menú contextual seleccionada\n- Activar el panel seleccionado`',
     de: `- Ausgewählten Tab aktivieren
 - Ausgewähltes Lesezeichen öffnen
 - Aktiven Tab-Zweig oder ausgewählten Lesezeichen-Ordner ein-/ausklappen
@@ -7430,6 +8116,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
 - Reset selection
 - Exit from search mode
 - Close sub-panel and popups`,
+    es: '`- Cerrar el menú contextual no nativo\n- Restablecer la selección\n- Salir del modo de búsqueda\n- Cerrar subpanel y popups`',
     de: `- Nicht natives Kontextmenü schließen
 - Auswahl zurücksetzen
 - Suchmodus beenden
@@ -7465,6 +8152,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_menu_note': {
     en: "Note: A non-native menu will open, since it's not possible to open the native menu programmatically.",
+    es: 'Nota: Se abrirá un menú no nativo, ya que no es posible abrir el menú nativo de manera programática.',
     de: 'Hinweis: Es wird ein nicht-natives Menü geöffnet, da es nicht möglich ist, das native Menü programmgesteuert zu öffnen.',
     fr: 'Note: Cela ouvrira un menu non natif, vu qu’il n’est pas possible d’ouvrir le menu natif de manière programmatique',
     hu: 'Megjegyzés: Ténylegesen nem a natív menü fog megnyílni, mert nincs lehetőség a natív menü programozott megnyitására.',
@@ -7476,6 +8164,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_switching_panel': {
     en: 'Switching between panels',
+    es: 'Cambiar entre paneles',
     de: 'Zwischen Panels wechseln',
     fr: 'Basculement entre panneaux',
     hu: 'Panelek közötti váltás',
@@ -7487,6 +8176,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_loop_panels': {
     en: 'Loop through panels',
+    es: 'Recorrer los paneles',
     de: 'Durch die Panels schalten',
     fr: 'Boucle à travers les panneaux',
     hu: 'Panelek áttekintése',
@@ -7498,6 +8188,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_switching_panel.ignore_hidden': {
     en: 'Ignore hidden panels',
+    es: 'Ignorar paneles ocultos',
     de: 'Ausgeblendete Panels ignorieren',
     fr: 'Ignorer les panneaux masqués',
     hu: 'Rejtett panelek figyelmen kívül hagyása',
@@ -7509,6 +8200,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_scroll_active_panel': {
     en: 'Scrolling the active panel',
+    es: 'Desplazamiento en el panel activo',
     de: 'Scrollen des aktiven Panels',
     fr: 'Scroller dans le panneau actif',
     hu: 'Az aktív panel görgetése',
@@ -7520,6 +8212,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_tabs': {
     en: 'Tabs',
+    es: 'Pestañas',
     de: 'Tabs',
     fr: 'Onglets',
     hu: 'Lapok',
@@ -7531,6 +8224,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_tabs_open': {
     en: 'Open a new tab',
+    es: 'Abrir una nueva pestaña',
     de: 'Neuen Tab öffnen',
     fr: 'Ouvrir un nouvel onglet',
     hu: 'Új lap',
@@ -7542,6 +8236,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.new_tab_in_panel_pos': {
     en: 'Position of the new tab',
+    es: 'Posición de la nueva pestaña',
     de: 'Position des neuen Tabs',
     fr: 'Position du nouvel onglet',
     hu: 'Az új lap elhelyezése',
@@ -7553,6 +8248,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.new_tab_in_panel_pos_general': {
     en: 'general rule',
+    es: 'regla general',
     de: 'allgemeine Regel',
     fr: 'règle générale',
     hu: 'általános szabály',
@@ -7564,6 +8260,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.new_tab_in_panel_pos_btn': {
     en: 'new tab button rule',
+    es: 'regla del botón de nueva pestaña',
     de: 'Regel für die Schaltfläche „Neuer Tab“',
     fr: 'Règle du bouton « nouvel onglet »',
     hu: '„új lap” gomb szabály',
@@ -7575,6 +8272,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.new_tab_in_panel_pos_start': {
     en: 'panel start',
+    es: 'inicio del panel',
     de: 'Am Anfang des Panels',
     fr: 'début du panneau',
     hu: 'a panel elejére',
@@ -7585,6 +8283,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.new_tab_in_panel_pos_end': {
     en: 'panel end',
+    es: 'fin del panel',
     de: 'Am Ende des Panels',
     fr: 'fin du panneau',
     hu: 'a panel végére',
@@ -7595,6 +8294,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_rm': {
     en: 'Close tab(s) / Delete bookmarks',
+    es: 'Cerrar pestañas / Eliminar marcadores',
     ru: 'Закрыть вкладку(и) / Удалить закладки',
     de: 'Tab(s) schließen / Lesezeichen löschen',
     fr: 'Fermer des onglets / Supprimer des marque-pages',
@@ -7606,6 +8306,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_selections': {
     en: 'Selecting elements',
+    es: 'Seleccionar elementos',
     de: 'Elemente auswählen',
     fr: 'Sélectionner des éléments',
     hu: 'Elemkijelölés',
@@ -7617,6 +8318,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_sel_tabs_bookmarks': {
     en: 'Selecting tabs / bookmarks',
+    es: 'Seleccionar pestañas / marcadores',
     de: 'Tabs / Lesezeichen auswählen',
     fr: 'Sélectionner des onglets / marque-pages',
     hu: 'Lapok / könyvjelzők kijelölése',
@@ -7628,6 +8330,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_selecting_up_down': {
     en: 'Selecting up / down',
+    es: 'Seleccionar arriba / abajo',
     de: 'Nach oben / unten auswählen',
     fr: 'Sélectionner au-dessus / en dessous',
     hu: 'Kijelölés fel / le',
@@ -7639,6 +8342,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.select_active_tab_first': {
     en: 'Select the active tab first',
+    es: 'Seleccionar la pestaña activa primero',
     de: 'Zuerst den aktiven Tab auswählen',
     fr: 'Sélectionner l’onglet actif en premier',
     hu: 'Először az aktív lap kiválasztása',
@@ -7650,6 +8354,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.select_cyclic': {
     en: 'Cyclically',
+    es: 'Cíclica',
     de: 'Zyklisch',
     fr: 'De façon cyclique',
     hu: 'Ciklikusan',
@@ -7661,6 +8366,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_unloading_tabs': {
     en: 'Unload tabs',
+    es: 'Descargar pestañas',
     de: 'Tabs entladen',
     fr: 'Décharger les onglets',
     hu: 'Lapok kisöprése',
@@ -7672,6 +8378,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_branches': {
     en: 'Branches',
+    es: 'Ramas',
     de: 'Zweige',
     fr: 'Branches',
     hu: 'Ágak',
@@ -7682,6 +8389,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_active_tabs_history': {
     en: 'Tabs activation history',
+    es: 'Historial de activación de pestañas',
     de: 'Tab-Aktivierungschronik',
     fr: 'Historique d’activation des onglets',
     hu: 'Aktív lapok előzménye',
@@ -7693,6 +8401,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_switching_tab': {
     en: 'Switching between tabs',
+    es: 'Cambio entre pestañas',
     de: 'Zwischen Tabs wechseln',
     fr: 'Basculer entre les onglets',
     hu: 'Lapok közötti váltás',
@@ -7704,6 +8413,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_switch_act_note': {
     en: '- using vertical scroll settings for tabs switching',
+    es: '- usando la configuración de desplazamiento vertical para cambiar de pestaña',
     de: '- unter Verwendung der Einstellungen für den Wechsel zwischen Tabs durch vertikales Scrollen',
     fr: '– en utilisant les paramètres du scroll vertical pour le basculement d’onglet',
     hu: '– az egérgörgő is beállítható lapváltáshoz',
@@ -7715,6 +8425,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_move_tabs': {
     en: 'Moving tabs',
+    es: 'Mover pestañas',
     de: 'Tabs verschieben',
     fr: 'Déplacer les onglets',
     hu: 'Lapok áthelyezése',
@@ -7726,6 +8437,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.kb_sort_tabs': {
     en: 'Sorting tabs',
+    es: 'Ordenar pestañas',
     de: 'Tabs sortieren',
     fr: 'Trier les onglets',
     hu: 'Lapok rendezése',
@@ -7737,6 +8449,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'settings.reset_kb': {
     en: 'Reset Keybindings',
+    es: 'Restablecer atajos de teclado',
     de: 'Tastenbelegung zurücksetzen',
     fr: 'Réinitialiser les raccourcis',
     hu: 'Billentyűparancsok alaphelyzetbe',
@@ -7752,6 +8465,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // -
   'styles.css_sidebar': {
     en: 'Sidebar',
+    es: 'Barra lateral',
     de: 'Seitenleiste',
     fr: 'Barre latérale',
     hu: 'Oldalsáv',
@@ -7763,6 +8477,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.css_group': {
     en: 'Group page',
+    es: 'Página de grupo',
     de: 'Gruppenseite',
     fr: 'Page de groupe',
     hu: 'Csoportoldal',
@@ -7774,6 +8489,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.general': {
     en: 'General',
+    es: 'General',
     de: 'Allgemein',
     fr: 'Général',
     hu: 'Általános',
@@ -7785,6 +8501,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.nav': {
     en: 'Navigation bar',
+    es: 'Barra de navegación',
     de: 'Navigationsleiste',
     fr: 'Barre de navigation',
     hu: 'Vezérlősáv',
@@ -7796,6 +8513,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.tabs': {
     en: 'Tabs',
+    es: 'Pestañas',
     de: 'Tabs',
     hu: 'Lapok',
     fr: 'Onglets',
@@ -7807,6 +8525,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.bookmarks': {
     en: 'Bookmarks',
+    es: 'Marcadores',
     de: 'Lesezeichen',
     fr: 'Marque-pages',
     hu: 'Könyvjelzők',
@@ -7818,6 +8537,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.history': {
     en: 'History',
+    es: 'Historial',
     de: 'Chronik',
     fr: 'Historique',
     hu: 'Előzmények',
@@ -7829,6 +8549,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.popup': {
     en: 'Popup',
+    es: 'Popup',
     de: 'Popup',
     fr: 'Popup',
     ru: 'Всплывающие окна',
@@ -7838,6 +8559,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.menu': {
     en: 'Context menu',
+    es: 'Menú contextual',
     de: 'Kontextmenü',
     fr: 'Menu contextuel',
     hu: 'Környezeti menü',
@@ -7849,6 +8571,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.sub-list_title': {
     en: 'Sub-list title',
+    es: 'Título de sublista',
     de: 'Titel von Unterlisten',
     fr: 'Titre de sous-liste',
     ru: 'Заголовок подсписка',
@@ -7858,6 +8581,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.search_bar': {
     en: 'Search bar',
+    es: 'Barra de búsqueda',
     de: 'Suchleiste',
     fr: 'Barre de recherche',
     ru: 'Строка поиска',
@@ -7867,6 +8591,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.new-tab_bar': {
     en: 'New-tab bar',
+    es: 'Barra de nueva pestaña',
     de: '"Neuer Tab"-Leiste',
     fr: 'Barre de nouvel onglet',
     ru: 'Панель новой вкладки',
@@ -7876,6 +8601,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.notification': {
     en: 'Notification',
+    es: 'Notificación',
     de: 'Benachrichtigung',
     fr: 'Notification',
     ru: 'Уведомления',
@@ -7884,6 +8610,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.buttons': {
     en: 'Buttons',
+    es: 'Botones',
     de: 'Schaltflächen',
     fr: 'Boutons',
     hu: 'Gombok',
@@ -7895,6 +8622,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.scroll': {
     en: 'Scroll',
+    es: 'Desplazamiento',
     de: 'Scrollen',
     fr: 'Scroll',
     hu: 'Görgetés',
@@ -7906,6 +8634,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.animation': {
     en: 'Animation speed',
+    es: 'Velocidad de animación',
     de: 'Animationsgeschwindigkeit',
     fr: 'Vitesse d’animation',
     hu: 'Animáció sebessége',
@@ -7917,6 +8646,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.vars_group.other': {
     en: 'Other',
+    es: 'Otros',
     de: 'Andere',
     fr: 'Autre',
     hu: 'Egyéb',
@@ -7927,6 +8657,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.reset_styles': {
     en: 'Reset CSS variables',
+    es: 'Restablecer variables CSS',
     de: 'CSS-Variablen zurücksetzen',
     fr: 'Réinitialiser les variables CSS',
     hu: 'CSS-változók alaphelyzetbe',
@@ -7938,6 +8669,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'styles.css_placeholder': {
     en: 'Write custom CSS here...',
+    es: 'Escribe CSS personalizado aquí...',
     de: 'Hier eigenen CSS-Quellcode erstellen...',
     fr: 'Écrire ici votre CSS personnalisé',
     hu: 'Itt adható meg egyéni CSS…',
@@ -7956,6 +8688,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
     - Select "/sidebar/sidebar.html" for sidebar frame
     - Select "/sidebery/group.html" for group page frame
   - Browse "Inspector" tab`,
+    es: '`NOTA: Para obtener los selectores CSS disponibles actualmente, usa el depurador:\n  - Haz clic en el botón "Copiar URL de herramientas de desarrollo" en la barra inferior\n  - Abre una nueva pestaña con esa URL\n  - Selecciona el marco para inspeccionar\n    - Haz clic en el icono rectangular (con tres secciones) en la esquina superior derecha de la página del depurador\n    - Selecciona "/sidebar/sidebar.html" para el marco de la barra lateral\n    - Selecciona "/sidebery/group.html" para el marco de la página de grupo\n  - Navega a la pestaña "Inspector"`',
     de: `HINWEIS: Um die derzeit verfügbaren CSS-Selektoren zu ermitteln, verwenden Sie den Debugger:
   - Klicken Sie in der unteren Leiste auf die Schaltfläche "Devtools-URL kopieren"
   - Öffnen Sie einen neuen Tab mit dieser URL
@@ -8026,6 +8759,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   // -
   'snapshot.btn_create_first': {
     en: 'Create first snapshot',
+    es: 'Crear primera instantánea',
     de: 'Ersten Schnappschuss erstellen',
     fr: 'Créer un premier instantané',
     hu: 'Létrehozható az első pillanatkép',
@@ -8037,6 +8771,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_create_snapshot': {
     en: 'Create snapshot',
+    es: 'Crear instantánea',
     de: 'Erstellen',
     fr: 'Créer un instantané',
     hu: 'Pillanatkép készítése',
@@ -8048,6 +8783,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_import_snapshot': {
     en: 'Import snapshot',
+    es: 'Importar instantánea',
     de: 'Importieren',
     fr: 'Importer un instantané',
     hu: 'Pillanatkép importálása',
@@ -8059,6 +8795,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_export_snapshot': {
     en: 'Export snapshot',
+    es: 'Exportar instantánea',
     de: 'Exportieren',
     fr: 'Exporter un instantané',
     hu: 'Pillanatkép exportálása',
@@ -8070,6 +8807,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_export_snapshot_json': {
     en: 'Save as JSON',
+    es: 'Guardar como JSON',
     de: 'Als JSON speichern',
     fr: 'Sauvegarder en JSON',
     hu: 'Mentés JSON-fájlként',
@@ -8081,6 +8819,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_export_snapshot_md': {
     en: 'Save as Markdown',
+    es: 'Guardar como Markdown',
     de: 'Als Markdown speichern',
     fr: 'Sauvegarder en Markdown',
     hu: 'Mentés Makdown-fájlként',
@@ -8092,6 +8831,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_export_snapshot_md_note': {
     en: 'No reverse import support',
+    es: 'No se admite la importación inversa',
     de: 'Rückimport wird nicht unterstützt',
     fr: 'Réimport non pris en charge',
     hu: 'Az importálás nem támogatott',
@@ -8103,6 +8843,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_copy_snapshot_md': {
     en: 'Copy as Markdown',
+    es: 'Copiar como Markdown',
     de: 'Als Markdown kopieren',
     fr: 'Copier en Markdown',
     hu: 'Másolás mint Markdown',
@@ -8114,6 +8855,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_open_all_win': {
     en: 'Open all windows',
+    es: 'Abrir todas las ventanas',
     de: 'Alle Fenster öffnen',
     fr: 'Ouvrir toutes les fenêtres',
     hu: 'Minden ablak megnyitása',
@@ -8125,6 +8867,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.snap_win': {
     en: n => (n === 1 ? 'window' : 'windows'),
+    es: n => (n === 1 ? 'ventana' : 'ventanas'),
     de: 'Fenster',
     fr: n => (n === 1 ? 'fenêtre' : 'fenêtres'),
     hu: 'ablak',
@@ -8144,6 +8887,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.snap_tab': {
     en: n => (n === 1 ? 'tab' : 'tabs'),
+    es: n => (n === 1 ? 'pestaña' : 'pestañas'),
     de: n => (n === 1 ? 'Tab' : 'Tabs'),
     fr: n => (n === 1 ? 'onglet' : 'onglets'),
     hu: 'lap',
@@ -8163,6 +8907,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_remove': {
     en: 'Remove snapshot',
+    es: 'Eliminar instantánea',
     de: 'Schnappschuss entfernen',
     fr: 'Supprimer l’instantané',
     hu: 'Törlés',
@@ -8174,6 +8919,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.window_title': {
     en: 'Window',
+    es: 'Ventana',
     de: 'Fenster',
     fr: 'Fenêtre',
     hu: 'Ablak',
@@ -8185,6 +8931,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_open_win': {
     en: 'Open window',
+    es: 'Abrir ventana',
     de: 'Fenster öffnen',
     fr: 'Ouvrir la fenêtre',
     hu: 'Ablak megnyitása',
@@ -8196,6 +8943,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_open_as_private_win': {
     en: 'Open as private window',
+    es: 'Abrir como ventana privada',
     de: 'Als privates Fenster öffnen',
     fr: 'Ouvrir dans une fenêtre privée',
     hu: 'Megnyitás privát ablakként',
@@ -8207,6 +8955,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.btn_open_as_norm_win': {
     en: 'Open as normal window',
+    es: 'Abrir como ventana normal',
     de: 'Als normales Fenster öffnen',
     fr: 'Ouvrir dans une fenêtre normale',
     hu: 'Nyissa meg normál ablakként',
@@ -8218,6 +8967,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.global_pin_title': {
     en: 'Pinned tabs',
+    es: 'Pestañas fijadas',
     de: 'Angeheftete Tabs',
     fr: 'Onglets épinglés',
     hu: 'Rögzített lapok',
@@ -8229,6 +8979,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.selected': {
     en: 'Selected:',
+    es: 'Seleccionadas:',
     de: 'Ausgewählt:',
     fr: 'Sélectionnés:',
     hu: 'Kijelölve:',
@@ -8240,6 +8991,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.sel.open_in': {
     en: 'Open in...',
+    es: 'Abrir en...',
     de: 'Öffnen in...',
     fr: 'Ouvrir dans…',
     hu: 'Nyitott...',
@@ -8251,6 +9003,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.sel.open_in_window': {
     en: 'New window',
+    es: 'Nueva ventana',
     de: 'Neues Fenster',
     fr: 'Nouvelle fenêtre',
     hu: 'Új ablakban',
@@ -8262,6 +9015,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.sel.open_in_private_window': {
     en: 'New private window',
+    es: 'Nueva ventana privada',
     de: 'Neues privates Fenster',
     fr: 'Nouvelle fenêtre privée',
     hu: 'Új privát ablakban',
@@ -8273,6 +9027,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.sel.open_in_panel': {
     en: 'Current panel',
+    es: 'Panel actual',
     de: 'Aktuelles Panel',
     fr: 'Panneau actif',
     hu: 'Aktuális panel',
@@ -8284,6 +9039,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   },
   'snapshot.sel.reset_sel': {
     en: 'Reset selection',
+    es: 'Restablecer selección',
     de: 'Auswahl zurücksetzen',
     fr: 'Annuler la sélection',
     hu: 'Kijelölés alaphelyzetbe',
