@@ -15,10 +15,20 @@
 - Sticky active and ancestor tabs (co-authored by [@the-nelsonator](https://github.com/the-nelsonator): [#2424](https://github.com/mbnuqw/sidebery/issues/2424))  
 
 ### Changed
+
+- Update container icons and colors
 - Make pinned tabs global by default (for new users)
 
 ### Fixed
 
+- Tabs: Prevent child tabs from closing on reopening a parent tab
+- Tabs: Correctly restore parent id on selective reopening tabs in a tree
+- Tabs: Reopen (in container) the whole folded branch on the middle click on the new tab button if configured
+- Snapshots: Correctly update folded state of tab branches on creating a new snapshot
+- Import popup: re-check permissions on changing all toggles
+- Tab preview: hide it on 'Reset' shortcut or Escape (if sidebar in focus)
+- Tab preview: hide it on selection change
+- History: load more on scroll didn't work: handle fractional values of scrollTop
 - Tabs: desynced order on fast opening new tabs  
 - Tabs: false-positive bottom sticky tabs bar
 - Unsafe index usage in onTabCreated  
@@ -40,11 +50,16 @@
 - Tab: the tab is being selected before close (multipleMiddleClose: true)
 - Tests: tab mock type
 
+### Localization
+
+- De: use infinitives instead of du-imperatives (by [@michi-onl](https://github.com/michi-onl): [#2491](https://github.com/mbnuqw/sidebery/issues/2491))  
+- De: update German translation (by [@michi-onl](https://github.com/michi-onl): [#2490](https://github.com/mbnuqw/sidebery/issues/2490))  
+- Complete Russian localization (by [@Nikitamce](https://github.com/Nikitamce): [#2437](https://github.com/mbnuqw/sidebery/issues/2437))  
+
 ### Performance Improvements
 
-- Some micro optimizations
-- Snapshots: use TextEncoder instead of new Blob to fix heavy GC lag (by [@llc0930](https://github.com/llc0930): [#2441](https://github.com/mbnuqw/sidebery/issues/2441))  
-
+- Use OPFS for snapshots offloading the burden from local storage
+- Micro optimizations here and there...
 
 
 ## v5.6.1 - 2026.07.16
