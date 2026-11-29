@@ -345,6 +345,10 @@
         {
           "version": "5.6.1.8",
           "update_link": "https://github.com/mbnuqw/sidebery/releases/download/v5.6.1/sidebery-5.6.1.8.xpi"
+        },
+        {
+          "version": "5.6.1.9",
+          "update_link": "https://github.com/mbnuqw/sidebery/releases/download/v5.6.1/sidebery-5.6.1.9.xpi"
         }
       ]
     }
