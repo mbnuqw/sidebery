@@ -158,7 +158,7 @@
 // -- Body
 // -
 .Tab .body
-  --tabs-indent-line-color: @css{color-mix(in srgb, var(--frame-bg) 85%, var(--frame-fg) 15%)}
+  --tabs-indent-line-color: var(--frame-fg)
 
   position: relative
   width: 100%
@@ -176,6 +176,7 @@
     left: calc(var(--tabs-indent) / -2)
     width: 1px
     height: calc(100% + var(--tabs-margin))
+    opacity: var(--tabs-lvl-opacity)
     background-color: var(--tabs-indent-line-color)
   &:before
     content: ''
