@@ -1124,7 +1124,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   'settings.mark_window': {
     en: "Add preface to the browser window's title if Sidebery sidebar is active",
     de: 'Präfix dem Fensternamen des Browsers voranstellen, wenn die Sidebery-Seitenleiste geöffnet ist',
-    fr: 'Ajouter un préfixe au titre de la fenêtre du navigateur quand la barre latérale Sidebery est actif',
+    fr: 'Ajouter un préfixe au titre de la fenêtre du navigateur quand la barre latérale Sidebery est active',
     hu: 'Az ablak címében előtag jelzi, ha a Sidebery oldalsáv aktív',
     pl: 'Dodaj przedrostek do tytułu okna przeglądarki jeśli panel boczny Sidebery jest aktywny',
     ru: 'Добавлять префикс к заголовку окна, если боковая панель Sidebery активна',
@@ -3713,7 +3713,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.tabs_tree_limit': {
     en: 'Tabs tree level limit',
     de: 'Maximale Anzahl von Ebenen',
-    fr: 'Niveau d’arborescence maximal des onglets',
+    fr: 'Profondeur maximale de l’arborescence d’onglets',
     hu: 'A fanézet szintkorlátja',
     pl: 'Limit zagnieżdżenia drzewa',
     ru: 'Максимальный уровень вложенности вкладок',
@@ -3744,7 +3744,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.tabs_tree_limit_none': {
     en: 'none',
     de: 'Unbegrenzt',
-    fr: 'aucun',
+    fr: 'aucune',
     hu: 'nincs',
     pl: 'brak',
     ru: 'выкл',
@@ -3935,7 +3935,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.tabs_lvl_dots': {
     en: 'Show marks to indicate tabs sub-tree levels',
     de: 'Markierungen für die Ebenen der Tab-Unterbäume anzeigen',
-    fr: 'Afficher des guides pour indiquer le niveau d’arborescense des onglets',
+    fr: 'Afficher des guides indiquant la profondeur de l’arborescence d’onglets',
     hu: 'Az utódlapok szintjének kijelzése',
     pl: 'Pokaż znaczniki aby wyróżnić poddrzewa kart',
     ru: 'Показывать отметки уровней вложенности',
