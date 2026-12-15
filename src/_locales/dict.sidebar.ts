@@ -1288,7 +1288,7 @@ export const sidebarTranslations: Translations = {
   'notif.switch_to_tab': {
     en: 'Switch to tab',
     de: 'Zu Tab wechseln',
-    fr: `Passer à l'onglet`,
+    fr: 'Basculer sur l’onglet',
     hu: 'Váltás a lapra',
     pl: 'Przełącz na kartę',
     ru: 'Перейти на вкладку',

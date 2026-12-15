@@ -2899,7 +2899,7 @@ export const commonTranslations: Translations = {
   'omnibox.switch_to_panel': {
     en: panelName => `⮞ Switch to "${panelName}" panel`,
     de: panelName => `⮞ Zu Panel "${panelName}" wechseln`,
-    fr: panelName => `⮞ Basculer vers le panneau “${panelName}”`,
+    fr: panelName => `⮞ Basculer sur le panneau “${panelName}”`,
     ru: panelName => `⮞ Переключиться на панель "${panelName}"`,
   },
   'omnibox.move_to_tab': {

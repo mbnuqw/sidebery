@@ -1654,7 +1654,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.omni_switch_to_panel': {
     en: 'Switch to panel...',
     de: 'Zu Panel wechseln...',
-    fr: 'Basculer vers le panneau…',
+    fr: 'Basculer sur le panneau…',
     ru: 'Переключиться на панель...',
   },
   'settings.omni_move_to_panel': {
@@ -2627,7 +2627,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   'settings.search.bookmarks_shortcut': {
     en: 'Switch to bookmarks',
     de: 'Zu Lesezeichen wechseln',
-    fr: 'Basculer vers les marque-pages',
+    fr: 'Basculer sur les marque-pages',
     hu: 'Váltás a könyvjelzőkre',
     pl: 'Przełącz na zakładki',
     ru: 'Перейти к закладкам',
@@ -2638,7 +2638,7 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
   'settings.search.history_shortcut': {
     en: 'Switch to history',
     de: 'Zur Chronik wechseln',
-    fr: 'Basculer vers l’historique',
+    fr: 'Basculer sur l’historique',
     hu: 'Váltás az előzményekre',
     pl: 'Przełącz na historię',
     ru: 'Перейти к истории',
@@ -3179,7 +3179,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.tabs_panel_switch_act_move': {
     en: 'Switch panel after manually moving active tab to another panel',
     de: 'Panel nach manuellem Verschieben des aktiven Tabs in ein anderes Panel wechseln',
-    fr: 'Basculer vers le panneau où l’onglet actif a été manuellement déplacé.',
+    fr: 'Basculer sur le panneau où l’onglet actif a été manuellement déplacé.',
     hu: 'Váltás a célpanelra az aktív lap kézi áthelyezésekor',
     pl: 'Przełącz panel po manualnym przeniesieniu aktywnej karty do innego panelu',
     ru: 'Переключать панель после ручного перемещения активной вкладки на другую панель',
@@ -3190,7 +3190,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.tabs_panel_switch_act_move_auto': {
     en: 'Switch panel after auto moving active tab to another panel',
     de: 'Panel nach automatischem Verschieben des aktiven Tabs in ein anderes Panel wechseln',
-    fr: 'Basculer vers le panneau où l’onglet actif a été automatiquement déplacé.',
+    fr: 'Basculer sur le panneau où l’onglet actif a été automatiquement déplacé.',
     hu: 'Váltás a célpanelra az aktív lap automatikus áthelyezésekor',
     pl: 'Przełącz panel po automatycznym przeniesieniu aktywnej karty do innego panelu',
     ru: 'Переключать панель после автоматического перемещения активной вкладки на другую панель',
