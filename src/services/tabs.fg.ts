@@ -2747,6 +2747,8 @@ export async function paste(dst: T.DstPlaceInfo) {
       browser.search.search({ query, disposition: 'NEW_TAB' })
     } else {
       const conf: browser.tabs.CreateProperties = {
+        // Not the new tab page: if an addon provides it, the search load below is often lost
+        url: 'about:blank',
         active: false,
         index: dst.index,
         windowId: Windows.id,

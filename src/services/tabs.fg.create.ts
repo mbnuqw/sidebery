@@ -274,6 +274,8 @@ export async function createFromDragEvent(e: DragEvent, dst: DstPlaceInfo): Prom
     if (dst.inside && +dst.parentId > -1 && e.shiftKey) tabId = dst.parentId
     else {
       const conf: browser.tabs.CreateProperties = {
+        // Not the new tab page: if an addon provides it, the search load below is often lost
+        url: 'about:blank',
         active: Settings.state.dndActSearchTab,
         index: dst.index,
         cookieStoreId: container?.id,
