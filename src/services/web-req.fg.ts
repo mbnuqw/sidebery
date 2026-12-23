@@ -26,7 +26,18 @@ function onBeforeRequestHandler(info: browser.webRequest.ReqDetails): optBlockin
     const reopenInContainer = tab.reopenOnFirstRequestInContainer
     tab.reopenOnFirstRequestInContainer = undefined
 
-    if (panel.newTabCtx === reopenInContainer && info.method === 'GET') {
+    // The tab may be moved to another panel by a URL rule, in that case the
+    // new tab container of that panel should be taken into account
+    let dstPanel = panel
+    const rule = !tab.pinned ? Tabs.findMoveRule({ ...tab, url: info.url }) : undefined
+    if (rule && (rule.urlStr || rule.urlRE)) {
+      const rulePanel = Sidebar.panelsById[rule.panelId]
+      if (Utils.isTabsPanel(rulePanel)) dstPanel = rulePanel
+    }
+    const ctxMatched =
+      panel.newTabCtx === reopenInContainer && dstPanel.newTabCtx === reopenInContainer
+
+    if (ctxMatched && info.method === 'GET') {
       const dst = { panelId: tab.panelId, containerId: reopenInContainer, parentId: tab.parentId }
       const item = { id: tab.id, url: info.url, active: tab.active, index: tab.index }
       Tabs.reopen([item], dst)
