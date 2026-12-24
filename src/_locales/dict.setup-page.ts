@@ -2994,22 +2994,22 @@ Przykłady: "*", "ctrl+$", "ctrl+alt+g"`,
     ja: 'バッジのルール',
   },
   'settings.tabs_badge_rules_note': {
-    en: `A newline-separated list of badge rules. Each rule consists of optional parameters separated by a semicolon and a space: \`; \`.
-Examples:
-\`\`\`
-title:\\((?<v>\\d+)\\)|\\[(?<v>\\d+)\\]; urgent
-minIdleTime:5000; urgent
-url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
-\`\`\`
-Available parameters:
-- \`url:{RegExp}\` and/or \`title:{RegExp}\`: A regular expression to match the tab and optionally retrieve the badge value via a named group: \`(?<v>...)\`. If your \`{RegExp}\` contains a semicolon followed by a space \`; \`, escape the space with a backslash: \`;\\ \`. The default \`{RegExp}\` is an empty string, so any URL or title will match if these parameters are omitted. A badge without a value is ignored for unloaded or active tabs and is reset when the tab unloads or becomes active.
-- \`bg:{Color}\` and/or \`fg:{Color}\`: The color of the badge background or text.
-- \`urgent\`: Makes the badge urgent and propagates this status to parent elements (folded tabs, inactive panels). Ignored for unloaded and active tabs. After tab activation: a badge without a value will be hidden completely, and a badge with the value will be downgraded to a normal badge.
-- \`notify\`: Shows a notification.
-- \`pinned\`: Applies the rule only to pinned tabs.
-- \`normal\`: Applies the rule only to non-pinned tabs.
-- \`value:{Text}\`: Sets a static value for the badge.
-- \`minIdleTime:{Milliseconds}\`: Applies the rule when the tab title changes after the tab has been idle for at least \`{Milliseconds}\`.`,
+    en: 'A newline-separated list of badge rules. Each rule consists of optional parameters separated by a semicolon and a space: `; `.\
+Examples:\
+```\
+title:\\((?<v>\\d+)\\)|\\[(?<v>\\d+)\\]; urgent\
+minIdleTime:5000; urgent\
+url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000\
+```\
+Available parameters:\
+- `url:{RegExp}` and/or `title:{RegExp}`: A regular expression to match the tab and optionally retrieve the badge value via a named group: `(?<v>...)`. If your `{RegExp}` contains a semicolon followed by a space `; `, escape the space with a backslash: `;\\ `. The default `{RegExp}` is an empty string, so any URL or title will match if these parameters are omitted. A badge without a value is ignored for unloaded or active tabs and is reset when the tab unloads or becomes active.\
+- `bg:{Color}` and/or `fg:{Color}`: The color of the badge background or text.\
+- `urgent`: Makes the badge urgent and propagates this status to parent elements (folded tabs, inactive panels). Ignored for unloaded and active tabs. After tab activation: a badge without a value will be hidden completely, and a badge with the value will be downgraded to a normal badge.\
+- `notify`: Shows a notification.\
+- `pinned`: Applies the rule only to pinned tabs.\
+- `normal`: Applies the rule only to non-pinned tabs.\
+- `value:{Text}`: Sets a static value for the badge.\
+- `minIdleTime:{Milliseconds}`: Applies the rule when the tab title changes after the tab has been idle for at least `{Milliseconds}`.',
     de: `Eine durch Zeilenumbrüche getrennte Liste von Badge-Regeln. Jede Regel besteht aus optionalen Parametern, getrennt durch ein Semikolon und ein Leerzeichen: \`; \`.
 Beispiele:
 \`\`\`
