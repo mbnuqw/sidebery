@@ -191,7 +191,7 @@ export const commonTranslations: Translations = {
   'panel.bookmarks.req_perm': {
     en: 'Bookmarks panel requires "Bookmarks" permission.',
     de: 'Lesezeichen-Panel erfordert "Lesezeichen"-Berechtigung',
-    fr: 'Le panneau de marque-pages requiert la permission “Marque-pages”',
+    fr: 'Le panneau de marque-pages requiert la permission «Marque-pages»',
     hu: 'A könyvjelzők eléréséhez engedély szükséges.',
     pl: 'Panel zakładek wymaga pozwolenia "Zakładki".',
     ru: 'Панель закладок требует разрешения "Закладки".',
@@ -228,7 +228,7 @@ export const commonTranslations: Translations = {
   'panel.history.req_perm': {
     en: 'History panel requires "History" permission.',
     de: 'Chronik-Panel erfordert "Chronik"-Berechtigung',
-    fr: 'Le panneau d’historique requiert la permission “Historique”',
+    fr: 'Le panneau d’historique requiert la permission «Historique»',
     hu: 'Az előzmények eléréséhez engedély szükséges.',
     pl: 'Panel historii wymaga pozwolenia "Historia".',
     ru: 'Панель истории требует разрешения "История".',
@@ -656,7 +656,7 @@ export const commonTranslations: Translations = {
   'popup.new_tab_shortcuts.title': {
     en: 'New Tab Shortcuts',
     de: '"Neuer Tab"-Verknüpfungen',
-    fr: 'Raccourcis “Nouvel onglet”',
+    fr: 'Raccourcis «Nouvel onglet»',
     hu: 'Új lap parancsikonjai',
     pl: 'Skróty nowej karty',
     ru: 'Ярлыки новой вкладки',
@@ -815,7 +815,7 @@ export const commonTranslations: Translations = {
   'popup.tab_move_rules.rule_url_label': {
     en: 'If tab has URL ("substring" or "/RegExp/")',
     de: 'Wenn die URL des Tabs folgendes enthält ("Zeichenkette" oder "/RegExp/")',
-    fr: 'Si l’onglet a l’URL (“sous-chaine” ou “/RegExp/”)',
+    fr: 'Si l’onglet a l’URL («sous-chaine» ou «/RegExp/»)',
     hu: 'Ha az URL illeszkedik ("szövegrészlet" vagy /RegExp/)',
     pl: 'Jeśli karta ma URL ("substring" or "/RegExp/")',
     ru: 'Если вкладка имеет URL-адрес ("подстрока" или "/RegExp/")',
@@ -957,7 +957,7 @@ export const commonTranslations: Translations = {
   'popup.tab_reopen_rules.rule_url_label': {
     en: 'If tab has URL ("substring" or "/RegExp/")',
     de: 'Wenn die URL des Tabs folgendes enthält ("Zeichenkette" oder "/RegExp/")',
-    fr: 'Si l’onglet a l’URL (“sous-chaine” ou “/RegExp/”)',
+    fr: 'Si l’onglet a l’URL («sous-chaine» ou «/RegExp/»)',
     hu: 'Ha az URL illeszkedik ("szövegrészlet" vagy /RegExp/)',
     pl: 'Jeśli karta ma URL ("substring" or /"RegExp/")',
     ru: 'Если вкладка имеет URL-адрес ("подстрока" или "/RegExp/")',
@@ -968,7 +968,7 @@ export const commonTranslations: Translations = {
   'popup.tab_reopen_rules.rule_suffix_include': {
     en: n => `...reopen it in "${n}" container`,
     de: n => `...in Umgebung "${n}" neu öffnen`,
-    fr: n => `…le rouvrir dans le conteneur “${n}”`,
+    fr: n => `…le rouvrir dans le conteneur «${n}»`,
     hu: n => `…újranyitás ebben a konténerben: ${n}`,
     pl: n => `...otwórz ponownie w kontenrze "${n}"`,
     ru: n => `...открыть ee в контейнере "${n}"`,
@@ -979,7 +979,7 @@ export const commonTranslations: Translations = {
   'popup.tab_reopen_rules.rule_suffix_exclude': {
     en: n => `...and it is in "${n}" container, reopen it in default container.`,
     de: n => `...und sich in der Umgebung "${n}" befindet, in Standardumgebung neu öffnen.`,
-    fr: n => `…et il est dans le conteneur “${n}”, le rouvrir dans le conteneur par défaut.`,
+    fr: n => `…et il est dans le conteneur «${n}», le rouvrir dans le conteneur par défaut.`,
     hu: n => `…és a jelenlegi konténere „${n}”, akkor újranyitás az alapértelmezett konténerben.`,
     pl: n => `...i jest w kontenerze "${n}", otwórz w domyślnym kontenerze.`,
     ru: n => `...и она находится в контейнере "${n}", открыть ее в контейнере по умолчанию.`,
@@ -1045,7 +1045,7 @@ export const commonTranslations: Translations = {
   'popup.url_rules.custom_match_placeholder': {
     en: '"substring" or "/RegExp/"',
     de: '"Zeichenkette" oder "/RegExp/"',
-    fr: '“sous-chaine” ou “/RegExp/”',
+    fr: '«sous-chaine» ou «/RegExp/»',
     hu: '"szövegrészlet" vagy /RegExp/',
     pl: '"substring" lub "/RegExp/"',
     ru: '"подстрока" или "/RegExp/"',
@@ -2881,7 +2881,7 @@ export const commonTranslations: Translations = {
   'omnibox.reopen_in_ctr': {
     en: ctrName => `⭮ Reopen an active tab in "${ctrName}" container`,
     de: ctrName => `⭮ Aktiven Tab in Umgebung "${ctrName}" neu öffnen`,
-    fr: ctrName => `⭮ Réouvrir un onglet actif dans le conteneur “${ctrName}”`,
+    fr: ctrName => `⭮ Réouvrir un onglet actif dans le conteneur «${ctrName}»`,
     ru: ctrName => `⭮ Переоткрыть активную вкладку в контейнере "${ctrName}"`,
   },
   'omnibox.reopen_in_ctr.default_ctr_name': {
@@ -2893,19 +2893,19 @@ export const commonTranslations: Translations = {
   'omnibox.move_to_panel': {
     en: panelName => `↔ Move an active tab to "${panelName}" panel`,
     de: panelName => `↔ Aktiven Tab in Panel "${panelName}" verschieben`,
-    fr: panelName => `↔ Déplacer un onglet actif dans le panneau “${panelName}”`,
+    fr: panelName => `↔ Déplacer un onglet actif dans le panneau «${panelName}»`,
     ru: panelName => `↔ Переместить активную вкладку в панель "${panelName}"`,
   },
   'omnibox.switch_to_panel': {
     en: panelName => `⮞ Switch to "${panelName}" panel`,
     de: panelName => `⮞ Zu Panel "${panelName}" wechseln`,
-    fr: panelName => `⮞ Basculer vers le panneau “${panelName}”`,
+    fr: panelName => `⮞ Basculer sur le panneau «${panelName}»`,
     ru: panelName => `⮞ Переключиться на панель "${panelName}"`,
   },
   'omnibox.move_to_tab': {
     en: tabTitle => `↕ Move an active tab to group: "${tabTitle}"`,
     de: tabTitle => `↕ Aktiven Tab in Gruppe verschieben: "${tabTitle}"`,
-    fr: tabTitle => `↕ Déplacer un onglet actif dans le groupe: “${tabTitle}”`,
+    fr: tabTitle => `↕ Déplacer un onglet actif dans le groupe: «${tabTitle}»`,
     ru: tabTitle => `↕ Переместить активную вкладку в группу: "${tabTitle}"`,
   },
 }
