@@ -3026,6 +3026,22 @@ Verfügbare Parameter:
 - \`normal\`: Wendet die Regel nur auf nicht angeheftete Tabs an.
 - \`value:{Text}\`: Legt einen festen Wert für das Badge fest.
 - \`minIdleTime:{Milliseconds}\`: Wendet die Regel an, wenn sich der Tab-Titel ändert, nachdem der Tab mindestens \`{Milliseconds}\` lang unbenutzt war.`,
+    fr: 'Liste de règles de badge, une par ligne. Une règle est composée de paramètres optionnels séparés par un point-virgule suivi d’une espace: `; `.\
+Exemples:\
+```\
+title:\\((?<v>\\d+)\\)|\\[(?<v>\\d+)\\]; urgent\
+minIdleTime:5000; urgent\
+url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000\
+```\
+Paramètres disponibles:\
+- `url:{RegExp}` et/ou `title:{RegExp}`: une expression rationelle (RegExp) pour filtrer l’onglet et optionnellement récupérer la valeur du badge via un groupe nommé: `(?<v>...)`. Si la `{RegExp}` contient un point-virgule suivi d’une espace `; `, échappez l’espace avec un antislash: `;\\ `. La `{RegExp}` par défaut est une chaine vide, donc n’importe quelle URL ou titre correspondra si ces paramètres sont omis. Un badge sans valeur est ignoré pour les onglets déchargés ou actifs et réinitialisé quand l’onglet se décharge ou devient actif.\
+- `bg:{Couleur}` et/ou `fg:{Couleur}`: la couleur du fond (bg) ou du texte (fg) du badge.\
+- `urgent`: rend le badge urgent et propage ce statut aux éléments parents (onglets repliés, panneaux inactifs). Ignoré pour les onglets déchargés et actifs. Après l’activation de l’onglet: un badge sans valeur sera caché complètement, et un badge avec la valeur sera rétrogradé en badge normal.\
+- `notify`: montre une notification.\
+- `pinned`: applique la règle uniquement aux onglets épinglés.\
+- `normal`: applique la règle uniquement aux onglets non-épinglés.\
+- `value:{Texte}`: définit une valeur statique pour le badge.\
+- `minIdleTime:{Millisecondes}`: applique la règle quand le titre de l’onglet change après une période d’inactivité d’au moins `{Millisecondes}`.',
     ru: `Список правил для бейджей, разделенных новой строкой. Каждое правило состоит из необязательных параметров, разделенных точкой с запятой и пробелом: \`; \`.
 Примеры:
 \`\`\`
@@ -3313,22 +3329,27 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.sticky_active_tab': {
     en: 'Sticky active tab',
     de: 'Aktiven Tab beim Scrollen sichtbar halten',
+    fr: 'Garder l’onglet actif visible lors du scroll',
   },
   'settings.tabs_title_lines_max': {
     en: 'Max count of title lines',
     de: 'Maximale Anzahl von Titelzeilen',
+    fr: 'Nombre maximal de lignes de titre',
   },
   'settings.tabs_title_lines_br': {
     en: 'Break the title by',
     de: 'Zeilenumbruch im Titel',
+    fr: 'Couper le titre par',
   },
   'settings.tabs_title_lines_br_w': {
     en: 'words',
     de: 'Wortweise',
+    fr: 'mots',
   },
   'settings.tabs_title_lines_br_c': {
     en: 'characters',
     de: 'Zeichenweise',
+    fr: 'caractères',
   },
 
   // - New tab position
@@ -3755,9 +3776,9 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.sticky_ancestor_tabs': {
     en: 'Sticky ancestor tabs of the active tab',
     de: 'Übergeordnete Tabs des aktiven Tabs beim Scrollen sichtbar halten',
+    fr: 'Garder visibles les onglets parents de l’onglet actif',
     // TODO: Updated, translation is needed
     // de: 'Fixierte übergeordnete Tabs',
-    // fr: 'Onglets ancêtres fixes',
     // hu: 'Rögzített felmenő lapok',
     // pl: 'Przypięte karty nadrzędne',
     // ru: 'Закреплённые вкладки-предки', // TODO: Закреплённые already used for pinned
@@ -3768,9 +3789,9 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.sticky_ancestor_tabs_limit': {
     en: 'Depth limit',
     de: 'Maximale Tiefe',
+    fr: 'Profondeur maximale',
     // TODO: Updated, need translation
     // de: 'Maximale Tiefe der fixierten übergeordneten Tabs',
-    // fr: 'Limite de profondeur des onglets ancêtres fixes',
     // hu: 'A rögzített felmenő lapok mélységkorlátja',
     // pl: 'Limit głębokości przypiętych kart nadrzędnych',
     // ru: 'Максимальная глубина закреплённых вкладок-предков',
@@ -3796,7 +3817,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.sticky_ancestor_tabs_limit_none': {
     en: 'none',
     de: 'Unbegrenzt',
-    fr: 'aucun',
+    fr: 'aucune',
     hu: 'nincs',
     pl: 'brak',
     ru: 'выкл',
@@ -3807,14 +3828,17 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.sticky_ancestor_tabs_layout': {
     en: 'Layout',
     de: 'Anordnung',
+    fr: 'Disposition',
   },
   'settings.sticky_ancestor_tabs_layout_col': {
     en: 'vertical',
     de: 'Vertikal',
+    fr: 'verticale',
   },
   'settings.sticky_ancestor_tabs_layout_row': {
     en: 'horizontal',
     de: 'Horizontal',
+    fr: 'horizontale',
   },
   'settings.auto_fold_tabs': {
     en: 'Auto fold tabs branch on expanding another branch',
