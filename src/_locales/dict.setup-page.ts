@@ -136,7 +136,7 @@ export const setupPageTranslations: Translations = {
   'container.rules_include_tooltip': {
     en: 'Reopen tabs with matched URLs in this container.\nNewline separated list of "substrings" or "/regex/":\n    example.com\n    /^(some)?regex$/\n    ...',
     de: 'Tabs mit passender URL in dieser Umgebung neu öffnen.\nMit Zeilenumbrüchen getrennte Liste von "Zeichenketten" oder "/RegEx/":\n    example.com\n    /^(some)?regex$/\n    ...',
-    fr: 'Rouvrir les onglets dont l’URL correspond dans ce conteneur.\nListe de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:\n    example.com\n    /^(une)?regex$/\n    …',
+    fr: 'Rouvrir les onglets dont l’URL correspond dans ce conteneur.\nListe de «sous-chaines» ou «/RegExp/» avec une entrée par ligne:\n    example.com\n    /^(une)?regex$/\n    …',
     hu: 'Az illeszkedő URL-ek újranyitása ebben a konténerben.\nSoronként egy-egy "szövegrészlet" vagy /RegExp/:\n    pelda.hu\n    /^(szabályos)?kifejezés$/\n    …',
     pl: 'Otwórz ponownie karty z pasującymi URL w tym kontenerze.\nLista "substrings" lub "/regex/ oddzielona nowymi liniami:\n    example.com\n    /^(some)?regex$/\n    ...',
     ru: 'Переоткрывать вкладки с совпадающими url в этом контейнере.\nПострочный список правил "substrings" или "/regex/":\n    example.com\n    /^(some)?regex$/\n    ...',
@@ -161,7 +161,7 @@ export const setupPageTranslations: Translations = {
     en: 'Reopen tabs with matched URL in default container.\nNewline separated list of "substrings" or "/regex/":\n    example.com\n    /^(some)?regex$/\n    ...',
     de: 'Tabs mit passender URL in Standardumgebung neu öffnen.\nMit Zeilenumbrüchen getrennte Liste von "Zeichenketten" oder "/RegEx/":\n    example.com\n    /^(some)?regex$/\n    ...',
     fr: `Rouvrir les onglets dont l’URL correspond dans le conteneur par défaut.
-Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
+Liste de «sous-chaines» ou «/RegExp/» avec une entrée par ligne:
     example.com
     /^(une)?regex$/\n
     …`,
@@ -251,7 +251,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   'panel.custom_icon_note': {
     en: 'Text value syntax: "text::color::CSS-font-value"',
     de: 'Textwerte-Syntax: "Text::Farbe::CSS-Schriftart-Wert"',
-    fr: 'Syntaxe du champ de texte: “text::couleur::valeur-CSS-de-font”',
+    fr: 'Syntaxe du champ de texte: «text::couleur::valeur-CSS-de-font»',
     hu: 'A szöveg szintaxisa: szöveg::szín::CSS-betűkészlet-leírás',
     pl: 'Składnia zmiennej tekstowej: "tekst::kolor::CSS-font-value"',
     ru: 'Синтаксис текстового значения: "символы::CSS-цвет::CSS-шрифт"',
@@ -465,7 +465,7 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   'panel.new_tab_shortcuts': {
     en: 'Additional "New tab" shortcuts',
     de: 'Zusätzliche "Neuer Tab"-Schaltflächen',
-    fr: 'Raccourcis de “Nouvel onglet” supplémentaires',
+    fr: 'Raccourcis de «Nouvel onglet» supplémentaires',
     hu: 'További „Új lap” parancsikonok',
     pl: 'Dodatkowe skróty "Nowa karta"',
     ru: 'Дополнительные кнопки для создания новой вкладки',
@@ -847,7 +847,8 @@ Liste de “sous-chaines” ou “/RegExp/” avec une entrée par ligne:
   'settings.nav_settings_mouse_new_tab_button': {
     en: 'New Tab button actions',
     de: 'Aktionen mit "Neuer Tab"-Schaltflächen',
-    fr: 'Action du bouton “Nouvel\u00A0onglet”',
+    // Use no-break space to keep «Nouvel Onglet» on the same line
+    fr: 'Action du bouton «Nouvel\u00A0onglet»',
     hu: 'Az „Új lap” gomb műveletei',
     pl: 'Akcje przycisku nowej karty',
     ru: 'Взаимодействия с кнопкой "Новая вкладка"',
@@ -1216,8 +1217,8 @@ Available variables: %B - a list mark (bullet); %CT - custom title or title; %T 
     de: `Um diese Funktion zu nutzen, aktivieren Sie die Option "Kopieren nach Vorlagen..." im Kontextmenü-Editor oder legen Sie eine Tastenbelegung fest.
 Vorlagen werden zeilenweise im Format "Vorlagenname:Vorlage" (ohne Anführungszeichen) angegeben.
 Verfügbare Variablen: %B - Aufzählungszeichen; %CT - benutzerdefinierter Titel oder Titel; %T - Titel; %U - URL`,
-    fr: `Pour utiliser cette fonctionnalité, activez l’option “Copier avec un modèle” dans l’éditeur de menus contextuels ou définissez un raccourci clavier.
-    Les modèles s’écrivent un par ligne sous la forme “Nom du modèle:Modèle” (sans les guillemets).`,
+    fr: `Pour utiliser cette fonctionnalité, activez l’option «Copier avec un modèle» dans l’éditeur de menus contextuels ou définissez un raccourci clavier.
+    Les modèles s’écrivent un par ligne sous la forme «Nom du modèle:Modèle» (sans les guillemets).`,
     ru: `Чтобы использовать эту функцию, включите параметр "Копировать по шаблонам..." в редакторе контекстного меню или задайте горячие клавиши.
 Шаблоны записываются построчно в формате "Название шаблона:Шаблон" (без кавычек).
 Доступные переменные: %B - маркер списка (bullet); %CT - кастомный заголовок или заголовок; %T - заголовок; %U - URL`,
@@ -1633,9 +1634,9 @@ You can also set prefixes for each command type for faster navigation. Starting 
     de: `Setzen Sie zunächst den Fokus in die Adressleiste (Strg+L/Cmd+L), geben Sie "=" gefolgt von einem Leerzeichen ein und tippen Sie dann den Namen der gewünschten Umgebung, des Panels oder der Gruppe (Groß-/Kleinschreibung wird ignoriert). Wählen Sie den gewünschten Befehl aus der Liste oder drücken Sie einfach die Eingabetaste, um den ersten zu verwenden.
 
 Sie können außerdem für jeden Befehlstyp ein Präfix festlegen, um schneller zu navigieren. Beginnt Ihre Eingabe (nach "=" und Leerzeichen) mit Zeichen aus dem festgelegten Präfix, erhalten Befehle dieses Typs eine höhere Priorität.`,
-    fr: `Pour commencer, mettez le focus sur la barre d’adresse (Ctrl+L/Cmd+L), entrez “=” suivi d’une espace, puis tapez le nom du conteneur/panneau/groupe cible (insensible à la casse). Choisissez la commande dans la liste ou appuyez juste sur Entrée pour utiliser la première.
+    fr: `Pour commencer, mettez le focus sur la barre d’adresse (Ctrl+L/Cmd+L), entrez «=» suivi d’une espace, puis tapez le nom du conteneur/panneau/groupe cible (insensible à la casse). Choisissez la commande dans la liste ou appuyez juste sur Entrée pour utiliser la première.
 
-Vous pouvez également définir des préfixes pour chaque type de commande pour une navigation plus rapide. Commencer votre requête (après le “=” et l’espace) avec un des préfixes configurés donnera aux commandes de ce type une plus grande priorité`,
+Vous pouvez également définir des préfixes pour chaque type de commande pour une navigation plus rapide. Commencer votre requête (après le «=» et l’espace) avec un des préfixes configurés donnera aux commandes de ce type une plus grande priorité`,
     ru: `Чтобы начать, активируйте адресную строку (Ctrl+L / Cmd+L), затем введите "=" и пробел, после чего начните вводить имя целевого контейнера/панели/группы (без учета регистра). Выберите нужную команду из списка или нажмите Enter, чтобы использовать первую.
 Вы также можете задать префиксы для каждого типа команд для более быстрой навигации. Начало вашего запроса (после "=" и пробела) с любых символов из настроенного префикса даст командам этого типа более высокий приоритет.`,
   },
@@ -1887,7 +1888,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.nav_bar_enabled_inline_note': {
     en: 'Note: "In one line" mode is enabled, so the navigation bar elements will be separated into two groups: panels (on the left) and buttons (on the right)',
     de: 'Hinweis: Der Modus „In einer Zeile“ ist aktiviert, sodass die Elemente der Navigationsleiste in zwei Gruppen unterteilt werden: Panels (links) und Schaltflächen (rechts)',
-    fr: 'Remarque : le mode « Sur une seule ligne » est activé, les éléments de la barre de navigation seront donc séparés en deux groupes : les panneaux (à gauche) et les boutons (à droite)',
+    fr: 'Remarque: le mode «Sur une seule ligne» est activé, les éléments de la barre de navigation seront donc séparés en deux groupes: les panneaux (à gauche) et les boutons (à droite)',
     hu: 'Megjegyzés: Az „Egy sorban” mód engedélyezve van, így a navigációs sáv elemei két csoportra lesznek felosztva: panelek (bal oldalon) és gombok (jobb oldalon)',
     pl: 'Uwaga: Tryb „W jednej linii” jest włączony, więc elementy paska nawigacyjnego zostaną podzielone na dwie grupy: panele (po lewej stronie) i przyciski (po prawej stronie)',
     ru: 'Примечание: включен режим «В одной строке», поэтому элементы панели навигации будут разделены на две группы: панели (слева) и кнопки (справа)',
@@ -2087,7 +2088,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
     de: name =>
       `Panel "${name}" löschen?\nAlle Tabs dieses Panels werden dem nächsten Tab-Panel zugeordnet.`,
     fr: name =>
-      `Supprimer le panneau “${name}”?\nTous les onglets de ce panneau seront assignés au panneau d’onglets le plus proche.`,
+      `Supprimer le panneau «${name}»?\nTous les onglets de ce panneau seront assignés au panneau d’onglets le plus proche.`,
     hu: name =>
       `Törölhető a panel: „${name}”?\nA panel minden lapja átkerül a legközelebbi lappanelra.`,
     pl: name =>
@@ -2102,7 +2103,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.nav_rm_bookmarks_panel_confirm': {
     en: name => `Delete "${name}" panel?`,
     de: name => `Panel "${name}" löschen?`,
-    fr: name => `Supprimer le panneau “${name}”?`,
+    fr: name => `Supprimer le panneau «${name}»?`,
     hu: name => `Törölhető a panel: „${name}”?`,
     pl: name => `Usunąć panel ${name}"?`,
     ru: name => `Удалить панель "${name}"?`,
@@ -2181,7 +2182,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.container_remove_confirm': {
     en: name => `Are you sure you want to delete "${name}" container?`,
     de: name => `Möchten Sie die Umgebung "${name}" wirklich löschen?`,
-    fr: name => `Voulez-vous vraiment supprimer le conteneur “${name}”?`,
+    fr: name => `Voulez-vous vraiment supprimer le conteneur «${name}»?`,
     hu: name => `Biztos törölhető a konténer: „${name}”?`,
     pl: name => `Jesteś pewny, że chcesz usunąć kontener "${name}"?`,
     ru: name => `Вы действительно хотите удалить контейнер "${name}"?`,
@@ -2374,7 +2375,7 @@ Vous pouvez également définir des préfixes pour chaque type de commande pour 
   'settings.settings.dnd_outside_note': {
     en: 'Press the "Alt" key before dragging to invert this option',
     de: '"Alt"-Taste vor dem Ziehen gedrückt halten, um diese Option zu invertieren',
-    fr: 'Appuyer sur “Alt” avant de démarrer le glisser-déposer pour inverser cet action',
+    fr: 'Appuyer sur «Alt» avant de démarrer le glisser-déposer pour inverser cet action',
     hu: 'A húzás megkezdése előtt az „Alt” billentyű lenyomása felcseréli a beállítást',
     pl: 'Wciśniej klawisz "Alt" przed przenoszeniem aby odwrócić tą opcję',
     ru: 'Нажмите клавишу «Alt» перед перетаскиванием, чтобы инвертировать эту опцию',
@@ -2610,7 +2611,7 @@ Examples: "*", "ctrl+$", "ctrl+alt+g"`,
     de: `Verfügbare Modifikatoren: ctrl, alt, cmd
 Beispiele: "*", "ctrl+$", "ctrl+alt+g"`,
     fr: `Modificateurs disponibles: ctrl, alt, cmd
-Exemple: “*”, “ctrl+$”, “ctrl+alt+g”`,
+Exemple: «*», «ctrl+$», «ctrl+alt+g»`,
     hu: `Lehetséges módosítók: ctrl, alt, cmd
 Például: „*”, „ctrl+$”, „ctrl+alt+g”`,
     pl: `Dostępne modyfikatory: ctrl, alt, cmd
@@ -3272,7 +3273,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.show_new_tab_btns': {
     en: 'Show new tab buttons',
     de: '"Neuer Tab"-Schaltflächen anzeigen',
-    fr: 'Afficher le bouton “Nouvel onglet”',
+    fr: 'Afficher le bouton «Nouvel onglet»',
     hu: '„Új lap” gombok megjelenítése',
     pl: 'Pokaż przyciski nowej karty',
     ru: 'Показывать кнопки создания новых вкладок',
@@ -4633,7 +4634,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.auto_rm_other': {
     en: 'Auto-delete on opening bookmarks from the "Other Bookmarks" folder',
     de: 'Lesezeichen aus dem Ordner "Weitere Lesezeichen" beim Öffnen automatisch löschen',
-    fr: 'Supprimer automatiquement à l’ouverture de marque-pages du dossier “Autres marque-pages”',
+    fr: 'Supprimer automatiquement à l’ouverture de marque-pages du dossier «Autres marque-pages»',
     hu: 'Az „Egyéb könyvjelzők” mappából megnyitott könyvjelző automatikus törlése',
     pl: 'Automatyczne usuwanie otwartch zakłądek z folderu "Inne Zakładki"',
     ru: 'Удалять открываемые закладки из папки "Другие закладки"',
@@ -5048,7 +5049,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.appearance_notes': {
     en: '- To apply theme color to Sidebery buttons in browser interface set "svg.context-properties.content.enabled" to "true" in about:config page.',
     de: '- Um die Theme-Farbe auf Sidebery-Schaltflächen in der Browseroberfläche anzuwenden, setzen Sie "svg.context-properties.content.enabled" auf "true" auf der Seite "about:config".',
-    fr: '– Pour appliquer le thème de couleurs aux boutons de Sidebery dans l’interface du navigateur, définissez “svg.context-properties.content.enabled” à “true” dans la page “about:config”',
+    fr: '– Pour appliquer le thème de couleurs aux boutons de Sidebery dans l’interface du navigateur, définissez «svg.context-properties.content.enabled» à «true» dans la page «about:config»',
     hu: 'A gombokra vonatkozó témaszínek alkalmazásához a böngésző about:config lapján az „svg.context-properties.content.enabled” beállításnak „true” értéket kell adni.',
     pl: '- Aby zastosować schemat kolorystyczny do przycisków Sidebery w interfejsie przeglądarki, ustaw "svg.context-properties.content.enabled" na "true" na stronie about:config.',
     ru: '- Чтобы применить цвет темы к кнопкам Sidebery в интерфейсе браузера, установите «svg.context-properties.content.enabled» в «true» на странице about:config.',
@@ -5797,7 +5798,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.tab_close_middle_click': {
     en: 'Middle click on close tab button',
     de: 'Mittelklick auf "Schließen"-Schaltfläche',
-    fr: 'Clic milieu sur le bouton de fermeture d’onglet”',
+    fr: 'Clic milieu sur le bouton de fermeture d’onglet',
     hu: 'Középső kattintás a lapbezáró gombon',
     pl: 'Środkowy przycisk myszy na przycisk zamykania karty',
     ru: 'Нажатие средней кнопкой мыши по кнопке закрытия вкладки',
@@ -6130,7 +6131,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.mouse.new_tab_middle_click_action': {
     en: 'Middle click on New Tab button',
     de: 'Mittelklick auf "Neuer Tab"-Schaltfläche',
-    fr: 'Clic milieu sur le bouton “Nouvel onglet”',
+    fr: 'Clic milieu sur le bouton «Nouvel onglet»',
     hu: 'Középső kattintás az „Új lap” gombon',
     pl: 'Środkowy przycisk myszy na przycisk tworzenia nowej karty',
     ru: 'Средний клик по кнопке "Новая вкладка"',
@@ -6686,7 +6687,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
 - Um sicherzustellen, dass die Daten auf den Firefox-Synchronisierungsserver hochgeladen werden, müssen Sie in den Firefox-Einstellungen oder in Ihrem Profil im Hauptmenü (die Schaltfläche mit den drei Strichen) auf die Schaltfläche „Jetzt synchronisieren“ klicken.`,
     fr: `Notes:
 – Vous devez être connecté·e à votre compte Firefox pour que ça fonctionne.
-– Pour vous assurer que les données sont bien envoyées aux serveurs de Firefox Sync, cliquez sur le bouton “Synchroniser maintenant” dans les paramètres de Firefox ou dans votre profil dans le menu principal (le bouton avec les trois traits).`,
+– Pour vous assurer que les données sont bien envoyées aux serveurs de Firefox Sync, cliquez sur le bouton «Synchroniser maintenant» dans les paramètres de Firefox ou dans votre profil dans le menu principal (le bouton avec les trois traits).`,
     hu: `Megjegyzések:
 - A működéséhez be kell jelentkeznie a Firefox fiókba
 - Annak érdekében, hogy az adatok feltöltésre kerüljenek a Firefox szinkronizáló szerverére, meg kell nyomnia a "Szinkronizálás most" gombot a Firefox beállításainál vagy a profiljában a főmenüben (háromsoros gomb).`,
@@ -6841,7 +6842,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.sync_gd_api_scope': {
     en: '6. Add the following scopes in the Data Access section:',
     de: '6. Im Abschnitt "Datenzugriff" folgende Bereiche hinzufügen:',
-    fr: '6. Ajouter les portées dans la section “Accès aux données”:',
+    fr: '6. Ajouter les portées dans la section «Accès aux données»:',
     ru: '6. Добавьте следующие области доступа в разделе "Доступ к данным":',
     zh_CN: '6. 在数据访问添加以下范围：',
     zh_TW: '6. 在資料存取權新增以下範圍：',
@@ -7038,7 +7039,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
 - um sicherzugehen, dass die Daten auf die Firefox-Synchronisationsserver hochgeladen werden, müssen Sie in den Firefox-Einstellungen oder in Ihrem Profil im Hauptmenü (Drei-Striche-Menü) auf "Jetzt synchronisieren" drücken`,
     fr: `Sidebery utilise la synchronisation de Firefox donc:
 – Vous devez être connecté·e à votre compte Firefox pour que ça fonctionne.
-– Pour vous assurer que les données sont bien envoyées aux serveurs de Firefox Sync, cliquez sur le bouton “Synchroniser maintenant” dans les paramètres de Firefox ou dans votre profil dans le menu principal (le bouton avec les trois lignes).`,
+– Pour vous assurer que les données sont bien envoyées aux serveurs de Firefox Sync, cliquez sur le bouton «Synchroniser maintenant» dans les paramètres de Firefox ou dans votre profil dans le menu principal (le bouton avec les trois lignes).`,
     hu: `A Sidebery a Firefox szinkronizáló szolgáltatását használja, ezért:
 – A használathoz be kell jelentkezni egy Firefox-fiókba.
 – A Firefox beállításaiban vagy főmenüjében (gomb három csíkkal) található „Szinkronizálás most” gomb használatával lehet meggyőződni arról, hogy az adatok feltöltése ténylegesen megtörtént.`,
@@ -7589,7 +7590,7 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
   'settings.new_tab_in_panel_pos_btn': {
     en: 'new tab button rule',
     de: 'Regel für die Schaltfläche „Neuer Tab“',
-    fr: 'Règle du bouton « nouvel onglet »',
+    fr: 'Règle du bouton «nouvel onglet»',
     hu: '„új lap” gomb szabály',
     pl: 'Zasada przycisku „nowa karta”',
     ru: 'правило кнопки новой вкладки',
@@ -7989,12 +7990,12 @@ url:github\\.com\\/.+\\/\\d+; title:(?<v>#\\d+); bg:#fff; fg:#000
     - Wählen Sie "/sidebery/group.html" für den Frame der Gruppenseite
   - Öffnen Sie den Tab "Inspektor"`,
     fr: `NOTE: Pour trouver les sélecteurs CSS actuellement disponibles, utiliser le débuggeur:
-  – Cliquer sur le bouton “Copier l’URL des outils de développement” dans la barre en bas de la page
+  – Cliquer sur le bouton «Copier l’URL des outils de développement» dans la barre en bas de la page
   – Sélectionner une iframe à inspecter
     – Cliquer sur l’icone rectangulaire avec les trois sections dans le coin en haut à droite de la page du debuggeur
-    – Sélectionner “/sidebar/sidebar.html” pour l’iframe de la barre latérale
-    – Sélectionner “/sidebery/group.html” pour l’iframe de la page de groupe
-  – Explorer l’onglet “Inspecteur”`,
+    – Sélectionner «/sidebar/sidebar.html» pour l’iframe de la barre latérale
+    – Sélectionner «/sidebery/group.html» pour l’iframe de la page de groupe
+  – Explorer l’onglet «Inspecteur»`,
     hu: `MEGJEGYZÉS: A rendelkezésre álló CSS-kiválasztókat a hibakeresővel lehet megtudni:
   – Kattintás a lap alján lévő „Devtools URL másolása” gombra.
   – A másolt URL megnyitása egy új lapon.

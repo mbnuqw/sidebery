@@ -1368,7 +1368,7 @@
   "proxy_popup_title_prefix": {
     "en": "Proxy for \"",
     "de": "Proxy für \"",
-    "fr": "Proxy pour le conteneur “",
+    "fr": "Proxy pour le conteneur «",
     "hu": "Proxy a konténerhez: „",
     "pl": "Proxy dla",
     "ru": "Прокси контейнера '",
@@ -1379,7 +1379,7 @@
   "proxy_popup_title_postfix": {
     "en": "\" container",
     "de": "\" Umgebung",
-    "fr": "”",
+    "fr": "»",
     "hu": "”",
     "pl": "\" kontener",
     "ru": "\" Контейнер",

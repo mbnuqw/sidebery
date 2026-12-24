@@ -129,7 +129,7 @@ export const sidebarTranslations: Translations = {
   'newTabBar.new_tab_in_default_container_with_url': {
     en: url => `Open "${url}" in a new tab`,
     de: url => `"${url}" in einem neuen Tab öffnen`,
-    fr: url => `Ouvrir “${url}” dans un nouvel onglet`,
+    fr: url => `Ouvrir «${url}» dans un nouvel onglet`,
     ru: url => `Открыть "${url}" в новой вкладке`,
     zh_CN: url => `打开新标签页“${url}”`,
     zh_TW: url => `開啟新分頁「${url}」`,
@@ -149,7 +149,7 @@ export const sidebarTranslations: Translations = {
   'newTabBar.new_tab_in_container': {
     en: name => `Open a new tab in "${name}" container`,
     de: name => `Neuen Tab in der Umgebung "${name}" öffnen`,
-    fr: name => `Ouvrir un nouvel onglet dans le conteneur “${name}”`,
+    fr: name => `Ouvrir un nouvel onglet dans le conteneur «${name}»`,
     hu: name => `Új lap ebben a konténerben: „${name}”`,
     pl: name => `Otwórz nową kartę w kontenerze "${name}"`,
     ru: name => `Открыть новую вкладку в контейнере "${name}"`,
@@ -160,7 +160,7 @@ export const sidebarTranslations: Translations = {
   'newTabBar.new_tab_in_container_with_url': {
     en: (url, name) => `Open "${url}" in a new tab in "${name}" container`,
     de: (url, name) => `"${url}" in einem neuen Tab in der Umgebung "${name}" öffnen`,
-    fr: (url, name) => `Ouvrir “${url}” dans un nouvel onglet dans le conteneur “${name}”`,
+    fr: (url, name) => `Ouvrir «${url}» dans un nouvel onglet dans le conteneur «${name}»`,
     ru: (url, name) => `Открыть "${url}" в новой вкладке в контейнере "${name}"`,
     zh_CN: (url, name) => `在“${name}”容器中打开新标签页“${url}”`,
     zh_TW: (url, name) => `在「${name}」容器中開啟新分頁「${url}」`,
@@ -180,7 +180,7 @@ export const sidebarTranslations: Translations = {
   'newTabBar.open_child_tab_with_url': {
     en: url => `Middle click: Open "${url}" in a child tab`,
     de: url => `Mittelklick: "${url}" in einem untergeordneten Tab öffnen`,
-    fr: url => `Clic milieu: Ouvrir “${url}” dans un onglet enfant`,
+    fr: url => `Clic milieu: Ouvrir «${url}» dans un onglet enfant`,
     ru: url => `Средняя кнопка мыши: Открыть "${url}" в дочерней вкладке`,
     zh_CN: url => `中键单击：打开子标签页“${url}”`,
     zh_TW: url => `中鍵點選：開啟子分頁「${url}」`,
@@ -189,7 +189,7 @@ export const sidebarTranslations: Translations = {
   'newTabBar.open_child_tab_in_container': {
     en: name => `Middle click: Open a child tab in "${name}" container`,
     de: name => `Mittelklick: Untergeordneten Tab in der Umgebung "${name}" öffnen`,
-    fr: name => `Clic milieu: Ouvrir un onglet enfant dans le conteneur “${name}”`,
+    fr: name => `Clic milieu: Ouvrir un onglet enfant dans le conteneur «${name}»`,
     ru: name => `Средняя кнопка мыши: Открыть дочернюю вкладку в контейнере "${name}"`,
     zh_CN: name => `中键单击：在“${name}”容器中打开子标签页`,
     zh_TW: name => `中鍵點選：在「${name}」容器中開啟子分頁`,
@@ -200,7 +200,7 @@ export const sidebarTranslations: Translations = {
     de: (url, name) =>
       `Mittelklick: "${url}" in einem untergeordneten Tab in der Umgebung "${name}" öffnen`,
     fr: (url, name) =>
-      `Clic milieu: Ouvrir “${url}” dans un onglet enfant dans le conteneur “${name}”`,
+      `Clic milieu: Ouvrir «${url}» dans un onglet enfant dans le conteneur «${name}»`,
     ru: (url, name) =>
       `Средняя кнопка мыши: Открыть "${url}" в дочерней вкладке в контейнере "${name}"`,
     zh_CN: (url, name) => `中键单击：在“${name}”容器中打开子标签页“${url}”`,
@@ -221,7 +221,7 @@ export const sidebarTranslations: Translations = {
   'newTabBar.middle_click_reload_active_tab_with_url': {
     en: url => `Middle click: Load "${url}" in active tab`,
     de: url => `Mittelklick: "${url}" im aktiven Tab laden`,
-    fr: url => `Clic milieu: Charger “${url}” dans l’onglet actif`,
+    fr: url => `Clic milieu: Charger «${url}» dans l’onglet actif`,
     ru: url => `Средняя кнопка мыши: Загрузить "${url}" в активной вкладке`,
     zh_CN: url => `中键点击：加载“${url}”于活动标签页`,
     zh_TW: url => `中鍵點選：載入「${url}」於當前分頁`,
@@ -230,7 +230,7 @@ export const sidebarTranslations: Translations = {
   'newTabBar.middle_click_reopen_active_tab_in_container': {
     en: name => `Middle click: Reopen active tab in "${name}" container`,
     de: name => `Mittelklick: Aktiven Tab in der Umgebung "${name}" erneut öffnen`,
-    fr: name => `Clic milieu: Rouvrir l’onglet actif dans le conteneur “${name}”`,
+    fr: name => `Clic milieu: Rouvrir l’onglet actif dans le conteneur «${name}»`,
     ru: name => `Средняя кнопка мыши: Переоткрыть активную вкладку в контейнере "${name}"`,
     zh_CN: name => `中键点击：在“${name}”容器中重新打开活动标签页`,
     zh_TW: name => `中鍵點選：在「${name}」容器中重新開啟當前分頁`,
@@ -240,7 +240,7 @@ export const sidebarTranslations: Translations = {
     en: (url, name) => `Middle click: Load "${url}" in active tab in "${name}" container`,
     de: (url, name) => `Mittelklick: "${url}" im aktiven Tab in der Umgebung "${name}" laden`,
     fr: (url, name) =>
-      `Clic milieu: Charger “${url}” dans l’onglet actif dans le conteneur “${name}”`,
+      `Clic milieu: Charger «${url}» dans l’onglet actif dans le conteneur «${name}»`,
     ru: (url, name) =>
       `Средняя кнопка мыши: Загрузить "${url}" в активной вкладке в контейнере "${name}"`,
     zh_CN: (url, name) => `中键点击：在“${name}”容器中加载“${url}”于活动标签页`,
@@ -321,7 +321,7 @@ export const sidebarTranslations: Translations = {
   'popup.wtdwOldBookmarks.title': {
     en: folderName => `Tabs have been saved in "${folderName}" folder`,
     de: folderName => `Tabs wurden im Ordner "${folderName}" gespeichert`,
-    fr: folderName => `Les onglets ont été sauvegardés dans le dossier “${folderName}”`,
+    fr: folderName => `Les onglets ont été sauvegardés dans le dossier «${folderName}»`,
     hu: folderName => `A lapok ebbe a mappába lesznek mentve: „${folderName}”`,
     pl: folderName => `Karty zostaną zapisane w folderze "${folderName}"`,
     ru: folderName => `Вкладки были сохранены в папке "${folderName}"`,
