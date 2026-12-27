@@ -241,6 +241,7 @@ export const PANEL_ICON_OPTS = [
   { value: 'dollar', icon: '#dollar' },
   { value: 'cart', icon: '#cart' },
   { value: 'circle', icon: '#circle' },
+  { value: 'circle_filled', icon: '#circle_filled' },
   { value: 'gift', icon: '#gift' },
   { value: 'vacation', icon: '#vacation' },
   { value: 'food', icon: '#food' },
