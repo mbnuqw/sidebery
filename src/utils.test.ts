@@ -1,4 +1,4 @@
-import { describe, expect, test } from 'vitest'
+import { describe, expect, test, vi } from 'vitest'
 import * as Utils from './utils'
 import { PLACEHOLDER_URL } from 'src/defaults'
 
@@ -351,5 +351,19 @@ describe('Utils.compare()', () => {
     expect(Utils.compare(a, b)).toBe(true)
     b.x = 'uh'
     expect(Utils.compare(a, b)).toBe(false)
+  })
+})
+
+describe('Utils.getRandomFrom()', () => {
+  test('picks every item equally often', () => {
+    const items = ['a', 'b', 'c', 'd']
+    const counts: Record<string, number> = { a: 0, b: 0, c: 0, d: 0 }
+    const random = vi.spyOn(Math, 'random')
+    for (let i = 0; i < 8; i++) {
+      random.mockReturnValueOnce((i + 0.5) / 8)
+      counts[Utils.getRandomFrom(items)]++
+    }
+    random.mockRestore()
+    expect(counts).toEqual({ a: 2, b: 2, c: 2, d: 2 })
   })
 })
