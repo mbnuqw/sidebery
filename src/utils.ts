@@ -1586,3 +1586,37 @@ export function untilElGetFocus(el: HTMLInputElement | null, cb: (el: HTMLInputE
     cb(el)
   }, 5)
 }
+
+/**
+ * Returns the smallest set of items that should be moved to turn the `current`
+ * order into the `target` one, i.e. all items that are not in the longest
+ * increasing subsequence. Both lists should contain the same unique items.
+ */
+export function findMisplaced<T>(current: readonly T[], target: readonly T[]): T[] {
+  const targetIndexes = new Map<T, number>()
+  for (let i = 0; i < target.length; i++) {
+    targetIndexes.set(target[i], i)
+  }
+
+  const seq = current.map(item => targetIndexes.get(item) ?? -1)
+  const prev: number[] = []
+  const tails: number[] = []
+  for (let i = 0; i < seq.length; i++) {
+    let start = 0
+    let end = tails.length
+    while (start < end) {
+      const mid = (start + end) >> 1
+      if (seq[tails[mid]] < seq[i]) start = mid + 1
+      else end = mid
+    }
+    prev[i] = start > 0 ? tails[start - 1] : -1
+    tails[start] = i
+  }
+
+  const inPlace = new Set<number>()
+  for (let i = tails[tails.length - 1] ?? -1; i !== -1; i = prev[i]) {
+    inPlace.add(i)
+  }
+
+  return current.filter((_, i) => !inPlace.has(i))
+}

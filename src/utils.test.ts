@@ -353,3 +353,35 @@ describe('Utils.compare()', () => {
     expect(Utils.compare(a, b)).toBe(false)
   })
 })
+
+describe('Utils.findMisplaced()', () => {
+  test('already sorted', () => {
+    expect(Utils.findMisplaced([], [])).toEqual([])
+    expect(Utils.findMisplaced([1, 2, 3], [1, 2, 3])).toEqual([])
+  })
+  test('one misplaced item', () => {
+    expect(Utils.findMisplaced([5, 1, 2, 3, 4], [1, 2, 3, 4, 5])).toEqual([5])
+    expect(Utils.findMisplaced([2, 3, 4, 5, 1], [1, 2, 3, 4, 5])).toEqual([1])
+    expect(Utils.findMisplaced(['b', 'x', 'a'], ['x', 'a', 'b'])).toEqual(['b'])
+  })
+  test('reversed order', () => {
+    expect(Utils.findMisplaced([4, 3, 2, 1], [1, 2, 3, 4]).length).toBe(3)
+  })
+  test('the rest of items keep the target order', () => {
+    let seed = 1
+    const rand = (n: number) => (seed = (seed * 48271) % 2147483647) % n
+    for (let n = 0; n < 300; n++) {
+      const target = Array.from({ length: 1 + rand(40) }, (_, i) => i)
+      const current = [...target]
+      const movedCount = rand(current.length + 1)
+      for (let i = 0; i < movedCount; i++) {
+        const [item] = current.splice(rand(current.length), 1)
+        current.splice(rand(current.length + 1), 0, item)
+      }
+      const misplaced = new Set(Utils.findMisplaced(current, target))
+      expect(misplaced.size).toBeLessThanOrEqual(movedCount)
+      const rest = current.filter(item => !misplaced.has(item))
+      expect(rest).toEqual(target.filter(item => !misplaced.has(item)))
+    }
+  })
+})
