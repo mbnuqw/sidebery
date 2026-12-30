@@ -481,7 +481,16 @@ async function restoreTabPanelsContent(tabs: T.Tab[]) {
     Tabs.ignoreMoveEvents(true, 'initsort')
     const idsToMove = sortedTabs.map(t => t.id).slice(unmatchIndex)
     Logs.info('Tabs.restoreTabPanelsContent: idsToMove:', idsToMove)
+    // Tabs that are already in place are skipped by the browser, but one tab that
+    // is located before its target position shifts all the tabs in between, so each
+    // of them has to be moved. And each move is a sync O(tabs) operation in the main
+    // process. To avoid this, move the misplaced tabs out of the way first.
+    const misplacedIds = Utils.findMisplaced(tabs, sortedTabs).map(t => t.id)
+    Logs.info('Tabs.restoreTabPanelsContent: misplaced tabs:', misplacedIds.length)
     try {
+      if (misplacedIds.length < idsToMove.length / 2) {
+        await browser.tabs.move(misplacedIds, { index: -1 })
+      }
       await browser.tabs.move(idsToMove, { index: unmatchIndex })
     } catch (err) {
       Tabs.ignoreMoveEvents(false, 'initsort')
